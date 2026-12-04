@@ -1006,7 +1006,6 @@ export function WorkspaceTools({
         </button>
       </header>
       <div className="p-6 sm:p-8">
-        {page === "sharing" && <Sharing />}
         {page === "competitive" && <CompetitiveMode />}
         {page === "launch" && <LaunchBuilder />}
         {page === "feedback" && <Feedback />}

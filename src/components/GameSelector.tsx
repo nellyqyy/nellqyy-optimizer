@@ -470,13 +470,8 @@ export const GameSelector: React.FC<GameSelectorProps> = ({
               <strong>Competitive Mode</strong>
               <small>CPU · GPU · session controls</small>
             </button>
-            <button onClick={() => setToolPage("sharing")}>
-              <span>02</span>
-              <strong>Community configs</strong>
-              <small>Find, save and share a setup</small>
-            </button>
             <button onClick={() => setSettingsOpen(true)}>
-              <span>03</span>
+              <span>02</span>
               <strong>Make it yours</strong>
               <small>Themes · backgrounds · layout</small>
             </button>
@@ -489,10 +484,6 @@ export const GameSelector: React.FC<GameSelectorProps> = ({
               <LayoutGrid /> Apps <span>{apps.length} apps</span>
             </button>
             <div>
-              <button onClick={() => setToolPage("sharing")}>
-                <Share2 />
-                Community configs
-              </button>
               <button onClick={() => setToolPage("launch")}>
                 <Terminal />
                 Launch tools
