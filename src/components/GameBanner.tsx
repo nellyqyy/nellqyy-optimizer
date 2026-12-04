@@ -151,8 +151,6 @@ export const GameBanner: React.FC<GameBannerProps> = ({
         <div
           className={`relative w-full ${compact ? "h-full" : "h-[210px] sm:h-[230px]"} bg-black flex flex-col items-center justify-center overflow-hidden`}
         >
-          <div className="absolute inset-0 bg-radial from-neutral-800/20 via-transparent to-black" />
-
           <span
             className={`relative z-10 text-white font-black uppercase drop-shadow-md ${compact ? "text-[10px] tracking-[0.08em]" : "text-[34px] tracking-[0.16em]"}`}
           >
