@@ -34,3 +34,15 @@ The default configuration does not require a backend or update signing key. To e
 Set your own optional community links in `shared/community-links.json`; empty entries are not links. Use HTTPS. For optional Discord Rich Presence, enter your own application ID and asset name. Standalone mode does not need them.
 
 Do not commit `node_modules`, `dist`, `build-runtime`, `release`, production config copies, database backups or secrets. Keep the sanitized configuration in your public repository. Rebuild after any access/configuration change.
+
+## Protected (obfuscated) build
+
+`npm run build:electron:protected` builds the installer with the renderer bundle
+and the Electron runtime obfuscated, so the packaged `app.asar` is impractical to
+read or reuse. Standard minification and the asar integrity fuses still apply.
+
+Obfuscation raises the effort to copy the app; it cannot make extraction impossible
+(the code must still run on the buyer's PC), and it does not change the MIT licence
+terms. Always launch and smoke-test a protected build before publishing — obfuscation
+can occasionally surface timing or edge-case bugs. `npm run obfuscate` runs the step
+alone against an existing `dist/` and `build-runtime/`.

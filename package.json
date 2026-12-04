@@ -21,7 +21,9 @@
     "sign:update": "node scripts/sign-update.cjs",
     "package:qa": "vite build && node scripts/package-qa.cjs",
     "test:cloudflare": "npm --prefix cloudflare test",
-    "setup:cloudflare": "npm --prefix cloudflare run setup"
+    "setup:cloudflare": "npm --prefix cloudflare run setup",
+    "build:electron:protected": "vite build && node scripts/build-protected.cjs",
+    "obfuscate": "node scripts/obfuscate.cjs"
   },
   "dependencies": {
     "electron-updater": "6.8.9"
@@ -43,6 +45,7 @@
     "electron-builder": "^26.5.0",
     "esbuild": "^0.25.0",
     "express": "^4.21.2",
+    "javascript-obfuscator": "^4.1.1",
     "js-yaml": "^4.1.0",
     "lucide-react": "^0.546.0",
     "motion": "^12.23.24",
