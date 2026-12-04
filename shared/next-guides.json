@@ -1,0 +1,62 @@
+{
+  "fortnite": {
+    "subtitle": "BUILD YOUR PERFORMANCE LOADOUT",
+    "path": "%LOCALAPPDATA%\\FortniteGame\\Saved\\Config\\WindowsClient\\GameUserSettings.ini",
+    "tabs": ["Loadout", "Launcher checklist", "Windows"],
+    "guide": [
+      "In Fortnite → Settings → Video, compare Performance rendering mode with your current renderer. Restart after changing it.",
+      "Epic Games Launcher → Library → Fortnite → … → Options: untick High Resolution Textures if you do not need them. This saves storage and may reduce texture pressure.",
+      "Disable replay recording only if you do not need match replays. Test in the same Creative map; shader compilation can cause initial stutter."
+    ]
+  },
+  "cs2": {
+    "subtitle": "COUNTER-STRIKE 2 / PERFORMANCE",
+    "path": "Steam\\userdata\\<account>\\730\\local\\cfg\\cs2_video.txt (video) or cs2_machine_convars.vcfg (FPS limits)",
+    "tabs": ["Video scripts", "Console & comparison", "Windows"],
+    "guide": [
+      "For FPS limits, choose the convars file containing fps_max / fps_max_ui. For graphics, choose cs2_video.txt. Different Steam accounts have different profiles.",
+      "Set your monitor’s highest supported refresh rate in Video. Compare Reflex and VRR settings using Valve’s guidance for your hardware.",
+      "Use a practice map and frame-time telemetry. A frame cap can improve consistency and reduce power; it does not create higher maximum FPS."
+    ]
+  },
+  "breakpoint": {
+    "subtitle": "GHOST RECON / FIELD CONFIGURATION",
+    "path": "Documents\\My Games\\Ghost Recon Breakpoint\\GRB.ini",
+    "tabs": ["Field kit", "Vulkan / DX11", "Windows"],
+    "guide": [
+      "Choose Vulkan from the launcher’s available launch choices. This uses Breakpoint’s real Vulkan renderer; no wrapper or injected DLL is needed.",
+      "Run the in-game benchmark on DX11, then Vulkan, with identical settings. Compare average and minimum FPS; keep the renderer that is stable on your PC.",
+      "Apply one field-kit script at a time. Resolution presets overlap: restore the active preset before choosing another. Vulkan is not always faster on every system."
+    ]
+  },
+  "dayz": {
+    "subtitle": "SURVIVOR’S FIELD NOTES",
+    "path": "Documents\\DayZ\\<profile>.DayZProfile or <profile>.profile",
+    "tabs": ["Environment", "Field notes", "Windows"],
+    "guide": [
+      "Select the profile used by your current player, not another account. Legacy profile controls are offered only when present in your file.",
+      "Servers and current game builds may override view-distance values. Check the result in-game; a successful file write does not prove that the server uses the value.",
+      "Compare the same route and server population. Reducing object distance can hide distant detail; restore if visibility suffers."
+    ]
+  },
+  "wardogs": {
+    "subtitle": "WARDOGS / DEPLOYMENT SETUP",
+    "path": "%LOCALAPPDATA%\\Wardogs\\Saved\\Config\\WindowsClient\\GameUserSettings.ini (some builds use Windows)",
+    "tabs": ["Quality", "Deployment notes", "Windows"],
+    "guide": [
+      "These profiles target BULKHEAD’s WARDOGS FPS and its WDUserSettings section. Launch the current build once, set graphics and quit before choosing the file.",
+      "Picture-in-picture scopes render an extra view. Disabling that option can reduce scope rendering work, but changes aiming presentation.",
+      "Use the same training area and optic when comparing. Early builds may rename settings; unavailable scripts do not insert guessed keys."
+    ]
+  },
+  "bodycam": {
+    "subtitle": "BODYCAM / EQUIPMENT TERMINAL",
+    "path": "%LOCALAPPDATA%\\Bodycam\\Saved\\Config\\Windows\\GameUserSettings.ini (or WindowsNoEditor)",
+    "tabs": ["Render kit", "Operator notes", "Windows"],
+    "guide": [
+      "Lighting and reflection scripts use existing Unreal scalability controls. They reduce visual quality; test dark areas before keeping them.",
+      "Choose supported upscaling and frame generation inside the game. Frame generation can affect latency and is not the same as a higher native frame rate.",
+      "Use the same map and conditions to compare. These scripts do not remove darkness, inject Engine.ini overrides or alter anti-cheat files."
+    ]
+  }
+}

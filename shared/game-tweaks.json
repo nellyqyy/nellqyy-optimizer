@@ -1,0 +1,1897 @@
+[
+  {
+    "game": "minecraft",
+    "id": "render-distance",
+    "title": "Render distance",
+    "category": "World",
+    "key": "renderDistance",
+    "kind": "range",
+    "default": "8",
+    "description": "Reduce how many chunks are drawn around the player.",
+    "tradeoff": "Shorter terrain visibility; does not change server view distance.",
+    "section": "",
+    "min": 2,
+    "max": 32
+  },
+  {
+    "game": "minecraft",
+    "id": "simulation-distance",
+    "title": "Simulation distance",
+    "category": "World",
+    "key": "simulationDistance",
+    "kind": "range",
+    "default": "5",
+    "description": "Reduce the chunk radius used for local world simulation.",
+    "tradeoff": "Affects nearby world activity in single-player; multiplayer servers control their simulation.",
+    "section": "",
+    "min": 2,
+    "max": 32
+  },
+  {
+    "game": "minecraft",
+    "id": "graphics",
+    "title": "Graphics quality",
+    "category": "Rendering",
+    "key": "graphicsMode",
+    "kind": "select",
+    "default": "0",
+    "description": "Use Fast rendering to reduce visual complexity.",
+    "tradeoff": "Foliage transparency and some effects change.",
+    "section": "",
+    "options": [
+      {
+        "value": 0,
+        "label": "Fast"
+      },
+      {
+        "value": 1,
+        "label": "Fancy"
+      },
+      {
+        "value": 2,
+        "label": "Fabulous"
+      }
+    ]
+  },
+  {
+    "game": "minecraft",
+    "id": "particles",
+    "title": "Particles",
+    "category": "Effects",
+    "key": "particles",
+    "kind": "select",
+    "default": "2",
+    "description": "Reduce the quantity of rendered particles.",
+    "tradeoff": "Some visual particle effects appear less often.",
+    "section": "",
+    "options": [
+      {
+        "value": 0,
+        "label": "All"
+      },
+      {
+        "value": 1,
+        "label": "Decreased"
+      },
+      {
+        "value": 2,
+        "label": "Minimal"
+      }
+    ]
+  },
+  {
+    "game": "minecraft",
+    "id": "entity-shadows",
+    "title": "Entity shadows",
+    "category": "Effects",
+    "key": "entityShadows",
+    "kind": "select",
+    "default": "false",
+    "description": "Turn off the simple shadows beneath entities.",
+    "tradeoff": "Removes grounding shadows under creatures and players.",
+    "section": "",
+    "options": [
+      {
+        "value": "false",
+        "label": "Off"
+      },
+      {
+        "value": "true",
+        "label": "On"
+      }
+    ]
+  },
+  {
+    "game": "minecraft",
+    "id": "clouds",
+    "title": "Cloud rendering",
+    "category": "Effects",
+    "key": "renderClouds",
+    "kind": "select",
+    "default": "false",
+    "description": "Disable vanilla clouds to reduce sky rendering work.",
+    "tradeoff": "The sky will have no vanilla clouds.",
+    "section": "",
+    "options": [
+      {
+        "value": "false",
+        "label": "Off"
+      },
+      {
+        "value": "fast",
+        "label": "Fast"
+      },
+      {
+        "value": "true",
+        "label": "Fancy"
+      }
+    ]
+  },
+  {
+    "game": "minecraft",
+    "id": "entity-distance",
+    "title": "Entity draw distance",
+    "category": "World",
+    "key": "entityDistanceScaling",
+    "kind": "select",
+    "default": "0.75",
+    "description": "Draw entities only within a reduced distance scale.",
+    "tradeoff": "Distant entities disappear sooner.",
+    "section": "",
+    "options": [
+      {
+        "value": "0.5",
+        "label": "50%"
+      },
+      {
+        "value": "0.75",
+        "label": "75%"
+      },
+      {
+        "value": "1",
+        "label": "100%"
+      },
+      {
+        "value": "1.5",
+        "label": "150%"
+      }
+    ]
+  },
+  {
+    "game": "minecraft",
+    "id": "biome-blend",
+    "title": "Biome blending",
+    "category": "Rendering",
+    "key": "biomeBlendRadius",
+    "kind": "select",
+    "default": "0",
+    "description": "Reduce biome color blending while chunks render.",
+    "tradeoff": "Grass and foliage color transitions become sharper.",
+    "section": "",
+    "options": [
+      {
+        "value": 0,
+        "label": "Off"
+      },
+      {
+        "value": 1,
+        "label": "3 \u00d7 3"
+      },
+      {
+        "value": 2,
+        "label": "5 \u00d7 5"
+      },
+      {
+        "value": 3,
+        "label": "7 \u00d7 7"
+      }
+    ]
+  },
+  {
+    "game": "minecraft",
+    "id": "fps-cap",
+    "title": "Frame-rate limit",
+    "category": "Display",
+    "key": "maxFps",
+    "kind": "range",
+    "default": "144",
+    "description": "Cap rendered frames to reduce unnecessary GPU work.",
+    "tradeoff": "A frame cap limits performance; it does not increase achievable FPS.",
+    "section": "",
+    "min": 30,
+    "max": 250
+  },
+  {
+    "game": "minecraft",
+    "id": "vsync",
+    "title": "Vertical sync",
+    "category": "Display",
+    "key": "enableVsync",
+    "kind": "select",
+    "default": "false",
+    "description": "Choose whether frames synchronize to display refresh.",
+    "tradeoff": "Off can introduce tearing; compare latency and smoothness.",
+    "section": "",
+    "options": [
+      {
+        "value": "false",
+        "label": "Off"
+      },
+      {
+        "value": "true",
+        "label": "On"
+      }
+    ]
+  },
+  {
+    "game": "minecraft",
+    "id": "mipmaps",
+    "title": "Mipmap levels",
+    "category": "Rendering",
+    "key": "mipmapLevels",
+    "kind": "select",
+    "default": "2",
+    "description": "Choose the number of smaller texture levels generated.",
+    "tradeoff": "Lower levels reduce mip texture memory but can increase distant shimmer.",
+    "section": "",
+    "options": [
+      {
+        "value": 0,
+        "label": "Off"
+      },
+      {
+        "value": 1,
+        "label": "1 level"
+      },
+      {
+        "value": 2,
+        "label": "2 levels"
+      },
+      {
+        "value": 3,
+        "label": "3 levels"
+      },
+      {
+        "value": 4,
+        "label": "4 levels"
+      }
+    ]
+  },
+  {
+    "game": "rust",
+    "id": "motion-blur",
+    "title": "Motion blur",
+    "category": "Effects",
+    "key": "effects.motionblur",
+    "kind": "select",
+    "default": "False",
+    "description": "Disable camera-motion blur processing.",
+    "tradeoff": "Movement looks sharper; this changes visual style.",
+    "section": "",
+    "options": [
+      {
+        "value": "False",
+        "label": "Off"
+      },
+      {
+        "value": "True",
+        "label": "On"
+      }
+    ]
+  },
+  {
+    "game": "rust",
+    "id": "ambient-occlusion",
+    "title": "Ambient occlusion",
+    "category": "Effects",
+    "key": "effects.ao",
+    "kind": "select",
+    "default": "False",
+    "description": "Disable screen-space contact darkening.",
+    "tradeoff": "Corners and contact surfaces lose some depth.",
+    "section": "",
+    "options": [
+      {
+        "value": "False",
+        "label": "Off"
+      },
+      {
+        "value": "True",
+        "label": "On"
+      }
+    ]
+  },
+  {
+    "game": "rust",
+    "id": "bloom",
+    "title": "Bloom",
+    "category": "Effects",
+    "key": "effects.bloom",
+    "kind": "select",
+    "default": "False",
+    "description": "Disable glow around bright surfaces.",
+    "tradeoff": "Bright lighting appears less soft.",
+    "section": "",
+    "options": [
+      {
+        "value": "False",
+        "label": "Off"
+      },
+      {
+        "value": "True",
+        "label": "On"
+      }
+    ]
+  },
+  {
+    "game": "rust",
+    "id": "depth-of-field",
+    "title": "Depth of field",
+    "category": "Effects",
+    "key": "graphics.dof",
+    "kind": "select",
+    "default": "False",
+    "description": "Disable depth-of-field blur.",
+    "tradeoff": "Out-of-focus effects are removed.",
+    "section": "",
+    "options": [
+      {
+        "value": "False",
+        "label": "Off"
+      },
+      {
+        "value": "True",
+        "label": "On"
+      }
+    ]
+  },
+  {
+    "game": "rust",
+    "id": "sun-shafts",
+    "title": "Sun shafts",
+    "category": "Effects",
+    "key": "effects.shafts",
+    "kind": "select",
+    "default": "False",
+    "description": "Disable screen-space light-shaft effects.",
+    "tradeoff": "Visible sun rays are removed.",
+    "section": "",
+    "options": [
+      {
+        "value": "False",
+        "label": "Off"
+      },
+      {
+        "value": "True",
+        "label": "On"
+      }
+    ]
+  },
+  {
+    "game": "rust",
+    "id": "grass-shadows",
+    "title": "Grass shadows",
+    "category": "Shadows",
+    "key": "graphics.grassshadows",
+    "kind": "select",
+    "default": "False",
+    "description": "Stop grass from drawing its own shadows.",
+    "tradeoff": "Ground cover has less shadow detail.",
+    "section": "",
+    "options": [
+      {
+        "value": "False",
+        "label": "Off"
+      },
+      {
+        "value": "True",
+        "label": "On"
+      }
+    ]
+  },
+  {
+    "game": "rust",
+    "id": "contact-shadows",
+    "title": "Contact shadows",
+    "category": "Shadows",
+    "key": "graphics.contactshadows",
+    "kind": "select",
+    "default": "False",
+    "description": "Disable additional contact-shadow shading.",
+    "tradeoff": "Close contact shadows become simpler.",
+    "section": "",
+    "options": [
+      {
+        "value": "False",
+        "label": "Off"
+      },
+      {
+        "value": "True",
+        "label": "On"
+      }
+    ]
+  },
+  {
+    "game": "rust",
+    "id": "shadow-quality",
+    "title": "Shadow quality",
+    "category": "Shadows",
+    "key": "graphics.shadowquality",
+    "kind": "select",
+    "default": "0",
+    "description": "Reduce shadow-map quality.",
+    "tradeoff": "Shadow edges become less detailed.",
+    "section": "",
+    "options": [
+      {
+        "value": 0,
+        "label": "Low"
+      },
+      {
+        "value": 1,
+        "label": "Medium"
+      },
+      {
+        "value": 2,
+        "label": "High"
+      },
+      {
+        "value": 3,
+        "label": "Very high"
+      }
+    ]
+  },
+  {
+    "game": "rust",
+    "id": "water-reflections",
+    "title": "Water reflections",
+    "category": "Rendering",
+    "key": "water.reflections",
+    "kind": "select",
+    "default": "0",
+    "description": "Reduce reflection work on water surfaces.",
+    "tradeoff": "Water loses reflection detail.",
+    "section": "",
+    "options": [
+      {
+        "value": 0,
+        "label": "Off"
+      },
+      {
+        "value": 1,
+        "label": "Low"
+      },
+      {
+        "value": 2,
+        "label": "High"
+      }
+    ]
+  },
+  {
+    "game": "rust",
+    "id": "particle-quality",
+    "title": "Particle quality",
+    "category": "Effects",
+    "key": "particle.quality",
+    "kind": "range",
+    "default": "20",
+    "description": "Reduce particle-system visual detail.",
+    "tradeoff": "Effects become less dense or detailed.",
+    "section": "",
+    "min": 0,
+    "max": 100
+  },
+  {
+    "game": "rust",
+    "id": "fps-cap",
+    "title": "Frame-rate limit",
+    "category": "Display",
+    "key": "fps.limit",
+    "kind": "range",
+    "default": "144",
+    "description": "Limit GPU work by capping rendered frames.",
+    "tradeoff": "Choose a target your PC can sustain.",
+    "section": "",
+    "min": 30,
+    "max": 500
+  },
+  {
+    "game": "rust",
+    "id": "vsync",
+    "title": "Vertical sync",
+    "category": "Display",
+    "key": "graphics.vsync",
+    "kind": "select",
+    "default": "0",
+    "description": "Set synchronization with the monitor refresh.",
+    "tradeoff": "Off may reduce waiting but can cause tearing.",
+    "section": "",
+    "options": [
+      {
+        "value": 0,
+        "label": "Off"
+      },
+      {
+        "value": 1,
+        "label": "On"
+      }
+    ]
+  },
+  {
+    "game": "warthunder",
+    "id": "custom-mode",
+    "title": "Custom graphics profile",
+    "category": "Profile",
+    "key": "graphicsQuality",
+    "kind": "select",
+    "default": "custom",
+    "description": "Use individually configured graphics options. Apply this before editing the rows below.",
+    "tradeoff": "Custom keeps your individual values instead of a launcher quality preset.",
+    "section": "",
+    "options": [
+      {
+        "value": "custom",
+        "label": "Custom"
+      }
+    ],
+    "blkType": "t"
+  },
+  {
+    "game": "warthunder",
+    "id": "ssaa",
+    "title": "Supersampling",
+    "category": "Rendering",
+    "key": "ssaa",
+    "kind": "select",
+    "default": "1",
+    "description": "Disable supersampling to avoid rendering extra pixels.",
+    "tradeoff": "Edges may look less smooth than with SSAA.",
+    "section": "graphics",
+    "options": [
+      {
+        "value": "1",
+        "label": "Native / SSAA off"
+      }
+    ],
+    "blkType": "r"
+  },
+  {
+    "game": "warthunder",
+    "id": "ssao",
+    "title": "Ambient occlusion",
+    "category": "Effects",
+    "key": "ssaoQuality",
+    "kind": "select",
+    "default": "0",
+    "description": "Disable screen-space ambient occlusion.",
+    "tradeoff": "Surface contact areas lose some darkening.",
+    "section": "render",
+    "options": [
+      {
+        "value": 0,
+        "label": "Off"
+      }
+    ],
+    "blkType": "i"
+  },
+  {
+    "game": "warthunder",
+    "id": "ssr",
+    "title": "Screen-space reflections",
+    "category": "Effects",
+    "key": "ssrQuality",
+    "kind": "select",
+    "default": "0",
+    "description": "Disable the screen-space reflection pass.",
+    "tradeoff": "Some reflections will be simpler.",
+    "section": "render",
+    "options": [
+      {
+        "value": 0,
+        "label": "Off"
+      }
+    ],
+    "blkType": "i"
+  },
+  {
+    "game": "warthunder",
+    "id": "shadow-quality",
+    "title": "Shadow quality",
+    "category": "Shadows",
+    "key": "shadowQuality",
+    "kind": "select",
+    "default": "low",
+    "description": "Lower shadow detail without disabling the entire shadow system.",
+    "tradeoff": "Shadow edges become less detailed.",
+    "section": "graphics",
+    "options": [
+      {
+        "value": "ultralow",
+        "label": "Minimum"
+      },
+      {
+        "value": "low",
+        "label": "Low"
+      },
+      {
+        "value": "medium",
+        "label": "Medium"
+      },
+      {
+        "value": "high",
+        "label": "High"
+      }
+    ],
+    "blkType": "t"
+  },
+  {
+    "game": "warthunder",
+    "id": "water-quality",
+    "title": "Water quality",
+    "category": "Rendering",
+    "key": "waterQuality",
+    "kind": "select",
+    "default": "low",
+    "description": "Reduce the cost of drawing water.",
+    "tradeoff": "Waves and water details become simpler.",
+    "section": "graphics",
+    "options": [
+      {
+        "value": "low",
+        "label": "Low"
+      },
+      {
+        "value": "medium",
+        "label": "Medium"
+      },
+      {
+        "value": "high",
+        "label": "High"
+      }
+    ],
+    "blkType": "t"
+  },
+  {
+    "game": "warthunder",
+    "id": "texture-quality",
+    "title": "Texture quality",
+    "category": "Rendering",
+    "key": "texquality",
+    "kind": "select",
+    "default": "medium",
+    "description": "Lower texture detail to reduce texture memory demand.",
+    "tradeoff": "Surfaces appear softer. Use only if VRAM pressure is a problem.",
+    "section": "graphics",
+    "options": [
+      {
+        "value": "low",
+        "label": "Low"
+      },
+      {
+        "value": "medium",
+        "label": "Medium"
+      },
+      {
+        "value": "high",
+        "label": "High"
+      }
+    ],
+    "blkType": "t"
+  },
+  {
+    "game": "warthunder",
+    "id": "motion-blur",
+    "title": "Motion blur",
+    "category": "Effects",
+    "key": "motionBlurStrength",
+    "kind": "select",
+    "default": "0",
+    "description": "Disable motion blur processing.",
+    "tradeoff": "Moving scenery appears sharper.",
+    "section": "graphics",
+    "options": [
+      {
+        "value": 0,
+        "label": "Off"
+      }
+    ],
+    "blkType": "i"
+  },
+  {
+    "game": "warthunder",
+    "id": "lens-flares",
+    "title": "Lens flares",
+    "category": "Effects",
+    "key": "lenseFlares",
+    "kind": "select",
+    "default": "no",
+    "description": "Disable the lens-flare visual effect.",
+    "tradeoff": "Light sources lose the added lens artifact.",
+    "section": "graphics",
+    "options": [
+      {
+        "value": "no",
+        "label": "Off"
+      },
+      {
+        "value": "yes",
+        "label": "On"
+      }
+    ],
+    "blkType": "b"
+  },
+  {
+    "game": "warthunder",
+    "id": "contact-shadows",
+    "title": "Contact shadows",
+    "category": "Shadows",
+    "key": "contactShadowsQuality",
+    "kind": "select",
+    "default": "0",
+    "description": "Disable the additional contact-shadow pass.",
+    "tradeoff": "Small contact shadows are reduced.",
+    "section": "graphics",
+    "options": [
+      {
+        "value": 0,
+        "label": "Off"
+      }
+    ],
+    "blkType": "i"
+  },
+  {
+    "game": "warthunder",
+    "id": "vsync",
+    "title": "Vertical sync",
+    "category": "Display",
+    "key": "vsync",
+    "kind": "select",
+    "default": "no",
+    "description": "Choose whether rendering waits for display synchronization.",
+    "tradeoff": "Off may cause tearing; test both modes.",
+    "section": "video",
+    "options": [
+      {
+        "value": "no",
+        "label": "Off"
+      },
+      {
+        "value": "yes",
+        "label": "On"
+      }
+    ],
+    "blkType": "b"
+  },
+  {
+    "game": "minecraft",
+    "id": "raw-mouse",
+    "title": "Raw mouse input",
+    "category": "Game utilities",
+    "tab": "tweaks",
+    "key": "rawMouseInput",
+    "kind": "select",
+    "default": "true",
+    "description": "Use raw mouse input in Minecraft Java.",
+    "tradeoff": "Changes input handling, not sensitivity or FPS.",
+    "section": "",
+    "options": [
+      {
+        "value": "true",
+        "label": "On"
+      },
+      {
+        "value": "false",
+        "label": "Off"
+      }
+    ]
+  },
+  {
+    "game": "minecraft",
+    "id": "keep-unfocused",
+    "title": "Keep single-player running when unfocused",
+    "category": "Game utilities",
+    "tab": "tweaks",
+    "key": "pauseOnLostFocus",
+    "kind": "select",
+    "default": "false",
+    "description": "Stop the automatic pause when you switch to another window.",
+    "tradeoff": "Quality of life only. Your world keeps running and using resources while unfocused.",
+    "section": "",
+    "options": [
+      {
+        "value": "false",
+        "label": "Off"
+      },
+      {
+        "value": "true",
+        "label": "On"
+      }
+    ]
+  },
+  {
+    "game": "rust",
+    "id": "background-limit",
+    "title": "Limit frames in the background",
+    "category": "Game utilities",
+    "tab": "tweaks",
+    "key": "fps.limitinbackground",
+    "kind": "select",
+    "default": "True",
+    "description": "Enable the game\u2019s background frame limiter when you switch windows.",
+    "tradeoff": "Reduces unnecessary rendering while unfocused; does not boost foreground FPS.",
+    "section": "",
+    "options": [
+      {
+        "value": "True",
+        "label": "On"
+      },
+      {
+        "value": "False",
+        "label": "Off"
+      }
+    ]
+  },
+  {
+    "game": "rust",
+    "id": "menu-limit",
+    "title": "Limit frames in menus",
+    "category": "Game utilities",
+    "tab": "tweaks",
+    "key": "fps.limitinmenu",
+    "kind": "select",
+    "default": "True",
+    "description": "Enable the game\u2019s menu frame limiter.",
+    "tradeoff": "Reduces rendering load in menus; the game controls the limiter target.",
+    "section": "",
+    "options": [
+      {
+        "value": "True",
+        "label": "On"
+      },
+      {
+        "value": "False",
+        "label": "Off"
+      }
+    ]
+  },
+  {
+    "game": "warthunder",
+    "id": "background-updates",
+    "title": "Disable launcher background updates",
+    "category": "Game utilities",
+    "tab": "tweaks",
+    "key": "bg_update",
+    "kind": "select",
+    "default": "no",
+    "description": "Turn off background updating in the selected War Thunder launcher config.",
+    "tradeoff": "You will need to open the launcher to download updates. Close the game and launcher first.",
+    "section": "launcher",
+    "options": [
+      {
+        "value": "no",
+        "label": "Off"
+      },
+      {
+        "value": "yes",
+        "label": "On"
+      }
+    ],
+    "blkType": "b"
+  },
+  {
+    "game": "warthunder",
+    "id": "launcher-startup",
+    "title": "Disable launcher auto-start",
+    "category": "Game utilities",
+    "tab": "tweaks",
+    "key": "startup_with_windows",
+    "kind": "select",
+    "default": "no",
+    "description": "Turn off the launcher\u2019s own start-with-Windows preference.",
+    "tradeoff": "Takes effect when the launcher next reads its config; does not remove shortcuts you added yourself.",
+    "section": "launcher",
+    "options": [
+      {
+        "value": "no",
+        "label": "Off"
+      },
+      {
+        "value": "yes",
+        "label": "On"
+      }
+    ],
+    "blkType": "b"
+  },
+  {
+    "game": "rust",
+    "id": "shadow-distance",
+    "title": "Shorter shadow draw distance",
+    "category": "Shadows",
+    "key": "graphics.shadowdistance",
+    "kind": "select",
+    "default": "100",
+    "description": "Restrict shadow rendering to 100 metres instead of drawing distant shadows.",
+    "tradeoff": "Distant shadows disappear sooner. Compare the same location in game.",
+    "section": "",
+    "options": [
+      {
+        "value": "50",
+        "label": "50 m"
+      },
+      {
+        "value": "100",
+        "label": "100 m"
+      },
+      {
+        "value": "200",
+        "label": "200 m"
+      },
+      {
+        "value": "400",
+        "label": "400 m"
+      }
+    ]
+  },
+  {
+    "game": "rust",
+    "id": "shadow-lights",
+    "title": "Disable extra shadow-casting lights",
+    "category": "Shadows",
+    "key": "graphics.shadowlights",
+    "kind": "select",
+    "default": "0",
+    "description": "Set the maximum additional shadow lights to zero.",
+    "tradeoff": "Local lights remain, but their extra dynamic shadows are reduced.",
+    "section": "",
+    "options": [
+      {
+        "value": "0",
+        "label": "0"
+      }
+    ]
+  },
+  {
+    "game": "rust",
+    "id": "parallax",
+    "title": "Disable parallax surface detail",
+    "category": "Rendering",
+    "key": "graphics.parallax",
+    "kind": "select",
+    "default": "0",
+    "description": "Remove the parallax depth effect on supported surfaces.",
+    "tradeoff": "Surfaces appear flatter; geometry and gameplay are unchanged.",
+    "section": "",
+    "options": [
+      {
+        "value": "0",
+        "label": "0"
+      }
+    ]
+  },
+  {
+    "game": "rust",
+    "id": "planar-reflections",
+    "title": "Disable planar reflections",
+    "category": "Rendering",
+    "key": "reflection.planarreflections",
+    "kind": "select",
+    "default": "False",
+    "description": "Stop the planar reflection rendering pass.",
+    "tradeoff": "Reflective surfaces lose this reflection layer.",
+    "section": "",
+    "options": [
+      {
+        "value": "False",
+        "label": "False"
+      },
+      {
+        "value": "True",
+        "label": "On"
+      }
+    ]
+  },
+  {
+    "game": "warthunder",
+    "id": "rt-ao",
+    "title": "Disable ray-traced ambient occlusion",
+    "category": "Ray tracing",
+    "key": "RTAOQuality",
+    "kind": "select",
+    "default": "off",
+    "description": "Disable the ray-traced ambient-occlusion pass.",
+    "tradeoff": "Only changes workload when this feature was active. Contact lighting becomes simpler.",
+    "section": "graphics",
+    "options": [
+      {
+        "value": "off",
+        "label": "off"
+      }
+    ],
+    "blkType": "t"
+  },
+  {
+    "game": "warthunder",
+    "id": "rt-reflections",
+    "title": "Disable ray-traced reflections",
+    "category": "Ray tracing",
+    "key": "RTRQuality",
+    "kind": "select",
+    "default": "off",
+    "description": "Disable ray-traced reflections in the selected graphics profile.",
+    "tradeoff": "Reflections use the remaining enabled rendering methods.",
+    "section": "graphics",
+    "options": [
+      {
+        "value": "off",
+        "label": "off"
+      }
+    ],
+    "blkType": "t"
+  },
+  {
+    "game": "warthunder",
+    "id": "rt-global-light",
+    "title": "Disable path-traced global illumination",
+    "category": "Ray tracing",
+    "key": "PTGIQuality",
+    "kind": "select",
+    "default": "off",
+    "description": "Switch off path-traced global illumination.",
+    "tradeoff": "Changes indirect lighting when the feature was enabled.",
+    "section": "graphics",
+    "options": [
+      {
+        "value": "off",
+        "label": "off"
+      }
+    ],
+    "blkType": "t"
+  },
+  {
+    "game": "warthunder",
+    "id": "rt-water",
+    "title": "Disable ray-traced water reflections",
+    "category": "Ray tracing",
+    "key": "RTRWater",
+    "kind": "select",
+    "default": "no",
+    "description": "Disable the ray-traced water reflection option.",
+    "tradeoff": "Affects reflective water when using the ray-tracing renderer.",
+    "section": "graphics",
+    "options": [
+      {
+        "value": "no",
+        "label": "no"
+      },
+      {
+        "value": "yes",
+        "label": "On"
+      }
+    ],
+    "blkType": "b"
+  },
+  {
+    "game": "warthunder",
+    "id": "shore-effects",
+    "title": "Reduce shoreline effects",
+    "category": "Rendering",
+    "key": "advancedShore",
+    "kind": "select",
+    "default": "no",
+    "description": "Turn off the advanced shoreline rendering effect.",
+    "tradeoff": "Shoreline visuals become simpler.",
+    "section": "graphics",
+    "options": [
+      {
+        "value": "no",
+        "label": "no"
+      },
+      {
+        "value": "yes",
+        "label": "On"
+      }
+    ],
+    "blkType": "b"
+  },
+  {
+    "game": "warthunder",
+    "id": "water-effects",
+    "title": "Lower water-effects quality",
+    "category": "Rendering",
+    "key": "waterEffectsQuality",
+    "kind": "select",
+    "default": "low",
+    "description": "Use the low quality level for water effects.",
+    "tradeoff": "Water effects lose detail.",
+    "section": "graphics",
+    "options": [
+      {
+        "value": "low",
+        "label": "low"
+      }
+    ],
+    "blkType": "t"
+  },
+  {
+    "game": "dbd",
+    "id": "shadows",
+    "title": "Shadow workload",
+    "key": "sg.ShadowQuality",
+    "section": "ScalabilityGroups",
+    "kind": "select",
+    "options": [
+      {
+        "value": "0",
+        "label": "Low"
+      },
+      {
+        "value": "1",
+        "label": "Medium"
+      },
+      {
+        "value": "2",
+        "label": "High"
+      },
+      {
+        "value": "3",
+        "label": "Ultra"
+      }
+    ],
+    "default": "0",
+    "description": "Adjust this Unreal scalability group in your existing DBD profile.",
+    "tradeoff": "Lower quality can reduce detail. DBD may clamp or rewrite values; compare in the same trial.",
+    "category": "Trial performance"
+  },
+  {
+    "game": "dbd",
+    "id": "effects",
+    "title": "Effects workload",
+    "key": "sg.EffectsQuality",
+    "section": "ScalabilityGroups",
+    "kind": "select",
+    "options": [
+      {
+        "value": "0",
+        "label": "Low"
+      },
+      {
+        "value": "1",
+        "label": "Medium"
+      },
+      {
+        "value": "2",
+        "label": "High"
+      },
+      {
+        "value": "3",
+        "label": "Ultra"
+      }
+    ],
+    "default": "0",
+    "description": "Adjust this Unreal scalability group in your existing DBD profile.",
+    "tradeoff": "Lower quality can reduce detail. DBD may clamp or rewrite values; compare in the same trial.",
+    "category": "Trial performance"
+  },
+  {
+    "game": "dbd",
+    "id": "post",
+    "title": "Post-processing",
+    "key": "sg.PostProcessQuality",
+    "section": "ScalabilityGroups",
+    "kind": "select",
+    "options": [
+      {
+        "value": "0",
+        "label": "Low"
+      },
+      {
+        "value": "1",
+        "label": "Medium"
+      },
+      {
+        "value": "2",
+        "label": "High"
+      },
+      {
+        "value": "3",
+        "label": "Ultra"
+      }
+    ],
+    "default": "0",
+    "description": "Adjust this Unreal scalability group in your existing DBD profile.",
+    "tradeoff": "Lower quality can reduce detail. DBD may clamp or rewrite values; compare in the same trial.",
+    "category": "Trial performance"
+  },
+  {
+    "game": "dbd",
+    "id": "textures",
+    "title": "Texture budget",
+    "key": "sg.TextureQuality",
+    "section": "ScalabilityGroups",
+    "kind": "select",
+    "options": [
+      {
+        "value": "0",
+        "label": "Low"
+      },
+      {
+        "value": "1",
+        "label": "Medium"
+      },
+      {
+        "value": "2",
+        "label": "High"
+      },
+      {
+        "value": "3",
+        "label": "Ultra"
+      }
+    ],
+    "default": "1",
+    "description": "Adjust this Unreal scalability group in your existing DBD profile.",
+    "tradeoff": "Lower quality can reduce detail. DBD may clamp or rewrite values; compare in the same trial.",
+    "category": "Trial performance"
+  },
+  {
+    "game": "dbd",
+    "id": "foliage",
+    "title": "Foliage quality",
+    "key": "sg.FoliageQuality",
+    "section": "ScalabilityGroups",
+    "kind": "select",
+    "options": [
+      {
+        "value": "0",
+        "label": "Low"
+      },
+      {
+        "value": "1",
+        "label": "Medium"
+      },
+      {
+        "value": "2",
+        "label": "High"
+      },
+      {
+        "value": "3",
+        "label": "Ultra"
+      }
+    ],
+    "default": "0",
+    "description": "Adjust this Unreal scalability group in your existing DBD profile.",
+    "tradeoff": "Lower quality can reduce detail. DBD may clamp or rewrite values; compare in the same trial.",
+    "category": "Trial performance"
+  },
+  {
+    "game": "dbd",
+    "id": "distance",
+    "title": "View distance quality",
+    "key": "sg.ViewDistanceQuality",
+    "section": "ScalabilityGroups",
+    "kind": "select",
+    "options": [
+      {
+        "value": "0",
+        "label": "Low"
+      },
+      {
+        "value": "1",
+        "label": "Medium"
+      },
+      {
+        "value": "2",
+        "label": "High"
+      },
+      {
+        "value": "3",
+        "label": "Ultra"
+      }
+    ],
+    "default": "1",
+    "description": "Adjust this Unreal scalability group in your existing DBD profile.",
+    "tradeoff": "Lower quality can reduce detail. DBD may clamp or rewrite values; compare in the same trial.",
+    "category": "Trial performance"
+  },
+  {
+    "game": "apex",
+    "id": "volumetric",
+    "title": "Volumetric lighting",
+    "key": "setting.volumetric_lighting",
+    "section": "VideoConfig",
+    "kind": "select",
+    "options": [
+      {
+        "value": "0",
+        "label": "Off"
+      },
+      {
+        "value": "1",
+        "label": "On"
+      }
+    ],
+    "default": "0",
+    "description": "Disable volumetric light effects.",
+    "tradeoff": "Flatter lighting.",
+    "category": "Video workload"
+  },
+  {
+    "game": "apex",
+    "id": "ao",
+    "title": "Ambient occlusion",
+    "key": "setting.ssao_quality",
+    "section": "VideoConfig",
+    "kind": "select",
+    "options": [
+      {
+        "value": "0",
+        "label": "Off"
+      },
+      {
+        "value": "1",
+        "label": "Low"
+      },
+      {
+        "value": "2",
+        "label": "Medium"
+      },
+      {
+        "value": "3",
+        "label": "High"
+      }
+    ],
+    "default": "0",
+    "description": "Reduce screen-space contact shading.",
+    "tradeoff": "Less depth in shaded corners.",
+    "category": "Video workload"
+  },
+  {
+    "game": "apex",
+    "id": "ragdolls",
+    "title": "Ragdoll workload",
+    "key": "setting.cl_ragdoll_maxcount",
+    "section": "VideoConfig",
+    "kind": "select",
+    "options": [
+      {
+        "value": "0",
+        "label": "None"
+      },
+      {
+        "value": "8",
+        "label": "Low"
+      },
+      {
+        "value": "20",
+        "label": "High"
+      }
+    ],
+    "default": "8",
+    "description": "Cap simulated ragdolls at the low video setting.",
+    "tradeoff": "Fewer persistent ragdolls.",
+    "category": "Video workload"
+  },
+  {
+    "game": "apex",
+    "id": "particles",
+    "title": "Effects detail",
+    "key": "setting.particle_cpu_level",
+    "section": "VideoConfig",
+    "kind": "select",
+    "options": [
+      {
+        "value": "0",
+        "label": "Low"
+      },
+      {
+        "value": "1",
+        "label": "Medium"
+      },
+      {
+        "value": "2",
+        "label": "High"
+      }
+    ],
+    "default": "0",
+    "description": "Lower particle simulation detail.",
+    "tradeoff": "Simpler effects.",
+    "category": "Video workload"
+  },
+  {
+    "game": "apex",
+    "id": "decals",
+    "title": "Impact marks",
+    "key": "setting.r_decals",
+    "section": "VideoConfig",
+    "kind": "select",
+    "options": [
+      {
+        "value": "0",
+        "label": "Off"
+      },
+      {
+        "value": "256",
+        "label": "Low"
+      },
+      {
+        "value": "1024",
+        "label": "High"
+      }
+    ],
+    "default": "0",
+    "description": "Reduce persistent impact decals.",
+    "tradeoff": "Fewer marks on surfaces.",
+    "category": "Video workload"
+  },
+  {
+    "game": "apex",
+    "id": "vsync",
+    "title": "V-Sync",
+    "key": "setting.mat_vsync_mode",
+    "section": "VideoConfig",
+    "kind": "select",
+    "options": [
+      {
+        "value": "0",
+        "label": "Off"
+      },
+      {
+        "value": "1",
+        "label": "Double buffered"
+      },
+      {
+        "value": "2",
+        "label": "Triple buffered"
+      }
+    ],
+    "default": "0",
+    "description": "Turn off V-Sync for a latency comparison.",
+    "tradeoff": "Can introduce tearing; keep it on if you prefer.",
+    "category": "Video workload"
+  },
+  {
+    "game": "cod",
+    "id": "water-caustics",
+    "title": "Water caustics",
+    "key": "WaterCausticsMode",
+    "section": "",
+    "kind": "select",
+    "options": [
+      {
+        "value": "Off",
+        "label": "Off"
+      },
+      {
+        "value": "Low Quality",
+        "label": "Low"
+      },
+      {
+        "value": "High Quality",
+        "label": "High"
+      }
+    ],
+    "default": "Off",
+    "description": "Disable the water-caustics rendering pass.",
+    "tradeoff": "Simpler light patterns under water.",
+    "category": "Atmosphere"
+  },
+  {
+    "game": "cod",
+    "id": "water-wetness",
+    "title": "Wave wetness",
+    "key": "WaterWaveWetness",
+    "section": "",
+    "kind": "select",
+    "options": [
+      {
+        "value": "false",
+        "label": "Off"
+      },
+      {
+        "value": "true",
+        "label": "On"
+      }
+    ],
+    "default": "false",
+    "description": "Disable persistent wetness from water waves.",
+    "tradeoff": "Less wet-surface detail.",
+    "category": "Atmosphere"
+  },
+  {
+    "game": "cod",
+    "id": "weather",
+    "title": "Weather grid volumes",
+    "key": "WeatherGridVolumesQuality",
+    "section": "",
+    "kind": "select",
+    "options": [
+      {
+        "value": "Off",
+        "label": "Off"
+      },
+      {
+        "value": "Low",
+        "label": "Low"
+      },
+      {
+        "value": "Medium",
+        "label": "Medium"
+      },
+      {
+        "value": "High",
+        "label": "High"
+      },
+      {
+        "value": "Ultra",
+        "label": "Ultra"
+      }
+    ],
+    "default": "Off",
+    "description": "Disable weather grid volumes in a matching CoD24/25 profile.",
+    "tradeoff": "Reduced atmospheric effects. Version-specific, not supported by every CoD title.",
+    "category": "Atmosphere"
+  },
+  {
+    "game": "dbd",
+    "id": "resolution-scale",
+    "title": "Render resolution",
+    "key": "sg.ResolutionQuality",
+    "section": "ScalabilityGroups",
+    "kind": "select",
+    "options": [
+      {
+        "value": "50",
+        "label": "50%"
+      },
+      {
+        "value": "67",
+        "label": "67%"
+      },
+      {
+        "value": "75",
+        "label": "75%"
+      },
+      {
+        "value": "85",
+        "label": "85%"
+      },
+      {
+        "value": "100",
+        "label": "100%"
+      }
+    ],
+    "default": "85",
+    "description": "Reduce internal render resolution while keeping the display resolution unchanged.",
+    "tradeoff": "Softer image. In-game auto-adjustment or an upscaler may override this value.",
+    "category": "Graphics"
+  },
+  {
+    "game": "dbd",
+    "id": "anti-aliasing",
+    "title": "Anti-aliasing quality",
+    "key": "sg.AntiAliasingQuality",
+    "section": "ScalabilityGroups",
+    "kind": "select",
+    "options": [
+      {
+        "value": "0",
+        "label": "Off / minimum"
+      },
+      {
+        "value": "1",
+        "label": "Low"
+      },
+      {
+        "value": "2",
+        "label": "Medium"
+      },
+      {
+        "value": "3",
+        "label": "High"
+      }
+    ],
+    "default": "1",
+    "description": "Reduce the existing Unreal anti-aliasing quality group.",
+    "tradeoff": "More jagged edges or shimmering. Available techniques are controlled by the game.",
+    "category": "Graphics"
+  },
+  {
+    "game": "apex",
+    "id": "sun-coverage",
+    "title": "Sun shadow coverage",
+    "key": "setting.csm_coverage",
+    "section": "VideoConfig",
+    "kind": "select",
+    "options": [
+      {
+        "value": "0",
+        "label": "Minimum"
+      },
+      {
+        "value": "1",
+        "label": "Low"
+      },
+      {
+        "value": "2",
+        "label": "High"
+      }
+    ],
+    "default": "1",
+    "description": "Reduce the area covered by sun shadow cascades.",
+    "tradeoff": "Less distant shadow coverage.",
+    "category": "Graphics"
+  },
+  {
+    "game": "apex",
+    "id": "sun-detail",
+    "title": "Sun shadow detail",
+    "key": "setting.csm_cascade_res",
+    "section": "VideoConfig",
+    "kind": "select",
+    "options": [
+      {
+        "value": "256",
+        "label": "256"
+      },
+      {
+        "value": "512",
+        "label": "512 \u2014 low"
+      },
+      {
+        "value": "1024",
+        "label": "1024"
+      },
+      {
+        "value": "2048",
+        "label": "2048"
+      }
+    ],
+    "default": "512",
+    "description": "Reduce cascade shadow-map resolution.",
+    "tradeoff": "Softer or blockier sun shadows.",
+    "category": "Graphics"
+  },
+  {
+    "game": "apex",
+    "id": "spot-shadows",
+    "title": "Spot shadows",
+    "key": "setting.shadow_enable",
+    "section": "VideoConfig",
+    "kind": "select",
+    "options": [
+      {
+        "value": "0",
+        "label": "Disabled"
+      },
+      {
+        "value": "1",
+        "label": "Enabled"
+      }
+    ],
+    "default": "0",
+    "description": "Disable the existing spot-shadow setting.",
+    "tradeoff": "Local lights lose shadow detail.",
+    "category": "Graphics"
+  },
+  {
+    "game": "apex",
+    "id": "dynamic-shadows",
+    "title": "Dynamic spot shadow budget",
+    "key": "setting.shadow_maxdynamic",
+    "section": "VideoConfig",
+    "kind": "select",
+    "options": [
+      {
+        "value": "0",
+        "label": "Disabled"
+      },
+      {
+        "value": "1",
+        "label": "1"
+      },
+      {
+        "value": "2",
+        "label": "2"
+      },
+      {
+        "value": "4",
+        "label": "4"
+      }
+    ],
+    "default": "0",
+    "description": "Set the existing dynamic spot-shadow budget to zero.",
+    "tradeoff": "Moving lights lose dynamic shadows.",
+    "category": "Graphics"
+  },
+  {
+    "game": "apex",
+    "id": "model-detail",
+    "title": "Model detail scale",
+    "key": "setting.r_lod_switch_scale",
+    "section": "VideoConfig",
+    "kind": "select",
+    "options": [
+      {
+        "value": "0.3",
+        "label": "0.3 \u2014 low"
+      },
+      {
+        "value": "0.6",
+        "label": "0.6"
+      },
+      {
+        "value": "1",
+        "label": "1 \u2014 high"
+      }
+    ],
+    "default": "0.3",
+    "description": "Reduce the existing level-of-detail switch scale.",
+    "tradeoff": "Models simplify sooner; more visible detail transitions.",
+    "category": "Graphics"
+  },
+  {
+    "game": "apex",
+    "id": "texture-budget",
+    "title": "Texture streaming budget",
+    "key": "setting.stream_memory",
+    "section": "VideoConfig",
+    "kind": "select",
+    "options": [
+      {
+        "value": "0",
+        "label": "None"
+      },
+      {
+        "value": "160000",
+        "label": "Low budget \u2014 160000 config units"
+      },
+      {
+        "value": "300000",
+        "label": "300000 config units"
+      },
+      {
+        "value": "600000",
+        "label": "600000 config units"
+      }
+    ],
+    "default": "160000",
+    "description": "Reduce the texture-streaming budget saved by Apex. Values are game config units, not bytes of GPU VRAM.",
+    "tradeoff": "Lower texture sharpness and possible streaming pop-in. Check the in-game budget after relaunch.",
+    "category": "Graphics"
+  },
+  {
+    "game": "cod",
+    "id": "shadow-quality",
+    "title": "Shadow quality",
+    "key": "ShadowQuality",
+    "section": "",
+    "kind": "select",
+    "options": [
+      {
+        "value": "Very_Low",
+        "label": "Very Low"
+      },
+      {
+        "value": "Low",
+        "label": "Low"
+      },
+      {
+        "value": "Medium",
+        "label": "Medium"
+      },
+      {
+        "value": "High",
+        "label": "High"
+      },
+      {
+        "value": "Very_High",
+        "label": "Very High"
+      }
+    ],
+    "default": "Very_Low",
+    "description": "Lower shadow quality in a matching CoD24/25 configuration.",
+    "tradeoff": "Less detailed shadows.",
+    "category": "Graphics"
+  },
+  {
+    "game": "cod",
+    "id": "volumetric-quality",
+    "title": "Volumetric quality",
+    "key": "VolumetricQuality",
+    "section": "",
+    "kind": "select",
+    "options": [
+      {
+        "value": "QUALITY_LOW",
+        "label": "Low"
+      },
+      {
+        "value": "QUALITY_MEDIUM",
+        "label": "Medium"
+      },
+      {
+        "value": "QUALITY_HIGH",
+        "label": "High"
+      }
+    ],
+    "default": "QUALITY_LOW",
+    "description": "Reduce volumetric rendering quality.",
+    "tradeoff": "Simpler volumetric lighting and atmospheric detail.",
+    "category": "Graphics"
+  },
+  {
+    "game": "cod",
+    "id": "shader-quality",
+    "title": "Shader quality",
+    "key": "ShaderQuality",
+    "section": "",
+    "kind": "select",
+    "options": [
+      {
+        "value": "Low",
+        "label": "Low"
+      },
+      {
+        "value": "Medium",
+        "label": "Medium"
+      },
+      {
+        "value": "Default",
+        "label": "Default"
+      }
+    ],
+    "default": "Low",
+    "description": "Select the existing Low shader-quality option.",
+    "tradeoff": "Simpler material shading. Let any required shader preloading finish in game.",
+    "category": "Graphics"
+  },
+  {
+    "game": "cod",
+    "id": "subdivision",
+    "title": "Surface subdivision",
+    "key": "SubdivisionLevel",
+    "section": "",
+    "kind": "select",
+    "options": [
+      {
+        "value": "0",
+        "label": "0"
+      },
+      {
+        "value": "1",
+        "label": "1"
+      },
+      {
+        "value": "2",
+        "label": "2"
+      },
+      {
+        "value": "3",
+        "label": "3"
+      },
+      {
+        "value": "4",
+        "label": "4"
+      },
+      {
+        "value": "5",
+        "label": "5"
+      },
+      {
+        "value": "6",
+        "label": "6"
+      },
+      {
+        "value": "7",
+        "label": "7"
+      },
+      {
+        "value": "8",
+        "label": "8"
+      }
+    ],
+    "default": "0",
+    "description": "Reduce surface subdivision using the existing supported setting.",
+    "tradeoff": "Less surface geometry detail. Unsupported keys stay unavailable.",
+    "category": "Graphics"
+  }
+]

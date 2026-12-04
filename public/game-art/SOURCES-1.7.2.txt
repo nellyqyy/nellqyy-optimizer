@@ -1,0 +1,8 @@
+Publisher logos added for game identification; displayed over black backgrounds.
+Elden Ring: https://cdn.akamai.steamstatic.com/steam/apps/1245620/logo.png
+Ghost of Tsushima: https://cdn.akamai.steamstatic.com/steam/apps/2215430/logo.png
+Dota 2: https://cdn.akamai.steamstatic.com/steam/apps/570/logo.png
+EA Sports FC 27: https://drop-assets.ea.com/images/3r1oQR79MwAZuzpQUpeqWr/08c606b8046d11071ca14a3a51e92edc/fc-27-logo-horizontal.png
+Modern Warfare 4: https://www.activision.com/content/dam/atvi/callofduty/cod-touchui/mw4/common/CODMW4_LOGO_PRIMARY_RGB_NEG.png
+Escape from Tarkov: https://www.escapefromtarkov.com/themes/eft/images/logo.png
+Artwork is owned by the respective publishers. No affiliation or endorsement.

@@ -1,0 +1,1050 @@
+{
+  "source": "https://www.vcrdb.net/?f=teams",
+  "retrieved": "2026-09-19",
+  "note": "Names and codes as listed by VCRDB; historical snapshots, not a claim about current player settings.",
+  "presets": [
+    {
+      "id": "vcrdb-31",
+      "name": "Shroud",
+      "style": "cross",
+      "code": "0;P;c;4;h;0;f;0;0l;5;0o;0;0a;1;0f;0;1b;0",
+      "source": "https://www.vcrdb.net/?id=31"
+    },
+    {
+      "id": "vcrdb-32",
+      "name": "Wardell",
+      "style": "cross",
+      "code": "0;P;c;5;h;0;f;0;0l;4;0o;2;0a;1;0f;0;1b;0",
+      "source": "https://www.vcrdb.net/?id=32"
+    },
+    {
+      "id": "vcrdb-33",
+      "name": "Nitro",
+      "style": "cross",
+      "code": "0;P;h;0;d;1;f;0;0t;1;0l;3;0a;1;0f;0;1b;0",
+      "source": "https://www.vcrdb.net/?id=33"
+    },
+    {
+      "id": "vcrdb-34",
+      "name": "Hiko",
+      "style": "cross",
+      "code": "0;P;c;1;h;0;d;1;z;1;f;0;0t;1;0l;2;0a;1;0f;0;1l;5;1o;4;1a;1;1m;0;1f;0",
+      "source": "https://www.vcrdb.net/?id=34"
+    },
+    {
+      "id": "vcrdb-44",
+      "name": "Asuna",
+      "style": "cross",
+      "code": "0;P;o;1;0t;1;0l;2;0a;1;0f;0;1b;0",
+      "source": "https://www.vcrdb.net/?id=44"
+    },
+    {
+      "id": "vcrdb-45",
+      "name": "Ethan",
+      "style": "cross",
+      "code": "0;P;o;1;0t;1;0l;2;0a;1;0f;0;1b;0",
+      "source": "https://www.vcrdb.net/?id=45"
+    },
+    {
+      "id": "vcrdb-46",
+      "name": "s0m",
+      "style": "cross",
+      "code": "0;P;c;1;h;0;0l;4;0a;1;0f;0;1b;0",
+      "source": "https://www.vcrdb.net/?id=46"
+    },
+    {
+      "id": "vcrdb-47",
+      "name": "Flexinja",
+      "style": "cross",
+      "code": "0;P;c;4;h;0;0l;5;0o;4;0a;1;1t;3;1l;0;1o;14;1a;0.34",
+      "source": "https://www.vcrdb.net/?id=47"
+    },
+    {
+      "id": "vcrdb-48",
+      "name": "stax",
+      "style": "cross",
+      "code": "0;P;c;4;h;0;f;0;s;0;0l;4;0o;2;0a;1;0f;0;1b;0",
+      "source": "https://www.vcrdb.net/?id=48"
+    },
+    {
+      "id": "vcrdb-49",
+      "name": "Rb",
+      "style": "cross",
+      "code": "0;P;c;5;h;0;f;0;0l;4;0o;2;0a;1;0f;0;1b;0",
+      "source": "https://www.vcrdb.net/?id=49"
+    },
+    {
+      "id": "vcrdb-50",
+      "name": "Zest",
+      "style": "cross",
+      "code": "0;P;c;1;o;1;f;0;0l;4;0a;1;0f;0;1b;0",
+      "source": "https://www.vcrdb.net/?id=50"
+    },
+    {
+      "id": "vcrdb-51",
+      "name": "BuZz",
+      "style": "cross",
+      "code": "0;P;c;5;o;1;f;0;0t;1;0l;2;0o;2;0a;1;0f;0;1b;0",
+      "source": "https://www.vcrdb.net/?id=51"
+    },
+    {
+      "id": "vcrdb-52",
+      "name": "MaKo",
+      "style": "cross",
+      "code": "0;P;c;1;o;1;f;0;0l;4;0a;1;0f;0;1b;0",
+      "source": "https://www.vcrdb.net/?id=52"
+    },
+    {
+      "id": "vcrdb-53",
+      "name": "Boaster",
+      "style": "dot",
+      "code": "0;P;c;1;o;1;d;1;0l;0;0o;2;0a;1;0f;0;1t;0;1l;0;1o;0;1a;0",
+      "source": "https://www.vcrdb.net/?id=53"
+    },
+    {
+      "id": "vcrdb-54",
+      "name": "Mistic",
+      "style": "cross",
+      "code": "0;P;o;1;f;0;0t;1;0l;2;0o;2;0a;1;0f;0;1b;0",
+      "source": "https://www.vcrdb.net/?id=54"
+    },
+    {
+      "id": "vcrdb-55",
+      "name": "Magnum",
+      "style": "dot",
+      "code": "0;P;c;1;o;1;d;1;z;3;0t;0;0l;0;0o;0;0a;0;1t;0;1l;0;1a;0",
+      "source": "https://www.vcrdb.net/?id=55"
+    },
+    {
+      "id": "vcrdb-56",
+      "name": "Derke",
+      "style": "dot",
+      "code": "0;P;o;1;d;1;f;0;s;0;0t;0;0l;1;0o;0;0a;1;0f;0;1t;0;1l;1;1o;0;1a;1;1m;0;1f;0",
+      "source": "https://www.vcrdb.net/?id=56"
+    },
+    {
+      "id": "vcrdb-57",
+      "name": "otom",
+      "style": "cross",
+      "code": "0;P;c;5;h;0;f;0;0t;1;0o;1;0a;1;0f;0;1b;0",
+      "source": "https://www.vcrdb.net/?id=57"
+    },
+    {
+      "id": "vcrdb-58",
+      "name": "NagZ",
+      "style": "dot",
+      "code": "0;P;c;1;o;1;d;1;0l;0;0o;2;0a;1;0f;0;1t;0;1l;0;1o;0;1a;0",
+      "source": "https://www.vcrdb.net/?id=58"
+    },
+    {
+      "id": "vcrdb-59",
+      "name": "Klaus",
+      "style": "cross",
+      "code": "0;P;c;1;o;1;0t;1;0l;3;0o;1;0a;1;0f;0;1t;0;1l;0;1a;0",
+      "source": "https://www.vcrdb.net/?id=59"
+    },
+    {
+      "id": "vcrdb-60",
+      "name": "Mazino",
+      "style": "cross",
+      "code": "0;P;c;1;h;0;0l;4;0o;2;0a;1;0f;0;1b;0",
+      "source": "https://www.vcrdb.net/?id=60"
+    },
+    {
+      "id": "vcrdb-61",
+      "name": "delz1k",
+      "style": "cross",
+      "code": "0;P;c;1;o;0;f;0;0l;3;0o;2;0a;1;0f;0;1b;0",
+      "source": "https://www.vcrdb.net/?id=61"
+    },
+    {
+      "id": "vcrdb-62",
+      "name": "keznit",
+      "style": "cross",
+      "code": "0;P;c;4;h;0;0b;0;1l;4;1o;2;1a;1;1m;0;1f;0",
+      "source": "https://www.vcrdb.net/?id=62"
+    },
+    {
+      "id": "vcrdb-63",
+      "name": "FNS",
+      "style": "cross",
+      "code": "0;P;c;1;o;1;0l;3;0o;5;0a;1;0f;0;1b;0",
+      "source": "https://www.vcrdb.net/?id=63"
+    },
+    {
+      "id": "vcrdb-64",
+      "name": "Victor",
+      "style": "cross",
+      "code": "0;P;h;0;f;0;0l;4;0a;1;0f;0;1b;0",
+      "source": "https://www.vcrdb.net/?id=64"
+    },
+    {
+      "id": "vcrdb-65",
+      "name": "crashies",
+      "style": "cross",
+      "code": "0;P;c;1;h;0;f;0;0l;4;0o;2;0a;1;0f;0;1b;0",
+      "source": "https://www.vcrdb.net/?id=65"
+    },
+    {
+      "id": "vcrdb-66",
+      "name": "yay",
+      "style": "cross",
+      "code": "0;P;h;0;f;0;0l;4;0o;0;0a;1;0f;0;1b;0",
+      "source": "https://www.vcrdb.net/?id=66"
+    },
+    {
+      "id": "vcrdb-67",
+      "name": "TenZ",
+      "style": "cross",
+      "code": "0;s;1;P;c;5;h;0;m;1;0l;4;0o;2;0a;1;0f;0;1b;0;S;c;4;o;1",
+      "source": "https://www.vcrdb.net/?id=67"
+    },
+    {
+      "id": "vcrdb-68",
+      "name": "ShahZaM",
+      "style": "cross",
+      "code": "0;P;c;1;o;1;f;0;0l;5;0a;0.5;0f;0;1b;0",
+      "source": "https://www.vcrdb.net/?id=68"
+    },
+    {
+      "id": "vcrdb-69",
+      "name": "SicK",
+      "style": "cross",
+      "code": "0;P;c;1;o;1;f;0;0l;3;0o;5;0a;1;0f;0;1t;0;1a;0.379",
+      "source": "https://www.vcrdb.net/?id=69"
+    },
+    {
+      "id": "vcrdb-70",
+      "name": "dapr",
+      "style": "cross",
+      "code": "0;P;c;1;o;1;f;0;0l;3;0o;5;0a;1;0f;0;1b;0",
+      "source": "https://www.vcrdb.net/?id=70"
+    },
+    {
+      "id": "vcrdb-71",
+      "name": "Sinatraa",
+      "style": "cross",
+      "code": "0;P;c;5;o;1;f;0;0t;1;0l;3;0a;1;0f;0;1b;0",
+      "source": "https://www.vcrdb.net/?id=71"
+    },
+    {
+      "id": "vcrdb-72",
+      "name": "cNed",
+      "style": "cross",
+      "code": "0;P;h;0;f;0;0l;5;0o;0;0a;1;0f;0;1b;0",
+      "source": "https://www.vcrdb.net/?id=72"
+    },
+    {
+      "id": "vcrdb-74",
+      "name": "Cryo",
+      "style": "cross",
+      "code": "0;P;c;5;h;0;f;0;0l;3;0o;2;0a;1;0f;0;1b;0",
+      "source": "https://www.vcrdb.net/?id=74"
+    },
+    {
+      "id": "vcrdb-75",
+      "name": "Mixwell",
+      "style": "cross",
+      "code": "0;P;h;0;f;0;0l;4;0a;1;0f;0;1b;0",
+      "source": "https://www.vcrdb.net/?id=75"
+    },
+    {
+      "id": "vcrdb-76",
+      "name": "nAts",
+      "style": "cross",
+      "code": "0;P;c;1;o;1;f;0;0t;1;0l;2;0o;2;0a;1;0f;0;1b;0",
+      "source": "https://www.vcrdb.net/?id=76"
+    },
+    {
+      "id": "vcrdb-77",
+      "name": "Subroza",
+      "style": "cross",
+      "code": "0;P;c;7;o;0.715;f;0;0t;1;0l;2;0a;1;0f;0;1b;0",
+      "source": "https://www.vcrdb.net/?id=77"
+    },
+    {
+      "id": "vcrdb-78",
+      "name": "ScreaM",
+      "style": "dot",
+      "code": "0;P;c;5;o;0.286;d;1;f;0;0t;0;0l;0;0o;0;0a;1;0f;0;1b;0",
+      "source": "https://www.vcrdb.net/?id=78"
+    },
+    {
+      "id": "vcrdb-79",
+      "name": "LuckeRRR",
+      "style": "dot",
+      "code": "0;P;c;1;h;0;d;1;a;0.98;0b;0;1b;0",
+      "source": "https://www.vcrdb.net/?id=79"
+    },
+    {
+      "id": "vcrdb-90",
+      "name": "Marved",
+      "style": "cross",
+      "code": "0;P;c;1;h;0;f;0;0l;3;0o;2;0a;1;0f;0;1b;0",
+      "source": "https://www.vcrdb.net/?id=90"
+    },
+    {
+      "id": "vcrdb-91",
+      "name": "Aspas",
+      "style": "dot",
+      "code": "0;P;c;5;o;1;d;1;z;3;f;0;0b;0;1b;0",
+      "source": "https://www.vcrdb.net/?id=91"
+    },
+    {
+      "id": "vcrdb-92",
+      "name": "LESS",
+      "style": "cross",
+      "code": "0;P;o;0;f;0;0t;1;0l;2;0o;0;0a;1;0f;0;1b;0",
+      "source": "https://www.vcrdb.net/?id=92"
+    },
+    {
+      "id": "vcrdb-93",
+      "name": "PANcada",
+      "style": "cross",
+      "code": "0;P;c;1;h;0;s;0;0l;3;0o;2;0a;1;0f;0;1b;0",
+      "source": "https://www.vcrdb.net/?id=93"
+    },
+    {
+      "id": "vcrdb-94",
+      "name": "Saadhak",
+      "style": "cross",
+      "code": "0;P;c;1;o;1;f;0;0l;4;0o;2;0a;1;0f;0;1b;0",
+      "source": "https://www.vcrdb.net/?id=94"
+    },
+    {
+      "id": "vcrdb-95",
+      "name": "Sacy",
+      "style": "cross",
+      "code": "0;P;h;0;f;0;0t;1;0l;4;0o;1;0a;1;0f;0;1t;3;1o;2;1a;1;1m;0;1f;0",
+      "source": "https://www.vcrdb.net/?id=95"
+    },
+    {
+      "id": "vcrdb-96",
+      "name": "neT",
+      "style": "cross",
+      "code": "0;P;c;1;h;0;m;1;0l;4;0o;2;0a;1;0f;0;1t;6;1l;0;1o;3;1a;0;1m;0;1f;0",
+      "source": "https://www.vcrdb.net/?id=96"
+    },
+    {
+      "id": "vcrdb-97",
+      "name": "valyn",
+      "style": "cross",
+      "code": "0;s;1;P;h;0;f;0;0l;5;0o;0;0a;1;0f;0;1b;0",
+      "source": "https://www.vcrdb.net/?id=97"
+    },
+    {
+      "id": "vcrdb-98",
+      "name": "JonahP",
+      "style": "cross",
+      "code": "0;P;c;5;o;1;0t;1;0l;3;0o;1;0a;1;0f;0;1b;0",
+      "source": "https://www.vcrdb.net/?id=98"
+    },
+    {
+      "id": "vcrdb-99",
+      "name": "Sayaplayer",
+      "style": "cross",
+      "code": "0;s;1;P;c;1;0t;1;0l;3;0o;1;0a;1;0f;0;1b;0;S;c;1;s;0.75;o;1",
+      "source": "https://www.vcrdb.net/?id=99"
+    },
+    {
+      "id": "vcrdb-100",
+      "name": "trent",
+      "style": "cross",
+      "code": "0;P;c;5;h;0;0l;4;0o;2;0a;1;0f;0;1a;0;1m;0;1f;0",
+      "source": "https://www.vcrdb.net/?id=100"
+    },
+    {
+      "id": "vcrdb-101",
+      "name": "Laz",
+      "style": "cross",
+      "code": "0;p;0;c;1;s;1;P;o;1;f;0;m;1;0t;1;0l;3;0a;1;0f;0;1b;0;A;c;7;o;0;d;1;z;3;m;1;0t;3;0l;2;0o;0;0a;0.5;0f;0;1b;0;S;d;0",
+      "source": "https://www.vcrdb.net/?id=101"
+    },
+    {
+      "id": "vcrdb-102",
+      "name": "Crow",
+      "style": "cross",
+      "code": "0;s;1;P;o;1;f;0;0t;1;0l;1;0o;1;0a;1;0f;0;1b;0;S;c;0;s;0.5;o;1",
+      "source": "https://www.vcrdb.net/?id=102"
+    },
+    {
+      "id": "vcrdb-103",
+      "name": "Dep",
+      "style": "cross",
+      "code": "0;s;1;P;o;0.1;f;0;s;0;0t;1;0l;2;0o;1;0a;1;0f;0;1b;0",
+      "source": "https://www.vcrdb.net/?id=103"
+    },
+    {
+      "id": "vcrdb-104",
+      "name": "SugarZ3ro",
+      "style": "cross",
+      "code": "0;P;c;1;o;1;f;0;0t;1;0l;2;0o;2;0a;1;0f;0;1b;0",
+      "source": "https://www.vcrdb.net/?id=104"
+    },
+    {
+      "id": "vcrdb-105",
+      "name": "Tennn",
+      "style": "cross",
+      "code": "0;P;h;0;0l;4;0o;0;0a;1;0f;0;1b;0",
+      "source": "https://www.vcrdb.net/?id=105"
+    },
+    {
+      "id": "vcrdb-106",
+      "name": "mindfreak",
+      "style": "cross",
+      "code": "0;P;c;1;o;0.723;f;0;0t;1;0l;2;0o;2;0a;1;0f;0;1b;0",
+      "source": "https://www.vcrdb.net/?id=106"
+    },
+    {
+      "id": "vcrdb-107",
+      "name": "f0rsakeN",
+      "style": "cross",
+      "code": "0;P;o;1;f;0;0t;1;0l;1;0o;4;0a;1;0f;0;1t;1;1l;1;1o;3;1a;0;1m;0;1f;0",
+      "source": "https://www.vcrdb.net/?id=107"
+    },
+    {
+      "id": "vcrdb-108",
+      "name": "Benkai",
+      "style": "dot",
+      "code": "0;P;c;5;o;1;d;1;f;0;0t;0;0l;0;0o;0;0a;0;0f;0;1b;0",
+      "source": "https://www.vcrdb.net/?id=108"
+    },
+    {
+      "id": "vcrdb-109",
+      "name": "d4v41",
+      "style": "cross",
+      "code": "0;s;1;P;h;0;0l;4;0o;2;0a;1;0f;0;1b;0",
+      "source": "https://www.vcrdb.net/?id=109"
+    },
+    {
+      "id": "vcrdb-110",
+      "name": "Jinggg",
+      "style": "cross",
+      "code": "0;s;1;P;c;1;o;1;0t;1;0l;2;0o;2;0a;1;0f;0;1b;0;S;c;5",
+      "source": "https://www.vcrdb.net/?id=110"
+    },
+    {
+      "id": "vcrdb-111",
+      "name": "Soulcas",
+      "style": "dot",
+      "code": "0;s;1;P;o;1;d;1;z;3;f;0;0b;0;1b;0;S;s;0.762",
+      "source": "https://www.vcrdb.net/?id=111"
+    },
+    {
+      "id": "vcrdb-112",
+      "name": "L1NK",
+      "style": "cross",
+      "code": "0;s;1;P;h;0;f;0;0l;4;0o;2;0a;1;0f;0;1b;0",
+      "source": "https://www.vcrdb.net/?id=112"
+    },
+    {
+      "id": "vcrdb-113",
+      "name": "Jamppi",
+      "style": "cross",
+      "code": "0;s;1;P;h;0;0t;1;0o;2;0a;1;0f;0;1t;0;1l;0;1o;0;1a;0;1m;0;1f;0;S;o;0.502",
+      "source": "https://www.vcrdb.net/?id=113"
+    },
+    {
+      "id": "vcrdb-114",
+      "name": "Nivera",
+      "style": "cross",
+      "code": "0;s;1;P;o;1;0t;1;0l;2;0o;2;0a;1;0f;0;1t;0;1l;0;1o;0;1a;0;S;c;1;o;0.5",
+      "source": "https://www.vcrdb.net/?id=114"
+    },
+    {
+      "id": "vcrdb-115",
+      "name": "Nukkye",
+      "style": "dot",
+      "code": "0;s;1;P;o;1;d;1;f;0;0b;0;1b;0;S;s;0.85;o;1",
+      "source": "https://www.vcrdb.net/?id=115"
+    },
+    {
+      "id": "vcrdb-116",
+      "name": "AvovA",
+      "style": "cross",
+      "code": "0;p;0;s;1;P;c;5;h;0;f;0;0l;4;0o;2;0a;1;0f;0;1b;0;A;o;1;d;1;0b;0;1b;0",
+      "source": "https://www.vcrdb.net/?id=116"
+    },
+    {
+      "id": "vcrdb-117",
+      "name": "Hoody",
+      "style": "dot",
+      "code": "0;s;1;P;o;1;d;1;f;0;0b;0;1b;0;S;s;0.85;o;1",
+      "source": "https://www.vcrdb.net/?id=117"
+    },
+    {
+      "id": "vcrdb-118",
+      "name": "Meddo",
+      "style": "cross",
+      "code": "0;P;c;1;h;0;0b;0;1l;3;1o;2;1a;1;1m;0;1f;0",
+      "source": "https://www.vcrdb.net/?id=118"
+    },
+    {
+      "id": "vcrdb-279",
+      "name": "Aleko",
+      "style": "cross",
+      "code": "0;P;h;0;0b;0;1t;1;1l;5;1o;2;1a;1;1m;0;1f;0",
+      "source": "https://www.vcrdb.net/?id=279"
+    },
+    {
+      "id": "vcrdb-391",
+      "name": "Mendo",
+      "style": "dot",
+      "code": "0;P;c;5;o;1;d;1;0t;0;0l;0;0o;0;0a;1;0f;0;1b;0",
+      "source": "https://www.vcrdb.net/?id=391"
+    },
+    {
+      "id": "vcrdb-392",
+      "name": "Redgar",
+      "style": "cross",
+      "code": "0;P;c;1;h;0;f;0;0t;1;0l;4;0o;0;0a;1;0f;0;1b;0",
+      "source": "https://www.vcrdb.net/?id=392"
+    },
+    {
+      "id": "vcrdb-393",
+      "name": "Chronicle",
+      "style": "cross",
+      "code": "0;P;c;1;o;1;f;0;0t;1;0l;4;0o;2;0a;1;0f;0;1b;0",
+      "source": "https://www.vcrdb.net/?id=393"
+    },
+    {
+      "id": "vcrdb-394",
+      "name": "D3ffo",
+      "style": "cross",
+      "code": "0;P;o;1;d;1;f;0;0t;1;0l;2;0o;2;0a;1;0f;0;1b;0",
+      "source": "https://www.vcrdb.net/?id=394"
+    },
+    {
+      "id": "vcrdb-395",
+      "name": "Sheydos",
+      "style": "dot",
+      "code": "0;P;c;7;t;2;o;1;d;1;f;0;0b;0;1b;0",
+      "source": "https://www.vcrdb.net/?id=395"
+    },
+    {
+      "id": "vcrdb-396",
+      "name": "Zombs",
+      "style": "cross",
+      "code": "0;P;h;0;f;0;0l;3;0o;2;0a;1;0f;0;1b;0",
+      "source": "https://www.vcrdb.net/?id=396"
+    },
+    {
+      "id": "vcrdb-397",
+      "name": "Kanpeki",
+      "style": "cross",
+      "code": "0;P;c;5;h;0;f;0;0l;4;0o;2;0a;1;0f;0;1b;0",
+      "source": "https://www.vcrdb.net/?id=397"
+    },
+    {
+      "id": "vcrdb-398",
+      "name": "Xeppaa",
+      "style": "cross",
+      "code": "0;P;h;0;f;0;0l;4;0o;2;0a;1;0f;0;1b;0",
+      "source": "https://www.vcrdb.net/?id=398"
+    },
+    {
+      "id": "vcrdb-399",
+      "name": "Mitch",
+      "style": "cross",
+      "code": "0;P;c;5;o;1;f;0;0l;4;0o;4;0a;1;0f;0;1b;0",
+      "source": "https://www.vcrdb.net/?id=399"
+    },
+    {
+      "id": "vcrdb-400",
+      "name": "Xeta",
+      "style": "cross",
+      "code": "0;P;c;1;o;1;f;0;0l;3;0o;5;0a;1;0f;0;1b;0",
+      "source": "https://www.vcrdb.net/?id=400"
+    },
+    {
+      "id": "vcrdb-401",
+      "name": "Vanity",
+      "style": "cross",
+      "code": "0;P;c;1;h;0;f;0;0t;3;0l;1;0o;0;0a;1;0f;0;1b;0",
+      "source": "https://www.vcrdb.net/?id=401"
+    },
+    {
+      "id": "vcrdb-402",
+      "name": "Leaf",
+      "style": "cross",
+      "code": "0;P;h;0;f;0;0l;4;0o;0;0a;1;0f;0;1b;0",
+      "source": "https://www.vcrdb.net/?id=402"
+    },
+    {
+      "id": "vcrdb-403",
+      "name": "Starxo",
+      "style": "cross",
+      "code": "0;P;h;0;f;0;0l;4;0a;1;0f;0;1b;0",
+      "source": "https://www.vcrdb.net/?id=403"
+    },
+    {
+      "id": "vcrdb-404",
+      "name": "Kiles",
+      "style": "cross",
+      "code": "0;P;c;1;h;0;f;0;0t;1;0l;3;0o;2;0a;1;0f;0;1b;0",
+      "source": "https://www.vcrdb.net/?id=404"
+    },
+    {
+      "id": "vcrdb-405",
+      "name": "BONECOLD",
+      "style": "cross",
+      "code": "0;P;c;1;h;0;f;0;0l;2;0o;1;0a;1;0f;0;1b;0",
+      "source": "https://www.vcrdb.net/?id=405"
+    },
+    {
+      "id": "vcrdb-406",
+      "name": "Zeek",
+      "style": "dot",
+      "code": "0;P;c;7;o;1;d;1;f;0;0b;0;1b;0",
+      "source": "https://www.vcrdb.net/?id=406"
+    },
+    {
+      "id": "vcrdb-407",
+      "name": "Nadeshot",
+      "style": "cross",
+      "code": "0;P;h;0;f;0;0l;4;0o;0;0a;1;0f;0;1b;0",
+      "source": "https://www.vcrdb.net/?id=407"
+    },
+    {
+      "id": "vcrdb-408",
+      "name": "Rhyme",
+      "style": "cross",
+      "code": "0;P;c;4;h;0;d;1;z;1;f;0;0l;5;0o;2;0a;1;0f;0;1t;3;1o;3;1a;1;1m;0;1f;0",
+      "source": "https://www.vcrdb.net/?id=408"
+    },
+    {
+      "id": "vcrdb-409",
+      "name": "ANGE1",
+      "style": "cross",
+      "code": "0;P;c;7;h;0;f;0;0l;4;0o;0;0a;1;0f;0;1b;0",
+      "source": "https://www.vcrdb.net/?id=409"
+    },
+    {
+      "id": "vcrdb-410",
+      "name": "Shao",
+      "style": "cross",
+      "code": "0;P;c;5;h;0;d;1;f;0;0l;4;0o;0;0a;1;0f;0;1b;0",
+      "source": "https://www.vcrdb.net/?id=410"
+    },
+    {
+      "id": "vcrdb-411",
+      "name": "Ardiis",
+      "style": "cross",
+      "code": "0;P;c;5;h;0;f;0;0t;1;0l;0;0o;0;0a;1;0f;0;1t;1;1o;1;1a;1;1m;0;1f;0",
+      "source": "https://www.vcrdb.net/?id=411"
+    },
+    {
+      "id": "vcrdb-412",
+      "name": "Zyppan",
+      "style": "cross",
+      "code": "0;P;h;0;f;0;0l;4;0o;2;0a;1;0f;0;1b;0",
+      "source": "https://www.vcrdb.net/?id=412"
+    },
+    {
+      "id": "vcrdb-413",
+      "name": "Corey",
+      "style": "cross",
+      "code": "0;P;c;5;h;0;f;0;0l;3;0o;2;0a;1;0f;0;1b;0",
+      "source": "https://www.vcrdb.net/?id=413"
+    },
+    {
+      "id": "vcrdb-414",
+      "name": "Myth",
+      "style": "cross",
+      "code": "0;P;c;5;o;1;0l;3;0o;4;0a;1;0f;0;1b;0",
+      "source": "https://www.vcrdb.net/?id=414"
+    },
+    {
+      "id": "vcrdb-415",
+      "name": "Zander",
+      "style": "cross",
+      "code": "0;P;h;0;f;0;0l;5;0o;0;0a;1;0f;0;1b;0",
+      "source": "https://www.vcrdb.net/?id=415"
+    },
+    {
+      "id": "vcrdb-416",
+      "name": "Effys",
+      "style": "cross",
+      "code": "0;P;c;1;h;0;f;0;0l;5;0o;2;0a;1;0f;0;1b;0",
+      "source": "https://www.vcrdb.net/?id=416"
+    },
+    {
+      "id": "vcrdb-417",
+      "name": "Zellsis",
+      "style": "cross",
+      "code": "0;P;c;4;h;0;f;0;0l;4;0o;2;0a;1;0f;0;1b;0",
+      "source": "https://www.vcrdb.net/?id=417"
+    },
+    {
+      "id": "vcrdb-418",
+      "name": "Wippie",
+      "style": "cross",
+      "code": "0;P;c;4;o;1;f;0;0t;1;0l;4;0o;0;0a;1;0f;0;1b;0",
+      "source": "https://www.vcrdb.net/?id=418"
+    },
+    {
+      "id": "vcrdb-419",
+      "name": "Hazed",
+      "style": "cross",
+      "code": "0;P;c;7;h;0;f;0;0l;3;0o;2;0a;1;0f;0;1b;0",
+      "source": "https://www.vcrdb.net/?id=419"
+    },
+    {
+      "id": "vcrdb-420",
+      "name": "Lowel",
+      "style": "cross",
+      "code": "0;P;h;0;f;0;0l;4;0o;2;0a;1;0f;0;1b;0",
+      "source": "https://www.vcrdb.net/?id=420"
+    },
+    {
+      "id": "vcrdb-421",
+      "name": "Keloqz",
+      "style": "cross",
+      "code": "0;P;c;5;h;0;d;1;z;1;a;0;f;0;0l;4;0o;2;0a;1;0f;0;1b;0",
+      "source": "https://www.vcrdb.net/?id=421"
+    },
+    {
+      "id": "vcrdb-422",
+      "name": "ZachaREEE",
+      "style": "cross",
+      "code": "0;P;c;5;h;0;f;0;0t;1;0l;4;0o;2;0a;1;0f;0;1b;0",
+      "source": "https://www.vcrdb.net/?id=422"
+    },
+    {
+      "id": "vcrdb-423",
+      "name": "Babybay",
+      "style": "cross",
+      "code": "0;P;c;5;h;0;f;0;0l;4;0o;2;0a;1;0f;0;1t;0;1l;0;1o;0;1a;0;1m;0;1f;0",
+      "source": "https://www.vcrdb.net/?id=423"
+    },
+    {
+      "id": "vcrdb-424",
+      "name": "Dicey",
+      "style": "cross",
+      "code": "0;P;c;5;h;0;f;0;0t;1;0l;3;0o;1;0a;1;0f;0;1b;0",
+      "source": "https://www.vcrdb.net/?id=424"
+    },
+    {
+      "id": "vcrdb-425",
+      "name": "Steel",
+      "style": "cross",
+      "code": "0;P;c;4;h;0;f;0;0l;3;0o;2;0a;1;0f;0;1b;0",
+      "source": "https://www.vcrdb.net/?id=425"
+    },
+    {
+      "id": "vcrdb-426",
+      "name": "Curry",
+      "style": "cross",
+      "code": "0;P;c;1;h;0;f;0;0l;4;0o;2;0a;1;0f;0;1b;0",
+      "source": "https://www.vcrdb.net/?id=426"
+    },
+    {
+      "id": "vcrdb-427",
+      "name": "Brax",
+      "style": "cross",
+      "code": "0;P;c;1;h;0;0l;4;0a;1;0f;0;1b;0",
+      "source": "https://www.vcrdb.net/?id=427"
+    },
+    {
+      "id": "vcrdb-428",
+      "name": "Cryocells",
+      "style": "cross",
+      "code": "0;P;h;0;f;0;0l;4;0o;0;0a;1;0f;0;1b;0",
+      "source": "https://www.vcrdb.net/?id=428"
+    },
+    {
+      "id": "vcrdb-429",
+      "name": "Dephh",
+      "style": "cross",
+      "code": "0;P;o;1;f;0;0l;4;0a;1;0f;0;1b;0",
+      "source": "https://www.vcrdb.net/?id=429"
+    },
+    {
+      "id": "vcrdb-430",
+      "name": "zekken",
+      "style": "cross",
+      "code": "0;P;h;0;f;0;0t;1;0l;3;0o;1;0a;1;0f;0;1b;0",
+      "source": "https://www.vcrdb.net/?id=430"
+    },
+    {
+      "id": "vcrdb-431",
+      "name": "Vice",
+      "style": "cross",
+      "code": "0;P;c;5;h;0;f;0;0l;2;0o;4;0a;1;0f;0;1b;0",
+      "source": "https://www.vcrdb.net/?id=431"
+    },
+    {
+      "id": "vcrdb-432",
+      "name": "KRYPTIX",
+      "style": "cross",
+      "code": "0;P;c;1;h;0;f;0;0l;4;0o;2;0a;1;0f;0;1b;0",
+      "source": "https://www.vcrdb.net/?id=432"
+    },
+    {
+      "id": "vcrdb-433",
+      "name": "Al0rante",
+      "style": "cross",
+      "code": "0;P;c;7;h;0;d;1;z;1;f;0;0t;1;0o;2;0a;1;0f;0;1b;0",
+      "source": "https://www.vcrdb.net/?id=433"
+    },
+    {
+      "id": "vcrdb-434",
+      "name": "Koldamenta",
+      "style": "cross",
+      "code": "0;P;c;7;h;0;f;0;0l;0;0o;4;0a;1;0f;0;1t;4;1o;1;1a;1;1m;0;1f;0",
+      "source": "https://www.vcrdb.net/?id=434"
+    },
+    {
+      "id": "vcrdb-435",
+      "name": "Shanks",
+      "style": "cross",
+      "code": "0;P;c;1;o;1;0l;4;0o;2;0a;1;0f;0;1b;0",
+      "source": "https://www.vcrdb.net/?id=435"
+    },
+    {
+      "id": "vcrdb-436",
+      "name": "Dimasick",
+      "style": "cross",
+      "code": "0;P;c;1;h;0;d;1;0l;3;0o;2;0a;1;0f;0;1b;0",
+      "source": "https://www.vcrdb.net/?id=436"
+    },
+    {
+      "id": "vcrdb-437",
+      "name": "Doma",
+      "style": "cross",
+      "code": "0;P;c;5;h;0;0l;4;0o;2;0a;1;0f;0;1b;0",
+      "source": "https://www.vcrdb.net/?id=437"
+    },
+    {
+      "id": "vcrdb-438",
+      "name": "pAura",
+      "style": "cross",
+      "code": "0;P;h;0;0l;4;0o;4;0a;1;0f;0;1b;0",
+      "source": "https://www.vcrdb.net/?id=438"
+    },
+    {
+      "id": "vcrdb-439",
+      "name": "Aimdll",
+      "style": "cross",
+      "code": "0;P;c;1;o;1;0t;1;0l;4;0o;1;0a;1;0f;0;1b;0",
+      "source": "https://www.vcrdb.net/?id=439"
+    },
+    {
+      "id": "vcrdb-440",
+      "name": "ShadoW",
+      "style": "cross",
+      "code": "0;P;c;1;o;1;0l;2;0a;1;0f;0;1b;0",
+      "source": "https://www.vcrdb.net/?id=440"
+    },
+    {
+      "id": "vcrdb-441",
+      "name": "paTiTek",
+      "style": "dot",
+      "code": "0;P;o;1;d;1;0t;0;0l;0;0o;0;0a;1;0f;0;1b;0",
+      "source": "https://www.vcrdb.net/?id=441"
+    },
+    {
+      "id": "vcrdb-442",
+      "name": "Pyth",
+      "style": "cross",
+      "code": "0;P;c;5;h;0;0l;4;0o;2;0a;1;0f;0;1b;0",
+      "source": "https://www.vcrdb.net/?id=442"
+    },
+    {
+      "id": "vcrdb-443",
+      "name": "Lakia",
+      "style": "cross",
+      "code": "0;P;h;0;0t;5;0l;1;0o;2;0a;1;0f;0;1b;0",
+      "source": "https://www.vcrdb.net/?id=443"
+    },
+    {
+      "id": "vcrdb-444",
+      "name": "Skadoodle",
+      "style": "cross",
+      "code": "0;P;o;1;0t;1;0l;2;0o;2;0a;1;0f;0;1t;1;1l;0;1o;1;1a;1;1m;0;1f;0",
+      "source": "https://www.vcrdb.net/?id=444"
+    },
+    {
+      "id": "vcrdb-445",
+      "name": "Seb",
+      "style": "cross",
+      "code": "0;P;c;5;o;1;0t;1;0l;4;0a;1;0f;0;1b;0",
+      "source": "https://www.vcrdb.net/?id=445"
+    },
+    {
+      "id": "vcrdb-446",
+      "name": "AZK",
+      "style": "cross",
+      "code": "0;P;c;1;h;0;0l;4;0a;1;0f;0;1b;0",
+      "source": "https://www.vcrdb.net/?id=446"
+    },
+    {
+      "id": "vcrdb-447",
+      "name": "Ec1s",
+      "style": "cross",
+      "code": "0;P;c;1;h;0;0l;5;0o;1;0a;1;0f;0;1b;0",
+      "source": "https://www.vcrdb.net/?id=447"
+    },
+    {
+      "id": "vcrdb-448",
+      "name": "b0i",
+      "style": "cross",
+      "code": "0;P;h;0;0l;4;0o;2;0a;1;0f;0;1b;0",
+      "source": "https://www.vcrdb.net/?id=448"
+    },
+    {
+      "id": "vcrdb-449",
+      "name": "Cutler",
+      "style": "cross",
+      "code": "0;P;c;5;h;0;0l;4;0o;4;0a;1;0f;0;1b;0",
+      "source": "https://www.vcrdb.net/?id=449"
+    },
+    {
+      "id": "vcrdb-450",
+      "name": "Drone",
+      "style": "cross",
+      "code": "0;P;c;1;o;1;0l;1;0o;2;0a;1;0f;0;1b;0",
+      "source": "https://www.vcrdb.net/?id=450"
+    },
+    {
+      "id": "vcrdb-451",
+      "name": "DavidP",
+      "style": "cross",
+      "code": "0;P;c;4;h;0;0l;4;0a;1;0f;0;1b;0",
+      "source": "https://www.vcrdb.net/?id=451"
+    },
+    {
+      "id": "vcrdb-452",
+      "name": "Relyks",
+      "style": "cross",
+      "code": "0;P;o;1;0t;1;0l;2;0a;1;0f;0;1t;0;1l;0;1o;5;1a;1;1m;0;1f;0",
+      "source": "https://www.vcrdb.net/?id=452"
+    },
+    {
+      "id": "vcrdb-453",
+      "name": "Shinobi",
+      "style": "cross",
+      "code": "0;P;c;1;h;0;0l;4;0o;4;0a;1;0f;0;1b;0",
+      "source": "https://www.vcrdb.net/?id=453"
+    },
+    {
+      "id": "vcrdb-454",
+      "name": "DaZeD",
+      "style": "cross",
+      "code": "0;P;c;1;h;0;0l;4;0a;1;0f;0;1b;0",
+      "source": "https://www.vcrdb.net/?id=454"
+    },
+    {
+      "id": "vcrdb-455",
+      "name": "RUBINO",
+      "style": "cross",
+      "code": "0;P;c;5;h;0;0l;4;0o;2;0a;1;0f;0;1b;0",
+      "source": "https://www.vcrdb.net/?id=455"
+    },
+    {
+      "id": "vcrdb-456",
+      "name": "Summit1g",
+      "style": "cross",
+      "code": "0;P;o;1;0l;5;0o;2;0a;1;0f;0;1b;0",
+      "source": "https://www.vcrdb.net/?id=456"
+    },
+    {
+      "id": "vcrdb-457",
+      "name": "N0thing",
+      "style": "cross",
+      "code": "0;P;c;1;o;0.969;0l;4;0a;1;0f;0;1b;0",
+      "source": "https://www.vcrdb.net/?id=457"
+    },
+    {
+      "id": "vcrdb-458",
+      "name": "Dizzy",
+      "style": "cross",
+      "code": "0;P;c;1;o;1;0t;1;0a;1;0f;0;1b;0",
+      "source": "https://www.vcrdb.net/?id=458"
+    },
+    {
+      "id": "vcrdb-459",
+      "name": "Ninja",
+      "style": "cross",
+      "code": "0;P;c;5;h;0;0l;7;0a;1;0f;0;1b;0",
+      "source": "https://www.vcrdb.net/?id=459"
+    },
+    {
+      "id": "vcrdb-460",
+      "name": "Kyedae",
+      "style": "cross",
+      "code": "0;P;c;5;h;0;0l;4;0o;2;0a;1;0f;0;1b;0",
+      "source": "https://www.vcrdb.net/?id=460"
+    },
+    {
+      "id": "vcrdb-461",
+      "name": "JASONR",
+      "style": "cross",
+      "code": "0;P;c;1;o;1;d;1;0l;3;0o;5;0a;1;0f;0;1b;0",
+      "source": "https://www.vcrdb.net/?id=461"
+    },
+    {
+      "id": "vcrdb-462",
+      "name": "Horcus",
+      "style": "cross",
+      "code": "0;P;c;1;h;0;0l;4;0o;2;0a;1;0f;0;1b;0",
+      "source": "https://www.vcrdb.net/?id=462"
+    },
+    {
+      "id": "vcrdb-463",
+      "name": "Tarik",
+      "style": "dot",
+      "code": "0;P;o;1;d;1;0b;0;1b;0",
+      "source": "https://www.vcrdb.net/?id=463"
+    },
+    {
+      "id": "vcrdb-464",
+      "name": "NBK",
+      "style": "cross",
+      "code": "0;P;h;0;0t;1;0l;1;0o;2;0a;1;0f;0;1b;0",
+      "source": "https://www.vcrdb.net/?id=464"
+    },
+    {
+      "id": "vcrdb-465",
+      "name": "Nitr0",
+      "style": "cross",
+      "code": "0;P;t;2;o;1;0l;3;0a;1;0f;0;1b;0",
+      "source": "https://www.vcrdb.net/?id=465"
+    },
+    {
+      "id": "vcrdb-466",
+      "name": "Dafran",
+      "style": "cross",
+      "code": "0;P;c;1;h;0;0t;4;0o;4;0a;1;0f;0;1b;0",
+      "source": "https://www.vcrdb.net/?id=466"
+    },
+    {
+      "id": "vcrdb-467",
+      "name": "Autimatic",
+      "style": "cross",
+      "code": "0;P;c;1;h;0;0l;4;0o;4;0a;1;0f;0;1b;0",
+      "source": "https://www.vcrdb.net/?id=467"
+    },
+    {
+      "id": "vcrdb-468",
+      "name": "Floppy",
+      "style": "cross",
+      "code": "0;P;c;4;t;2;o;1;d;1;0l;4;0o;4;0a;1;0f;0;1b;0",
+      "source": "https://www.vcrdb.net/?id=468"
+    },
+    {
+      "id": "vcrdb-469",
+      "name": "Patiphan",
+      "style": "cross",
+      "code": "0;P;c;5;h;0;d;1;0t;6;0l;1;0a;1;0f;0;1b;0",
+      "source": "https://www.vcrdb.net/?id=469"
+    },
+    {
+      "id": "vcrdb-722",
+      "name": "Mahluna",
+      "style": "cross",
+      "code": "0;c;1;P;c;5;o;0;m;1;0t;4;0l;2;0o;1;0a;1;0e;0;1b;0",
+      "source": "https://www.vcrdb.net/?id=722"
+    }
+  ]
+}

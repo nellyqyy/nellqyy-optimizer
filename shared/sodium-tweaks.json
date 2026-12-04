@@ -1,0 +1,30 @@
+[
+  {
+    "id": "block-faces",
+    "title": "Cull hidden block faces",
+    "key": "use_block_face_culling",
+    "description": "Skip block faces pointing away from the camera.",
+    "tradeoff": "If a mod renders blocks incorrectly, restore this setting."
+  },
+  {
+    "id": "fog",
+    "title": "Cull terrain hidden by fog",
+    "key": "use_fog_occlusion",
+    "description": "Skip terrain fully hidden by the fog distance.",
+    "tradeoff": "Intended for normal fog rendering; restore if a shader/mod changes fog behavior."
+  },
+  {
+    "id": "entities",
+    "title": "Cull hidden entities",
+    "key": "use_entity_culling",
+    "description": "Use Sodium\u2019s entity visibility checks to skip unnecessary rendering.",
+    "tradeoff": "This is Sodium\u2019s own culling option, not the separate Entity Culling mod."
+  },
+  {
+    "id": "textures",
+    "title": "Animate visible textures only",
+    "key": "animate_only_visible_textures",
+    "description": "Avoid updating animated textures that are not currently visible.",
+    "tradeoff": "Restore if a resource pack depends on off-screen animation updates."
+  }
+]

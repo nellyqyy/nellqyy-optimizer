@@ -1,0 +1,140 @@
+[
+  {
+    "id": "vcrdb",
+    "name": "VCRDB team crosshairs",
+    "url": "https://www.vcrdb.net/?f=teams",
+    "kind": "crosshairs"
+  },
+  {
+    "id": "iris",
+    "name": "Iris + Sodium",
+    "url": "https://irisshaders.dev/",
+    "kind": "loader",
+    "description": "Java shader loader with Sodium. Match the game version and loader before installing."
+  },
+  {
+    "id": "complementary-reimagined",
+    "name": "Complementary Reimagined",
+    "url": "https://modrinth.com/shader/complementary-reimagined",
+    "kind": "shader",
+    "description": "A stylized lighting pack. Requires a compatible shader loader; shader effects can lower FPS."
+  },
+  {
+    "id": "complementary-unbound",
+    "name": "Complementary Unbound",
+    "url": "https://modrinth.com/shader/complementary-unbound",
+    "kind": "shader",
+    "description": "A more realistic Complementary style with configurable effects. Check its supported versions."
+  },
+  {
+    "id": "bsl",
+    "name": "BSL Shaders",
+    "url": "https://capttatsu.com/bslshaders/",
+    "kind": "shader",
+    "description": "Configurable Java lighting effects. Use a compatible loader and start with a lower preset."
+  },
+  {
+    "id": "vanilla-tweaks",
+    "name": "Vanilla Tweaks",
+    "url": "https://vanillatweaks.net/picker/resource-packs/",
+    "kind": "resource pack",
+    "description": "Choose individual visual and interface changes for your Minecraft version."
+  },
+  {
+    "id": "faithful",
+    "name": "Faithful",
+    "url": "https://faithfulpack.net/",
+    "kind": "resource pack",
+    "description": "Higher-resolution interpretations of vanilla textures. Choose the correct edition and version."
+  },
+  {
+    "id": "valve-launch",
+    "name": "Valve launch option reference",
+    "url": "https://developer.valvesoftware.com/wiki/Command_line_options",
+    "kind": "reference"
+  },
+  {
+    "id": "steam-options",
+    "name": "Steam launch option instructions",
+    "url": "https://help.steampowered.com/en/faqs/view/671A-4453-E8D2-323C",
+    "kind": "reference"
+  },
+  {
+    "id": "rust-commands",
+    "name": "Rust client commands",
+    "url": "https://wiki.facepunch.com/rust/useful_commands",
+    "kind": "reference"
+  },
+  {
+    "id": "minecraft-help",
+    "name": "Minecraft support",
+    "url": "https://help.minecraft.net/",
+    "kind": "reference"
+  },
+  {
+    "id": "dbd-graphics",
+    "name": "DBD graphics update",
+    "url": "https://forums.bhvr.com/dead-by-daylight/kb/articles/405-7-2-0-alien",
+    "kind": "reference"
+  },
+  {
+    "id": "apex-performance",
+    "name": "EA performance recommendations",
+    "url": "https://help.ea.com/en/articles/apex-legends/best-settings-pc/",
+    "kind": "reference"
+  },
+  {
+    "id": "apex-fps",
+    "name": "EA frame cap instructions",
+    "url": "https://help.ea.com/en/articles/apex-legends/change-and-cap-fps/",
+    "kind": "reference"
+  },
+  {
+    "id": "apex-repair",
+    "name": "Apex error troubleshooting",
+    "url": "https://help.ea.com/en/articles/apex-legends/error-codes/",
+    "kind": "reference"
+  },
+  {
+    "id": "cod-troubleshooting",
+    "name": "Activision PC troubleshooting",
+    "url": "https://support.activision.com/black-ops-6/articles/black-ops-6-pc-troubleshooting",
+    "kind": "reference"
+  },
+  {
+    "id": "cod-known",
+    "name": "CoD BO7 known issues / players reset",
+    "url": "https://support.activision.com/black-ops-7/articles/known-issues-in-black-ops-7",
+    "kind": "reference"
+  },
+  {
+    "id": "vc-runtime",
+    "name": "Microsoft Visual C++ runtime downloads",
+    "url": "https://learn.microsoft.com/en-us/cpp/windows/latest-supported-vc-redist",
+    "kind": "download"
+  },
+  {
+    "id": "siege-vulkan-research",
+    "name": "Ubisoft Vulkan explanation",
+    "url": "https://www.ubisoft.com/en-au/game/rainbow-six/siege/news-updates/6VFn74oMO2nVQGZxvFhBb5/vulkan-api-testing-on-live-pc",
+    "kind": "reference"
+  },
+  {
+    "id": "gpu-nvidia",
+    "name": "NVIDIA drivers",
+    "url": "https://www.nvidia.com/en-us/drivers/",
+    "kind": "download"
+  },
+  {
+    "id": "gpu-amd",
+    "name": "AMD drivers",
+    "url": "https://www.amd.com/en/support/download/drivers.html",
+    "kind": "download"
+  },
+  {
+    "id": "gpu-intel",
+    "name": "Intel drivers",
+    "url": "https://www.intel.com/content/www/us/en/download-center/home.html",
+    "kind": "download"
+  }
+]

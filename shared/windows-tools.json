@@ -1,0 +1,117 @@
+[
+  {
+    "id": "graphics",
+    "title": "GPU preferences",
+    "category": "Display & gaming",
+    "description": "Choose a GPU for the game and review graphics options. Changes are made in Windows Settings.",
+    "uri": "ms-settings:display-advancedgraphics"
+  },
+  {
+    "id": "refresh-rate",
+    "title": "Refresh rate",
+    "category": "Display & gaming",
+    "description": "Check your monitor’s actual Windows refresh rate.",
+    "uri": "ms-settings:display-advanced"
+  },
+  {
+    "id": "game-mode",
+    "title": "Game Mode settings",
+    "category": "Display & gaming",
+    "description": "Review Windows Game Mode configuration.",
+    "uri": "ms-settings:gaming-gamemode"
+  },
+  {
+    "id": "captures",
+    "title": "Recording & captures",
+    "category": "Display & gaming",
+    "description": "Review background recording and capture options.",
+    "uri": "ms-settings:gaming-gamedvr"
+  },
+  {
+    "id": "startup",
+    "title": "Startup apps",
+    "category": "Background & storage",
+    "description": "Choose which apps start when you sign in to Windows.",
+    "uri": "ms-settings:startupapps"
+  },
+  {
+    "id": "storage",
+    "title": "Storage cleanup",
+    "category": "Background & storage",
+    "description": "Review storage usage and temporary files before deleting anything.",
+    "uri": "ms-settings:storagesense"
+  },
+  {
+    "id": "task-manager",
+    "title": "Task Manager",
+    "category": "Background & storage",
+    "description": "Inspect CPU, memory, disk and GPU use.",
+    "exe": "Taskmgr.exe"
+  },
+  {
+    "id": "resource-monitor",
+    "title": "Resource Monitor",
+    "category": "Background & storage",
+    "description": "Find processes using CPU time, memory, disk or network bandwidth.",
+    "exe": "resmon.exe"
+  },
+  {
+    "id": "sound",
+    "title": "Audio devices",
+    "category": "Input & network",
+    "description": "Choose playback and microphone devices and check their volume.",
+    "uri": "ms-settings:sound"
+  },
+  {
+    "id": "mouse",
+    "title": "Mouse settings",
+    "category": "Input & network",
+    "description": "Review pointer settings. Raw-input games can ignore Windows pointer acceleration.",
+    "uri": "ms-settings:mousetouchpad"
+  },
+  {
+    "id": "network",
+    "title": "Network settings",
+    "category": "Input & network",
+    "description": "Inspect your Windows network connection and adapter settings.",
+    "uri": "ms-settings:network-status"
+  },
+  {
+    "id": "reliability",
+    "title": "Reliability history",
+    "category": "Diagnostics",
+    "description": "Review recorded application crashes and Windows failures.",
+    "exe": "perfmon.exe",
+    "args": ["/rel"]
+  },
+  {
+    "id": "directx",
+    "title": "DirectX diagnostics",
+    "category": "Diagnostics",
+    "description": "Open DxDiag to inspect graphics hardware and driver details.",
+    "exe": "dxdiag.exe"
+  },
+  {
+    "id": "devices",
+    "title": "Device Manager",
+    "category": "Diagnostics",
+    "description": "Inspect hardware devices and driver status.",
+    "exe": "mmc.exe",
+    "args": ["devmgmt.msc"]
+  },
+  {
+    "id": "updates",
+    "title": "Windows Update",
+    "category": "Diagnostics",
+    "description": "Review available Windows updates; no update is started automatically.",
+    "uri": "ms-settings:windowsupdate"
+  },
+  {
+    "id": "power-options",
+    "title": "Power plan settings",
+    "category": "Display & gaming",
+    "description": "Review available power plans and their settings.",
+    "exe": "control.exe",
+    "args": ["/name", "Microsoft.PowerOptions"]
+  }
+]

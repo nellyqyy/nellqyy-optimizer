@@ -1,0 +1,363 @@
+{
+  "themes": [
+    {
+      "id": "cyan",
+      "name": "Arctic",
+      "color": "#67e8f9"
+    },
+    {
+      "id": "violet",
+      "name": "Violet",
+      "color": "#c4b5fd"
+    },
+    {
+      "id": "amber",
+      "name": "Ember",
+      "color": "#fcd34d"
+    },
+    {
+      "id": "mono",
+      "name": "Graphite",
+      "color": "#cbd5e1"
+    },
+    {
+      "id": "mint",
+      "name": "Mint",
+      "color": "#a7f3d0"
+    },
+    {
+      "id": "rose",
+      "name": "Rose",
+      "color": "#fda4af"
+    },
+    {
+      "id": "blue",
+      "name": "Blue",
+      "color": "#93c5fd"
+    },
+    {
+      "id": "ice",
+      "name": "Ice",
+      "color": "#bae6fd"
+    },
+    {
+      "id": "signal",
+      "name": "Signal",
+      "color": "#38bdf8"
+    },
+    {
+      "id": "lime",
+      "name": "Lime",
+      "color": "#d9f99d"
+    },
+    {
+      "id": "brass",
+      "name": "Brass",
+      "color": "#d6bf8a"
+    },
+    {
+      "id": "cinnabar",
+      "name": "Cinnabar",
+      "color": "#ec9e8e"
+    },
+    {
+      "id": "sage",
+      "name": "Sage",
+      "color": "#bdd0b5"
+    },
+    {
+      "id": "peach20",
+      "name": "Persimmon",
+      "color": "#ffad90"
+    },
+    {
+      "id": "steel20",
+      "name": "Sea glass",
+      "color": "#80daca"
+    },
+    {
+      "id": "ink20",
+      "name": "Periwinkle",
+      "color": "#b5bdff"
+    }
+  ],
+  "layouts": [
+    {
+      "id": "classic",
+      "name": "Showcase",
+      "description": "Full welcome panel and illustrated game cards."
+    },
+    {
+      "id": "compact",
+      "name": "Compact",
+      "description": "Smaller welcome panel, shorter cards and closer spacing."
+    },
+    {
+      "id": "focus",
+      "name": "Focus",
+      "description": "Games first. Hide the welcome panel and card artwork."
+    },
+    {
+      "id": "shelf",
+      "name": "Wide shelf",
+      "description": "Two columns with artwork beside each game\u2019s controls."
+    },
+    {
+      "id": "tiles",
+      "name": "Tiles",
+      "description": "Small artwork tiles with room for more games at once."
+    },
+    {
+      "id": "gallery",
+      "name": "Gallery",
+      "description": "Large artwork-led cards in two columns."
+    },
+    {
+      "id": "dashboard",
+      "name": "Dashboard",
+      "description": "A narrow welcome column beside a compact game grid."
+    },
+    {
+      "id": "directory",
+      "name": "Directory",
+      "description": "A compact one-column roster with small logo panels and direct actions."
+    },
+    {
+      "id": "rail",
+      "name": "Game rail",
+      "description": "A horizontal, snap-scrolling row of larger game cards."
+    },
+    {
+      "id": "panorama",
+      "name": "Panorama",
+      "description": "Wide split cards with artwork beside details."
+    },
+    {
+      "id": "catalogue",
+      "name": "Catalogue",
+      "description": "Compact four-column library with smaller artwork."
+    },
+    {
+      "id": "controlroom",
+      "name": "Control room",
+      "description": "Compact, games-first workspace with direct access to sessions and community."
+    }
+  ],
+  "backgrounds": [
+    {
+      "id": "original",
+      "name": "Original",
+      "from": "#06080e",
+      "to": "#06080e",
+      "angle": 135
+    },
+    {
+      "id": "midnight",
+      "name": "Midnight",
+      "from": "#101e40",
+      "to": "#080d1d",
+      "angle": 135
+    },
+    {
+      "id": "plum",
+      "name": "Plum",
+      "from": "#352448",
+      "to": "#150d24",
+      "angle": 145
+    },
+    {
+      "id": "forest",
+      "name": "Forest",
+      "from": "#173d37",
+      "to": "#081b1a",
+      "angle": 125
+    },
+    {
+      "id": "ember",
+      "name": "Ember",
+      "from": "#492a23",
+      "to": "#1d1319",
+      "angle": 135
+    },
+    {
+      "id": "slate",
+      "name": "Slate",
+      "from": "#242c38",
+      "to": "#242c38",
+      "angle": 0
+    },
+    {
+      "id": "blueprint",
+      "name": "Blueprint",
+      "from": "#183456",
+      "to": "#0b1728",
+      "angle": 135
+    },
+    {
+      "id": "cobalt",
+      "name": "Cobalt",
+      "from": "#162f62",
+      "to": "#0a1635",
+      "angle": 120
+    },
+    {
+      "id": "rose",
+      "name": "Rosewood",
+      "from": "#492b3d",
+      "to": "#261723",
+      "angle": 140
+    },
+    {
+      "id": "ocean",
+      "name": "Deep ocean",
+      "from": "#154652",
+      "to": "#122036",
+      "angle": 150
+    },
+    {
+      "id": "sand",
+      "name": "Sandstone",
+      "from": "#473e31",
+      "to": "#242019",
+      "angle": 100
+    },
+    {
+      "id": "aurora",
+      "name": "Aurora",
+      "from": "#173b3f",
+      "to": "#3c2251",
+      "angle": 130
+    },
+    {
+      "id": "carbon",
+      "name": "Carbon",
+      "from": "#191919",
+      "to": "#080808",
+      "angle": 0
+    },
+    {
+      "id": "ink",
+      "name": "Ink",
+      "from": "#111722",
+      "to": "#080b11",
+      "angle": 130
+    },
+    {
+      "id": "mulberry",
+      "name": "Mulberry",
+      "from": "#392536",
+      "to": "#16141f",
+      "angle": 145
+    },
+    {
+      "id": "olive",
+      "name": "Olive",
+      "from": "#2c3328",
+      "to": "#121713",
+      "angle": 150
+    },
+    {
+      "id": "copper",
+      "name": "Copper",
+      "from": "#3f2b21",
+      "to": "#15151a",
+      "angle": 135
+    },
+    {
+      "id": "burgundy",
+      "name": "Burgundy",
+      "from": "#301921",
+      "to": "#110d15",
+      "angle": 135
+    },
+    {
+      "id": "oled",
+      "name": "OLED",
+      "from": "#000000",
+      "to": "#050505",
+      "angle": 0
+    },
+    {
+      "id": "naval",
+      "name": "Naval",
+      "from": "#122330",
+      "to": "#080d16",
+      "angle": 140
+    },
+    {
+      "id": "warmgraphite",
+      "name": "Warm graphite",
+      "from": "#292622",
+      "to": "#121110",
+      "angle": 120
+    },
+    {
+      "id": "cobalt20",
+      "name": "Cobalt ink",
+      "from": "#151b36",
+      "to": "#10121e",
+      "angle": 135
+    },
+    {
+      "id": "cafe20",
+      "name": "Roasted coffee",
+      "from": "#30221f",
+      "to": "#171314",
+      "angle": 135
+    },
+    {
+      "id": "fir20",
+      "name": "Forest night",
+      "from": "#142b25",
+      "to": "#0e1818",
+      "angle": 135
+    }
+  ],
+  "fonts": [
+    {
+      "id": "default",
+      "name": "Original",
+      "family": "'Plus Jakarta Sans', 'Segoe UI', sans-serif"
+    },
+    {
+      "id": "system",
+      "name": "System",
+      "family": "'Segoe UI', system-ui, sans-serif"
+    },
+    {
+      "id": "rounded",
+      "name": "Rounded",
+      "family": "'Trebuchet MS', sans-serif"
+    },
+    {
+      "id": "mono",
+      "name": "Monospace",
+      "family": "Consolas, 'Courier New', monospace"
+    },
+    {
+      "id": "classic",
+      "name": "Classic",
+      "family": "Georgia, 'Times New Roman', serif"
+    },
+    {
+      "id": "condensed",
+      "name": "Condensed",
+      "family": "'Arial Narrow', 'Bahnschrift Condensed', sans-serif"
+    },
+    {
+      "id": "technical",
+      "name": "Technical",
+      "family": "Bahnschrift, 'Arial Narrow', sans-serif"
+    },
+    {
+      "id": "humanist",
+      "name": "Humanist",
+      "family": "Calibri, 'Segoe UI', sans-serif"
+    },
+    {
+      "id": "book",
+      "name": "Book",
+      "family": "Cambria, Georgia, serif"
+    }
+  ]
+}

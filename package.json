@@ -1,0 +1,138 @@
+{
+  "name": "qxck-optimizer",
+  "private": true,
+  "version": "2.0.0",
+  "type": "module",
+  "main": "electron/bootstrap.cjs",
+  "scripts": {
+    "dev": "vite --port=3000 --host=127.0.0.1",
+    "build": "vite build",
+    "build:electron": "vite build && node scripts/build-electron.cjs",
+    "dev:electron": "cross-env NODE_ENV=development concurrently -k \"vite --port=3000 --host=127.0.0.1\" \"node scripts/start-electron.cjs\"",
+    "preview": "vite preview",
+    "clean": "rm -rf dist server.js dist-electron",
+    "lint": "tsc --noEmit && npm run check:desktop",
+    "test": "node --test tests/*.test.js",
+    "verify:release": "node scripts/verify-release.cjs",
+    "check:desktop": "node scripts/check-desktop.cjs",
+    "smoke:electron": "npm run build && node scripts/smoke-electron.cjs",
+    "test:server": "node --test server/tests/*.test.js",
+    "keys:update": "node scripts/create-update-key.cjs",
+    "sign:update": "node scripts/sign-update.cjs",
+    "package:qa": "vite build && node scripts/package-qa.cjs",
+    "test:cloudflare": "npm --prefix cloudflare test",
+    "setup:cloudflare": "npm --prefix cloudflare run setup"
+  },
+  "dependencies": {
+    "electron-updater": "6.8.9"
+  },
+  "devDependencies": {
+    "@google/genai": "^2.4.0",
+    "@tailwindcss/vite": "^4.1.14",
+    "@types/express": "^4.17.21",
+    "@types/node": "^22.14.0",
+    "@types/qrcode": "^1.5.6",
+    "@types/react": "^19.3.0",
+    "@types/react-dom": "^19.3.0",
+    "@vitejs/plugin-react": "^5.0.4",
+    "autoprefixer": "^10.4.21",
+    "concurrently": "^10.0.5",
+    "cross-env": "^10.1.0",
+    "dotenv": "^17.2.3",
+    "electron": "44.2.0",
+    "electron-builder": "^26.5.0",
+    "esbuild": "^0.25.0",
+    "express": "^4.21.2",
+    "js-yaml": "^4.1.0",
+    "lucide-react": "^0.546.0",
+    "motion": "^12.23.24",
+    "package.json": "^0.0.0",
+    "qrcode": "^1.5.4",
+    "react": "^19.2.8",
+    "react-dom": "^19.0.1",
+    "tailwindcss": "^4.1.14",
+    "tsx": "^4.21.0",
+    "typescript": "~5.8.2",
+    "vite": "^6.2.3"
+  },
+  "build": {
+    "appId": "com.qxck.optimizer",
+    "productName": "Silent x Qxck's Optimizer",
+    "directories": {
+      "output": "release"
+    },
+    "win": {
+      "target": [
+        "nsis"
+      ],
+      "icon": "logo/icon.png",
+      "requestedExecutionLevel": "requireAdministrator"
+    },
+    "nsis": {
+      "oneClick": false,
+      "allowToChangeInstallationDirectory": true,
+      "allowElevation": true,
+      "include": "scripts/installer.nsh"
+    },
+    "files": [
+      "dist/**/*",
+      "shared/**/*",
+      "desktop-config.json",
+      "logo/icon.png",
+      "package.json",
+      "!**/.env",
+      "!tests/**",
+      {
+        "from": "build-runtime/electron",
+        "to": "electron",
+        "filter": [
+          "**/*.js",
+          "**/*.cjs"
+        ]
+      },
+      "!server/**",
+      "!**/*.map",
+      "!**/*.ts",
+      "!**/*.tsx",
+      "!**/.env*",
+      "!**/*.pem",
+      "!**/*.key",
+      "!**/test/**",
+      "!**/tests/**",
+      "!**/README*",
+      "!**/CHANGELOG*",
+      "!cloudflare/**",
+      "!**/*.sqlite*",
+      "!**/*.before-cloudflare"
+    ],
+    "artifactName": "Silent-x-Qxck-Optimizer-Setup-${version}.${ext}",
+    "executableName": "QxckOptimizer",
+    "extraResources": [
+      {
+        "from": "scripts/uninstall-startup.ps1",
+        "to": "uninstall-startup.ps1"
+      },
+      {
+        "from": "LICENSE",
+        "to": "LICENSE"
+      },
+      {
+        "from": "CREDITS.md",
+        "to": "CREDITS.md"
+      },
+      {
+        "from": "public/studio/SOURCES.md",
+        "to": "public/studio/SOURCES.md"
+      }
+    ],
+    "asar": true,
+    "electronFuses": {
+      "runAsNode": false,
+      "enableNodeOptionsEnvironmentVariable": false,
+      "enableNodeCliInspectArguments": false,
+      "enableEmbeddedAsarIntegrityValidation": true,
+      "onlyLoadAppFromAsar": true
+    }
+  },
+  "license": "MIT"
+}

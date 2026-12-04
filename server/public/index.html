@@ -1,0 +1,100 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Silent x Qxck · Access administration</title>
+    <link rel="stylesheet" href="/admin/style.css" />
+    <script defer src="/admin/app.js"></script>
+  </head>
+  <body>
+    <header>
+      <strong>Silent × Qxck</strong><span>Access administration</span
+      ><button id="logout" hidden>Sign out</button>
+    </header>
+    <main>
+      <p id="status" role="status"></p>
+      <form id="login">
+        <h1>Administrator sign-in</h1>
+        <label
+          >Password<input
+            id="password"
+            type="password"
+            required
+            autocomplete="current-password"
+            maxlength="256" /></label
+        ><label
+          >Authenticator code<input
+            id="totp"
+            required
+            pattern="[0-9]{6}"
+            inputmode="numeric"
+            autocomplete="one-time-code"
+            maxlength="6" /></label
+        ><button>Sign in</button>
+      </form>
+      <section id="dashboard" hidden>
+        <div class="toolbar">
+          <h1>Licences & access</h1>
+          <button id="reload">Refresh</button>
+        </div>
+        <div class="forms">
+          <form id="create">
+            <h2>Create licence</h2>
+            <label
+              >Type<select id="type">
+                <option>weekly</option>
+                <option>monthly</option>
+                <option>lifetime</option>
+              </select></label
+            ><label
+              >Bind to known Discord ID (optional)<input
+                id="owner"
+                pattern="[0-9]{16,22}" /></label
+            ><label
+              >Device limit<input
+                id="limit"
+                type="number"
+                value="2"
+                min="1"
+                max="10" /></label
+            ><button>Create key</button>
+            <p>Keys are shown once. Send the key privately to its buyer.</p>
+          </form>
+          <form id="minimum">
+            <h2>Minimum app version</h2>
+            <label
+              >Version<input
+                id="version"
+                required
+                pattern="[0-9]+\.[0-9]+\.[0-9]+" /></label
+            ><button>Set minimum</button>
+            <p>Older versions will be denied at their next authorization.</p>
+          </form>
+        </div>
+        <div id="keyBox" hidden>
+          <strong>New key — copy now, then close</strong
+          ><input id="newKey" readonly /><button id="copyKey">Copy</button
+          ><button id="closeKey">Close</button>
+        </div>
+        <div class="toolbar">
+          <label
+            >Filter by Discord ID<input
+              id="filter"
+              placeholder="All accounts"
+              pattern="[0-9]{16,22}" /></label
+          ><button id="applyFilter">Apply filter</button
+          ><button id="previous">Previous 100</button
+          ><button id="next">Next 100</button>
+        </div>
+        <nav id="tabs"></nav>
+        <div id="records" class="records"></div>
+        <p>
+          Audit/IP history is retained for the configured period. Device
+          bindings and unresolved flags remain until reset or resolved. All
+          actions are checked by the server.
+        </p>
+      </section>
+    </main>
+  </body>
+</html>

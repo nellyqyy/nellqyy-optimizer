@@ -1,0 +1,16 @@
+[
+  {
+    "id": "riot-errors",
+    "url": "https://support.riotgames.com/en-us/valorant/performance/error-codes-and-solutions-in-valorant"
+  },
+  {
+    "id": "riot-vanguard",
+    "url": "https://support-valorant.riotgames.com/hc/en-us/articles/4409186211219-Troubleshooting-the-VAN-9001-or-VAN-9003-Error-on-Windows-11"
+  },
+  { "id": "riot-status", "url": "https://status.riotgames.com/valorant" },
+  {
+    "id": "riot-support",
+    "url": "https://support-valorant.riotgames.com/hc/en-us/requests/new"
+  },
+  { "id": "roblox-status", "url": "https://status.roblox.com/" }
+]

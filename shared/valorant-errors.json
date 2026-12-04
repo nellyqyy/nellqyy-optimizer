@@ -1,0 +1,72 @@
+[
+  {
+    "codes": ["VAL 5"],
+    "title": "Account logged in elsewhere",
+    "steps": [
+      "Sign out of other Riot sessions.",
+      "Restart the Riot Client and sign in again."
+    ],
+    "note": "A Windows tweak cannot resolve another active login.",
+    "source": "riot-errors"
+  },
+  {
+    "codes": ["VAL 7"],
+    "title": "Session connection failed",
+    "steps": [
+      "Check Riot’s service status and your account email.",
+      "Contact Riot Support if your account has a restriction."
+    ],
+    "note": "Account restrictions require Riot Support.",
+    "source": "riot-errors"
+  },
+  {
+    "codes": ["VAL 29"],
+    "title": "Network connection problem",
+    "steps": [
+      "Check your connection and Riot’s server status.",
+      "Follow Riot’s network/firewall guidance; keep your firewall enabled."
+    ],
+    "note": "DNS flush below is for troubleshooting, not a guaranteed fix.",
+    "source": "riot-errors"
+  },
+  {
+    "codes": ["VAL 43", "VAL 59"],
+    "title": "Timeout or login-queue problem",
+    "steps": [
+      "Exit Valorant and the Riot Client, then reopen them.",
+      "Check server status if it continues; contact Riot Support if services are healthy."
+    ],
+    "note": "Wait for an active outage to be resolved.",
+    "source": "riot-errors"
+  },
+  {
+    "codes": ["VAL 46"],
+    "title": "Platform maintenance",
+    "steps": [
+      "Check Riot’s status page.",
+      "Wait for maintenance to finish before trying again."
+    ],
+    "note": "This cannot be repaired by changing your PC.",
+    "source": "riot-errors"
+  },
+  {
+    "codes": ["VAL 57", "VAN 57"],
+    "title": "Vanguard not initialized",
+    "steps": [
+      "Restart Windows.",
+      "Run diagnostics above. If Vanguard is missing or still fails, follow Riot’s reinstall instructions."
+    ],
+    "note": "An installed, enabled service can be started above.",
+    "source": "riot-errors"
+  },
+  {
+    "codes": ["VAN 9001", "VAN 9003", "VAN 9090"],
+    "title": "TPM / Secure Boot requirements",
+    "steps": [
+      "Run diagnostics to inspect TPM readiness and Secure Boot.",
+      "Follow Riot’s guide and your PC manufacturer’s instructions for your exact error."
+    ],
+    "note": "Firmware changes are manual. The optimizer does not clear TPM or change boot security.",
+    "source": "riot-vanguard"
+  }
+]

@@ -1,0 +1,380 @@
+[
+  {
+    "id": "aftereffects",
+    "name": "After Effects",
+    "mark": "Ae",
+    "color": "#b6a4ff",
+    "category": "Create",
+    "summary": "Preview, memory and multi-frame rendering",
+    "steps": [
+      "Preferences → Memory & Performance: reserve enough RAM for Windows and other Adobe apps. After Effects shares its memory pool with Adobe apps.",
+      "Enable Multi-Frame Rendering when supported. Compare a real composition; plugins and available memory affect the result.",
+      "Preferences → Media & Disk Cache: use a fast drive with sufficient free space. Empty Disk Cache is for troubleshooting; rebuilding previews takes time."
+    ],
+    "url": "https://helpx.adobe.com/after-effects/using/memory-storage.html"
+  },
+  {
+    "id": "premiere",
+    "name": "Premiere Pro",
+    "mark": "Pr",
+    "color": "#b49eff",
+    "category": "Create",
+    "summary": "Media cache, proxies and playback",
+    "steps": [
+      "Preferences → Media Cache: use Delete unused media cache files. Set automatic cache management for your disk space.",
+      "For demanding footage, create proxies in the Project panel and use Toggle Proxies while editing. This needs storage and preparation time.",
+      "Project Settings → General: review the supported Mercury Playback Engine GPU renderer. Lower playback resolution while editing if needed; export quality is separate."
+    ],
+    "url": "https://helpx.adobe.com/premiere/desktop/troubleshooting/media-issues/automatically-manage-your-media-cache-files.html"
+  },
+  {
+    "id": "capcut",
+    "name": "CapCut",
+    "mark": "Cc",
+    "color": "#e7e7ee",
+    "category": "Create",
+    "summary": "Preview performance and storage",
+    "steps": [
+      "Save your draft, then open CapCut Settings and use Clear cache. Do not delete draft or project folders.",
+      "Use lower preview quality or proxy editing where your installed version offers it. Check the result on your own footage.",
+      "Review hardware acceleration in CapCut settings and restart after changing it. For GPU-specific issues, compare enabled and disabled."
+    ],
+    "url": "https://www.capcut.com/help/editing-text-lagging"
+  },
+  {
+    "id": "discord",
+    "name": "Discord",
+    "mark": "D",
+    "color": "#a5aaff",
+    "category": "Connect",
+    "summary": "Overlay, rendering and repair",
+    "steps": [
+      "User Settings → Game Overlay: disable it for games where it causes problems. This removes the overlay, not voice chat.",
+      "If streaming stutters, compare Hardware Acceleration in Voice & Video. Restart Discord after changing it; disabling can move work to the CPU.",
+      "Quit Discord from its tray icon before resetting disposable renderer caches below. Signing-in data and Local Storage are excluded."
+    ],
+    "url": "https://support.discord.com/hc/en-us/articles/33030151293079-Discord-Voice-Video-Streaming-Guide"
+  },
+  {
+    "id": "spotify",
+    "name": "Spotify",
+    "mark": "S",
+    "color": "#80d5a4",
+    "category": "Connect",
+    "summary": "Storage and background activity",
+    "steps": [
+      "Settings → Storage: use Clear cache if cached playback is causing trouble or you need space. Keep downloaded music unless you intend to remove it.",
+      "Settings → Startup and window behaviour: choose whether Spotify opens when you log in to Windows.",
+      "Close Spotify before a game if you do not need music. Clearing cache is maintenance, not a guaranteed FPS boost; playback may download again."
+    ],
+    "url": "https://support.spotify.com/article/storage-information/"
+  },
+  {
+    "id": "brave",
+    "name": "Brave",
+    "mark": "Br",
+    "color": "#f4a77f",
+    "category": "Browse",
+    "summary": "Memory saver and browser maintenance",
+    "steps": [
+      "Settings → System → Performance: enable Memory Saver if available. Add sites you need to keep active to the exception list.",
+      "Review Energy Saver for battery use; it can reduce visual smoothness. Leave important calls and tasks active.",
+      "Close every Brave window before resetting disposable disk caches. History, passwords, cookies, extensions and Local Storage are excluded."
+    ],
+    "url": "https://support.brave.com/hc/en-us/articles/13383683902733-How-do-I-use-the-Memory-and-Energy-Saver-features-in-Brave"
+  },
+  {
+    "id": "chrome",
+    "name": "Google Chrome",
+    "mark": "G",
+    "color": "#8bbaff",
+    "category": "Browse",
+    "summary": "Memory saver and tab management",
+    "steps": [
+      "Settings → Performance: enable Memory Saver and choose its level. Add important sites to Always keep these sites active.",
+      "Use Chrome’s Task Manager to identify a heavy tab or extension. Save work before ending a task.",
+      "Close Chrome, including background apps, before resetting disposable disk caches. Passwords, history, cookies and site data are excluded."
+    ],
+    "url": "https://support.google.com/chrome/answer/12929150"
+  },
+  {
+    "id": "vscode",
+    "name": "Visual Studio Code",
+    "category": "Develop",
+    "mark": "Vi",
+    "color": "#66b7ef",
+    "summary": "Extension comparison",
+    "steps": [
+      "Open the editor without loading extensions to isolate a slow extension."
+    ],
+    "url": "https://code.visualstudio.com/docs/configure/command-line"
+  },
+  {
+    "id": "vscodium",
+    "name": "VSCodium",
+    "category": "Develop",
+    "mark": "VS",
+    "color": "#66bfc1",
+    "summary": "Extension-free workbench",
+    "steps": [
+      "Compare editor startup with extensions disabled for this launch."
+    ],
+    "url": "https://github.com/VSCodium/vscodium"
+  },
+  {
+    "id": "visualstudio",
+    "name": "Visual Studio",
+    "category": "Develop",
+    "mark": "Vi",
+    "color": "#bc94ea",
+    "summary": "Core IDE only",
+    "steps": [
+      "Load only the default environment and services for an extension comparison."
+    ],
+    "url": "https://learn.microsoft.com/en-us/visualstudio/ide/reference/safemode-devenv-exe"
+  },
+  {
+    "id": "notepadpp",
+    "name": "Notepad++",
+    "category": "Develop",
+    "mark": "No",
+    "color": "#a2c987",
+    "summary": "Plugin-free editor",
+    "steps": ["Open a separate editor instance without third-party plugins."],
+    "url": "https://npp-user-manual.org/docs/command-prompt/"
+  },
+  {
+    "id": "sublime",
+    "name": "Sublime Text",
+    "category": "Develop",
+    "mark": "Su",
+    "color": "#f1ad69",
+    "summary": "Clean editor session",
+    "steps": [
+      "Start a temporary clean environment to compare plugin and indexing overhead."
+    ],
+    "url": "https://www.sublimetext.com/docs/safe_mode.html"
+  },
+  {
+    "id": "neovim",
+    "name": "Neovim",
+    "category": "Develop",
+    "mark": "Ne",
+    "color": "#a4d38d",
+    "summary": "Clean editor session",
+    "steps": [
+      "Start without user configuration and user plugins for a baseline."
+    ],
+    "url": "https://neovim.io/doc/user/starting.html"
+  },
+  {
+    "id": "blender",
+    "name": "Blender",
+    "category": "Create",
+    "mark": "Bl",
+    "color": "#efa265",
+    "summary": "Limit render threads",
+    "steps": [
+      "Limit compatible CPU rendering to four threads to leave capacity for other work."
+    ],
+    "url": "https://docs.blender.org/manual/en/latest/advanced/command_line/arguments.html"
+  },
+  {
+    "id": "obs",
+    "name": "OBS Studio",
+    "category": "Create",
+    "mark": "OB",
+    "color": "#acb9d2",
+    "summary": "Bundled plugins only",
+    "steps": ["Compare capture behaviour without loading third-party plugins."],
+    "url": "https://obsproject.com/kb/launch-parameters"
+  },
+  {
+    "id": "gimp",
+    "name": "GIMP",
+    "category": "Create",
+    "mark": "GI",
+    "color": "#cdbd99",
+    "summary": "Skip font loading",
+    "steps": [
+      "Start without loading fonts for image-only work; text tools will be limited."
+    ],
+    "url": "https://www.gimp.org/man/gimp.html"
+  },
+  {
+    "id": "krita",
+    "name": "Krita",
+    "category": "Create",
+    "mark": "Kr",
+    "color": "#ee9dc7",
+    "summary": "Quiet startup",
+    "steps": [
+      "Skip the splash screen. This is a startup preference, not a canvas speed boost."
+    ],
+    "url": "https://docs.krita.org/en/reference_manual/linux_command_line.html"
+  },
+  {
+    "id": "freecad",
+    "name": "FreeCAD",
+    "category": "Create",
+    "mark": "Fr",
+    "color": "#8bc0e2",
+    "summary": "Safe-mode comparison",
+    "steps": ["Test an add-on or preference problem in FreeCAD safe mode."],
+    "url": "https://github.com/FreeCAD/FreeCAD"
+  },
+  {
+    "id": "qgis",
+    "name": "QGIS",
+    "category": "Create",
+    "mark": "QG",
+    "color": "#c3d87e",
+    "summary": "No plugin startup",
+    "steps": [
+      "Open QGIS without plugins for a baseline on heavy GIS workstations."
+    ],
+    "url": "https://docs.qgis.org/latest/en/docs/user_manual/introduction/qgis_configuration.html"
+  },
+  {
+    "id": "darktable",
+    "name": "darktable",
+    "category": "Create",
+    "mark": "da",
+    "color": "#c0afec",
+    "summary": "CPU processing comparison",
+    "steps": [
+      "Turn off OpenCL for a single run when testing GPU driver or export issues."
+    ],
+    "url": "https://docs.darktable.org/usermanual/development/en/special-topics/program-invocation/darktable/"
+  },
+  {
+    "id": "libreoffice",
+    "name": "LibreOffice",
+    "category": "Office",
+    "mark": "Li",
+    "color": "#91ce8d",
+    "summary": "Troubleshooting profile",
+    "steps": [
+      "Start the recovery dialog with a temporary clean profile to test rendering or extensions."
+    ],
+    "url": "https://help.libreoffice.org/latest/en-US/text/shared/guide/start_parameters.html"
+  },
+  {
+    "id": "sumatra",
+    "name": "SumatraPDF",
+    "category": "Office",
+    "mark": "Su",
+    "color": "#ecd464",
+    "summary": "Separate reader window",
+    "steps": ["Open a new reader window for side-by-side document review."],
+    "url": "https://www.sumatrapdfreader.org/docs/Command-line-arguments"
+  },
+  {
+    "id": "vlc",
+    "name": "VLC media player",
+    "category": "Media",
+    "mark": "VL",
+    "color": "#f5a76c",
+    "summary": "Hardware decode comparison",
+    "steps": [
+      "Allow available hardware decoding for compatible media. Actual support depends on the codec and GPU."
+    ],
+    "url": "https://github.com/videolan/vlc"
+  },
+  {
+    "id": "mpv",
+    "name": "mpv",
+    "category": "Media",
+    "mark": "mp",
+    "color": "#c09ad4",
+    "summary": "Safe hardware decoding",
+    "steps": [
+      "Try hardware decoding using the safe device whitelist and fall back when unsupported."
+    ],
+    "url": "https://mpv.io/manual/stable/"
+  },
+  {
+    "id": "firefox",
+    "name": "Firefox",
+    "category": "Browse",
+    "mark": "Fi",
+    "color": "#ffb17b",
+    "summary": "Troubleshoot rendering",
+    "steps": [
+      "Open Troubleshoot Mode to compare extensions and hardware acceleration temporarily."
+    ],
+    "url": "https://support.mozilla.org/en-US/kb/diagnose-firefox-issues-using-troubleshoot-mode"
+  },
+  {
+    "id": "thunderbird",
+    "name": "Thunderbird",
+    "category": "Connect",
+    "mark": "Th",
+    "color": "#8ac6ff",
+    "summary": "Mail troubleshooting",
+    "steps": [
+      "Compare mail performance with extensions and customisations temporarily disabled."
+    ],
+    "url": "https://support.mozilla.org/en-US/kb/troubleshoot-mode-thunderbird"
+  },
+  {
+    "id": "edge",
+    "name": "Microsoft Edge",
+    "category": "Browse",
+    "mark": "Mi",
+    "color": "#73ccbe",
+    "summary": "Sleeping tabs",
+    "steps": [
+      "Allow Edge to sleep inactive tabs using its documented Windows policy."
+    ],
+    "url": "https://learn.microsoft.com/en-us/deployedge/microsoft-edge-browser-policies/sleepingtabsenabled"
+  },
+  {
+    "id": "chromium",
+    "name": "Chromium",
+    "category": "Browse",
+    "mark": "Ch",
+    "color": "#aac8ec",
+    "summary": "Extension comparison",
+    "steps": [
+      "Compare browsing without extensions on a fresh Chromium process."
+    ],
+    "url": "https://www.chromium.org/developers/how-tos/run-chromium-with-flags/"
+  },
+  {
+    "id": "vivaldi",
+    "name": "Vivaldi",
+    "category": "Browse",
+    "mark": "Vi",
+    "color": "#e79898",
+    "summary": "Extension comparison",
+    "steps": [
+      "Launch a fresh browser process with extensions disabled for comparison."
+    ],
+    "url": "https://help.vivaldi.com/desktop/troubleshoot/troubleshooting-issues/"
+  },
+  {
+    "id": "godot",
+    "name": "Godot Engine",
+    "category": "Develop",
+    "mark": "Go",
+    "color": "#90c7ec",
+    "summary": "Compatibility renderer",
+    "steps": [
+      "Compare the OpenGL compatibility renderer for projects that support it."
+    ],
+    "url": "https://docs.godotengine.org/en/stable/tutorials/editor/command_line_tutorial.html"
+  },
+  {
+    "id": "audacity",
+    "name": "Audacity",
+    "category": "Media",
+    "mark": "Au",
+    "color": "#95baff",
+    "summary": "Audio workstation",
+    "steps": [
+      "Set or restore the Windows adapter preference for the interface; this does not accelerate audio export."
+    ],
+    "url": "https://manual.audacityteam.org/man/directories_preferences.html"
+  }
+]

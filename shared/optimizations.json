@@ -1,0 +1,243 @@
+[
+  {
+    "id": "game-mode",
+    "title": "Windows Game Mode",
+    "description": "Enable Windows Game Mode for gaming workloads. Shared across all game pages.",
+    "group": "general",
+    "games": ["siege", "roblox", "valorant", "minecraft", "warthunder", "rust"],
+    "type": "registry",
+    "entries": [
+      {
+        "path": "HKCU:\\Software\\Microsoft\\GameBar",
+        "name": "AutoGameModeEnabled",
+        "value": 1,
+        "kind": "DWord"
+      }
+    ]
+  },
+  {
+    "id": "capture-off",
+    "title": "Disable background game recording",
+    "description": "Turn off Windows background capture. Restore returns your previous recording settings.",
+    "group": "general",
+    "games": ["siege", "roblox", "valorant", "minecraft", "warthunder", "rust"],
+    "type": "registry",
+    "entries": [
+      {
+        "path": "HKCU:\\System\\GameConfigStore",
+        "name": "GameDVR_Enabled",
+        "value": 0,
+        "kind": "DWord"
+      },
+      {
+        "path": "HKCU:\\Software\\Microsoft\\Windows\\CurrentVersion\\GameDVR",
+        "name": "AppCaptureEnabled",
+        "value": 0,
+        "kind": "DWord"
+      }
+    ]
+  },
+  {
+    "id": "delivery-peers",
+    "title": "Disable update peer downloads",
+    "description": "Disable Delivery Optimization peer sharing; normal Windows updates remain available. Requires administrator.",
+    "group": "debloating",
+    "games": ["valorant", "minecraft", "warthunder", "rust"],
+    "type": "registry",
+    "entries": [
+      {
+        "path": "HKLM:\\SOFTWARE\\Policies\\Microsoft\\Windows\\DeliveryOptimization",
+        "name": "DODownloadMode",
+        "value": 0,
+        "kind": "DWord"
+      }
+    ]
+  },
+  {
+    "id": "search-web",
+    "title": "Disable web suggestions in Windows Search",
+    "description": "Apply the Explorer policy that disables web search suggestions. Sign out and back in for Windows to reload the policy.",
+    "group": "debloating",
+    "games": ["valorant"],
+    "type": "registry",
+    "entries": [
+      {
+        "path": "HKCU:\\Software\\Policies\\Microsoft\\Windows\\Explorer",
+        "name": "DisableSearchBoxSuggestions",
+        "value": 1,
+        "kind": "DWord"
+      }
+    ]
+  },
+  {
+    "id": "siege-raw-input",
+    "title": "Siege raw mouse input",
+    "description": "Enable the raw-input key already present in your selected Siege profile. Close Siege first.",
+    "group": "game",
+    "games": ["siege"],
+    "type": "ini",
+    "keys": ["RawInputMouseKeyboard", "RawInputMousePreProcess"],
+    "value": "1"
+  },
+  {
+    "id": "siege-vsync",
+    "title": "Disable Siege V-Sync",
+    "description": "Set VSync to 0 in your existing GameSettings.ini. May introduce tearing. Close Siege first.",
+    "group": "game",
+    "games": ["siege"],
+    "type": "ini",
+    "keys": ["VSync"],
+    "value": "0"
+  },
+  {
+    "id": "siege-fps-cap",
+    "title": "Siege 240 FPS cap",
+    "description": "Set FPSLimit to 240. An optional frame-pacing target, not a promise your PC will reach 240 FPS.",
+    "group": "game",
+    "games": ["siege"],
+    "type": "ini",
+    "keys": ["FPSLimit"],
+    "value": "240"
+  },
+  {
+    "id": "siege-night-audio",
+    "title": "Siege Night Mode audio",
+    "description": "Set the existing dynamic-range setting to Night Mode (2). Optional audio preference, not an FPS boost.",
+    "group": "game",
+    "games": ["siege"],
+    "type": "ini",
+    "keys": ["DynamicRangeMode", "DynamicRange"],
+    "value": "2"
+  },
+  {
+    "id": "roblox-quality",
+    "title": "Roblox low graphics quality",
+    "description": "Set saved manual graphics quality to level 1. Close Roblox first. Uses its existing settings XML; no unsupported FastFlags.",
+    "group": "game",
+    "games": ["roblox"],
+    "type": "roblox-quality"
+  },
+  {
+    "id": "siege-priority",
+    "title": "Siege above-normal CPU priority",
+    "description": "Raise the running game's CPU scheduling priority until it exits. No core affinity changes. Windows or anti-cheat may deny access.",
+    "group": "game",
+    "games": ["siege"],
+    "type": "priority",
+    "processes": [
+      "RainbowSix",
+      "RainbowSix_Vulkan",
+      "RainbowSix_DX11",
+      "RainbowSix_DX12"
+    ],
+    "priority": "AboveNormal"
+  },
+  {
+    "id": "roblox-priority",
+    "title": "Roblox above-normal CPU priority",
+    "description": "Raise the running player's CPU scheduling priority until it exits. Does not allocate extra RAM.",
+    "group": "game",
+    "games": ["roblox"],
+    "type": "priority",
+    "processes": ["RobloxPlayerBeta", "Windows10Universal"],
+    "priority": "AboveNormal"
+  },
+  {
+    "id": "valorant-priority",
+    "title": "Valorant above-normal CPU priority",
+    "description": "Raise the running game's CPU scheduling priority until it exits. Access denial is reported, never treated as success.",
+    "group": "general",
+    "games": ["valorant"],
+    "type": "priority",
+    "processes": ["VALORANT-Win64-Shipping"],
+    "priority": "AboveNormal"
+  },
+  {
+    "id": "minecraft-priority",
+    "title": "Minecraft session CPU priority",
+    "description": "Above Normal priority for a verified Minecraft Java client or Minecraft for Windows. Other Java programs and servers are excluded. Start the game first; applies to this session only.",
+    "games": ["minecraft"],
+    "group": "session",
+    "type": "priority",
+    "processes": ["Minecraft.Windows"],
+    "priority": "AboveNormal",
+    "selector": "minecraft-client"
+  },
+  {
+    "id": "warthunder-priority",
+    "title": "War Thunder session CPU priority",
+    "description": "Set the running game to Above Normal CPU priority. Requires the game to be running; lasts for this process only. Restore returns its original priority. Results depend on CPU contention.",
+    "games": ["warthunder"],
+    "group": "session",
+    "type": "priority",
+    "processes": ["aces"],
+    "priority": "AboveNormal"
+  },
+  {
+    "id": "rust-priority",
+    "title": "Rust session CPU priority",
+    "description": "Set the running game to Above Normal CPU priority. Requires the game to be running; lasts for this process only. Restore returns its original priority. Results depend on CPU contention.",
+    "games": ["rust"],
+    "group": "session",
+    "type": "priority",
+    "processes": ["RustClient"],
+    "priority": "AboveNormal"
+  },
+  {
+    "id": "discord-priority",
+    "title": "Discord background priority",
+    "description": "Lower currently running Discord processes to BelowNormal. Voice quality can be affected on a busy CPU; undo restores previous priorities.",
+    "group": "apps",
+    "games": ["valorant", "minecraft", "warthunder", "rust"],
+    "type": "priority",
+    "processes": ["Discord", "DiscordPTB", "DiscordCanary"],
+    "priority": "BelowNormal"
+  },
+  {
+    "id": "browser-priority",
+    "title": "Browser background priority",
+    "description": "Lower currently running Chrome, Edge and Brave processes to BelowNormal. New browser processes are unchanged.",
+    "group": "apps",
+    "games": ["valorant", "minecraft", "warthunder", "rust"],
+    "type": "priority",
+    "processes": ["chrome", "msedge", "brave"],
+    "priority": "BelowNormal"
+  },
+  {
+    "id": "spotify-priority",
+    "title": "Spotify background priority",
+    "description": "Lower running Spotify processes to BelowNormal until exit, with undo.",
+    "group": "apps",
+    "games": ["valorant", "minecraft", "warthunder", "rust"],
+    "type": "priority",
+    "processes": ["Spotify"],
+    "priority": "BelowNormal"
+  },
+  {
+    "id": "dns-flush",
+    "title": "Flush DNS cache",
+    "description": "Clear Windows' cached DNS answers for connection troubleshooting. Does not reduce the distance to game servers.",
+    "group": "network",
+    "games": ["siege", "roblox", "valorant", "minecraft", "warthunder", "rust"],
+    "type": "dns",
+    "oneShot": true
+  },
+  {
+    "id": "roblox-logs",
+    "title": "Archive old Roblox logs",
+    "description": "Move logs older than 7 days into the optimizer's backup folder. Close Roblox first. Frees the log directory, not total disk space.",
+    "group": "game",
+    "games": ["roblox"],
+    "type": "logs",
+    "oneShot": true
+  },
+  {
+    "id": "valorant-logs",
+    "title": "Archive old Valorant logs",
+    "description": "Move logs older than 7 days into the optimizer's backup folder. Close Valorant first.",
+    "group": "fixes",
+    "games": ["valorant"],
+    "type": "logs",
+    "oneShot": true
+  }
+]

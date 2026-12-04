@@ -1,0 +1,409 @@
+[
+  {
+    "id": "eldenring",
+    "name": "Elden Ring",
+    "format": "xml",
+    "filename": "GraphicsConfig.xml",
+    "location": "%APPDATA%\\EldenRing\\GraphicsConfig.xml",
+    "fields": [
+      {
+        "id": "QualitySetting",
+        "key": "QualitySetting",
+        "title": "Custom quality mode",
+        "values": ["LOW", "MEDIUM", "HIGH", "MAX", "CUSTOM"],
+        "target": "CUSTOM",
+        "detail": "Uses your individual graphics choices. Staged automatically with manual quality changes, and restored with your original profile.",
+        "group": "Profile"
+      },
+      {
+        "id": "RaytracingQuality",
+        "key": "RaytracingQuality",
+        "title": "Ray tracing",
+        "values": ["DISABLE", "LOW", "MEDIUM", "HIGH", "MAX"],
+        "target": "DISABLE",
+        "detail": "Turn off ray-traced lighting to reduce GPU work. This also removes its lighting detail; compare the same scene.",
+        "group": "Rendering"
+      },
+      {
+        "id": "ShadowQuality",
+        "key": "ShadowQuality",
+        "title": "Shadow detail",
+        "values": ["LOW", "MEDIUM", "HIGH", "MAX"],
+        "target": "LOW",
+        "detail": "Lower shadow resolution and detail to reduce rendering cost. Shadows become visibly softer or less detailed.",
+        "group": "Rendering"
+      },
+      {
+        "id": "VolumetricEffectQuality",
+        "key": "VolumetricEffectQuality",
+        "title": "Volumetric effects",
+        "values": ["LOW", "MEDIUM", "HIGH", "MAX"],
+        "target": "LOW",
+        "detail": "Reduce fog and other volumetric effects. Most useful in scenes where these effects are the GPU bottleneck.",
+        "group": "Rendering"
+      },
+      {
+        "id": "GrassQuality",
+        "key": "GrassQuality",
+        "title": "Grass detail",
+        "values": ["LOW", "MEDIUM", "HIGH", "MAX"],
+        "target": "MEDIUM",
+        "detail": "Reduce vegetation detail and distance. Can help demanding open areas, with more visible pop-in.",
+        "group": "Rendering"
+      },
+      {
+        "id": "SSAO",
+        "key": "SSAO",
+        "title": "Ambient occlusion",
+        "values": ["DISABLE", "LOW", "MEDIUM", "HIGH", "MAX"],
+        "target": "DISABLE",
+        "detail": "Disable screen-space contact shading. Removes some depth around objects and reduces its rendering pass.",
+        "group": "Rendering"
+      },
+      {
+        "id": "MotionBlur",
+        "key": "MotionBlur",
+        "title": "Motion blur",
+        "values": ["DISABLE", "LOW", "MEDIUM", "HIGH"],
+        "target": "DISABLE",
+        "detail": "Remove camera-motion blur for clearer movement. A visual preference, not a guaranteed FPS increase.",
+        "group": "Rendering"
+      },
+      {
+        "id": "DepthOfField",
+        "key": "DepthOfField",
+        "title": "Depth of field",
+        "values": ["DISABLE", "LOW", "MEDIUM", "HIGH", "MAX"],
+        "target": "DISABLE",
+        "detail": "Remove focus blur. A clarity preference; improvement depends on how the scene uses the effect.",
+        "group": "Rendering"
+      },
+      {
+        "id": "TextureQuality",
+        "key": "TextureQuality",
+        "title": "Texture detail",
+        "values": ["LOW", "MEDIUM", "HIGH", "MAX"],
+        "target": "MEDIUM",
+        "detail": "Lower texture quality to reduce video-memory use. Distant and close-up surfaces lose detail; use this when VRAM is under pressure.",
+        "group": "Rendering"
+      }
+    ]
+  },
+  {
+    "id": "tsushima",
+    "name": "Ghost of Tsushima",
+    "format": "registry",
+    "filename": "",
+    "location": "HKCU\\Software\\Sucker Punch Productions\\Ghost of Tsushima DIRECTOR'S CUT\\Graphics",
+    "fields": [
+      {
+        "id": "AsyncCompute",
+        "key": "AsyncCompute",
+        "title": "Async compute",
+        "values": ["0", "1"],
+        "target": "0",
+        "detail": "Experimental comparison for older GPUs. Disabling can hurt modern GPUs. Compare the same scene, then restore if worse.",
+        "group": "GPU scheduling"
+      },
+      {
+        "id": "NormalizedGammaDecodingPower",
+        "key": "NormalizedGammaDecodingPower",
+        "title": "Shadow visibility",
+        "values": ["500", "600", "700", "800", "900", "1000"],
+        "target": "500",
+        "detail": "Visual preference only. Changes dark-area contrast; not an FPS optimization.",
+        "group": "Image"
+      }
+    ]
+  },
+  {
+    "id": "fc27",
+    "name": "EA Sports FC 27",
+    "format": "flat",
+    "filename": "fcsetup.ini",
+    "location": "%LOCALAPPDATA%\\EA SPORTS FC 27\\fcsetup.ini",
+    "fields": [
+      {
+        "id": "RESOLUTIONWIDTH",
+        "key": "RESOLUTIONWIDTH",
+        "title": "Horizontal resolution",
+        "values": ["1280", "1600", "1920", "2560", "3840"],
+        "target": "1920",
+        "detail": "Match a supported display mode. Lower resolution reduces GPU work.",
+        "group": "Rendering"
+      },
+      {
+        "id": "RESOLUTIONHEIGHT",
+        "key": "RESOLUTIONHEIGHT",
+        "title": "Vertical resolution",
+        "values": ["720", "900", "1080", "1440", "2160"],
+        "target": "1080",
+        "detail": "Apply width and height together using the save button.",
+        "group": "Rendering"
+      },
+      {
+        "id": "FULLSCREEN",
+        "key": "FULLSCREEN",
+        "title": "Fullscreen",
+        "values": ["0", "1"],
+        "target": "1",
+        "detail": "Select fullscreen or windowed presentation.",
+        "group": "Rendering"
+      },
+      {
+        "id": "RENDERINGQUALITY",
+        "key": "RENDERINGQUALITY",
+        "title": "Rendering quality",
+        "values": ["0", "1", "2", "3"],
+        "target": "1",
+        "detail": "Lower detail can reduce rendering cost.",
+        "group": "Rendering"
+      },
+      {
+        "id": "MSAA_LEVEL",
+        "key": "MSAA_LEVEL",
+        "title": "Anti-aliasing",
+        "values": ["0", "1", "2", "3"],
+        "target": "0",
+        "detail": "Lower anti-aliasing reduces edge smoothing and GPU work.",
+        "group": "Rendering"
+      }
+    ]
+  },
+  {
+    "id": "mw4",
+    "name": "Modern Warfare 4",
+    "format": "cod26",
+    "filename": "s.1.0.cod26.txt",
+    "location": "%LOCALAPPDATA%\\Activision\\Call of Duty\\players\\s.1.0.cod26.txt",
+    "fields": [
+      {
+        "id": "CapFps",
+        "key": "CapFps",
+        "title": "Enable frame ceiling",
+        "values": ["true", "false"],
+        "target": "true",
+        "detail": "Uses the frame targets below.",
+        "group": "Rendering"
+      },
+      {
+        "id": "MaxFpsInGame",
+        "key": "MaxFpsInGame",
+        "title": "Gameplay FPS ceiling",
+        "values": [
+          "60",
+          "90",
+          "120",
+          "144",
+          "165",
+          "180",
+          "200",
+          "237",
+          "240",
+          "300"
+        ],
+        "target": "144",
+        "detail": "Choose a sustainable rate; this does not unlock performance.",
+        "group": "Rendering"
+      },
+      {
+        "id": "MaxFpsInMenu",
+        "key": "MaxFpsInMenu",
+        "title": "Menu FPS ceiling",
+        "values": ["30", "60", "90", "120", "144", "240", "300"],
+        "target": "60",
+        "detail": "Reduce rendering load in menus.",
+        "group": "Rendering"
+      },
+      {
+        "id": "MaxFpsOutOfFocus",
+        "key": "MaxFpsOutOfFocus",
+        "title": "Unfocused FPS ceiling",
+        "values": ["5", "15", "30", "60", "90", "120"],
+        "target": "30",
+        "detail": "Reduce background rendering when switching apps.",
+        "group": "Rendering"
+      },
+      {
+        "id": "ShadowQuality",
+        "key": "ShadowQuality",
+        "title": "Shadow detail",
+        "values": ["Very_Low", "Low", "Medium", "High", "Very_High"],
+        "target": "Low",
+        "detail": "Reduce shadow workload.",
+        "group": "Rendering"
+      },
+      {
+        "id": "ShaderQuality",
+        "key": "ShaderQuality",
+        "title": "Shader detail",
+        "values": ["Default", "Medium", "Low"],
+        "target": "Low",
+        "detail": "Trade shading detail for lower rendering cost.",
+        "group": "Rendering"
+      },
+      {
+        "id": "ScreenSpaceShadowQuality",
+        "key": "ScreenSpaceShadowQuality",
+        "title": "Screen-space shadows",
+        "values": ["Off", "Low", "High"],
+        "target": "Off",
+        "detail": "Reduce screen-space shadow work.",
+        "group": "Rendering"
+      }
+    ]
+  },
+  {
+    "id": "dota2",
+    "name": "Dota 2",
+    "format": "kv",
+    "filename": "video.txt",
+    "location": "Steam\\userdata\\YOUR_ID\\570\\local\\cfg\\video.txt",
+    "fields": [
+      {
+        "id": "setting.mat_vsync",
+        "key": "setting.mat_vsync",
+        "title": "Vertical sync",
+        "values": ["0", "1"],
+        "target": "0",
+        "detail": "Disable sync to avoid waiting for the display refresh. Screen tearing can increase; keep sync if that trade-off is distracting.",
+        "group": "Rendering"
+      },
+      {
+        "id": "setting.gpu_level",
+        "key": "setting.gpu_level",
+        "title": "GPU detail",
+        "values": ["0", "1", "2", "3"],
+        "target": "1",
+        "detail": "Set the detected GPU detail tier. Lower tiers trade rendering detail for less GPU work; compare a busy team fight.",
+        "group": "Rendering"
+      },
+      {
+        "id": "setting.cpu_level",
+        "key": "setting.cpu_level",
+        "title": "CPU detail",
+        "values": ["0", "1", "2", "3"],
+        "target": "1",
+        "detail": "Set the detected CPU detail tier. Keep the tier that gives stable frame times without losing effects you rely on.",
+        "group": "Rendering"
+      },
+      {
+        "id": "setting.mat_antialias",
+        "key": "setting.mat_antialias",
+        "title": "Anti-aliasing",
+        "values": ["0", "1"],
+        "target": "0",
+        "detail": "Disable edge smoothing to reduce that rendering pass. Diagonal edges become more jagged.",
+        "group": "Rendering"
+      },
+      {
+        "id": "setting.mat_shadowquality",
+        "key": "setting.mat_shadowquality",
+        "title": "Shadow detail",
+        "values": ["0", "1", "2", "3"],
+        "target": "0",
+        "detail": "Reduce shadow detail. Check that character and environment silhouettes remain readable during fights.",
+        "group": "Rendering"
+      },
+      {
+        "id": "setting.mat_picmip",
+        "key": "setting.mat_picmip",
+        "title": "Texture detail",
+        "values": ["0", "1", "2"],
+        "target": "1",
+        "detail": "Choose the texture mip level. Higher numeric levels use less detailed textures and can reduce video-memory pressure.",
+        "group": "Rendering"
+      }
+    ]
+  },
+  {
+    "id": "tarkov",
+    "name": "Escape from Tarkov",
+    "format": "json",
+    "filename": "Graphics.ini",
+    "location": "%APPDATA%\\Battlestate Games\\Escape from Tarkov\\Settings\\Graphics.ini",
+    "fields": [
+      {
+        "id": "ShadowsQuality",
+        "key": "ShadowsQuality",
+        "title": "Shadows",
+        "values": ["0", "1", "2", "3"],
+        "target": "0",
+        "detail": "Reduce shadow detail in raids. Trades sharper shadows for lower rendering cost; compare the same map and weather.",
+        "group": "Rendering"
+      },
+      {
+        "id": "LobbyFramerate",
+        "key": "LobbyFramerate",
+        "title": "Lobby FPS",
+        "values": ["30", "60", "90", "120"],
+        "target": "60",
+        "detail": "Limit lobby rendering while preparing a raid. This lowers menu GPU use, not the cost of rendering the raid itself.",
+        "group": "Rendering"
+      },
+      {
+        "id": "GameFramerate",
+        "key": "GameFramerate",
+        "title": "Raid FPS",
+        "values": ["60", "90", "120", "144", "165", "180", "240"],
+        "target": "120",
+        "detail": "Choose a sustainable raid FPS ceiling. A higher cap only helps if your PC already has enough performance headroom.",
+        "group": "Rendering"
+      },
+      {
+        "id": "GrassShadow",
+        "key": "GrassShadow",
+        "title": "Grass shadows",
+        "values": ["false", "true"],
+        "target": "false",
+        "detail": "Disable shadows on grass to reduce vegetation rendering work. Grass loses some depth and contrast.",
+        "group": "Rendering"
+      },
+      {
+        "id": "HighQualityFog",
+        "key": "HighQualityFog",
+        "title": "High-quality fog",
+        "values": ["false", "true"],
+        "target": "false",
+        "detail": "Turn off high-quality fog rendering. Lighting and distance detail can change, so compare the same conditions.",
+        "group": "Rendering"
+      },
+      {
+        "id": "Noise",
+        "key": "Noise",
+        "title": "Film noise",
+        "values": ["false", "true"],
+        "target": "false",
+        "detail": "Remove the film-noise effect for a cleaner image. This is a visual preference, not a guaranteed FPS improvement.",
+        "group": "Rendering"
+      },
+      {
+        "id": "ZBlur",
+        "key": "ZBlur",
+        "title": "Motion blur",
+        "values": ["false", "true"],
+        "target": "false",
+        "detail": "Disable motion blur for clearer movement. Keep it enabled if you prefer the visual effect.",
+        "group": "Rendering"
+      },
+      {
+        "id": "MipStreaming",
+        "key": "MipStreaming",
+        "title": "Texture streaming",
+        "values": ["false", "true"],
+        "target": "false",
+        "detail": "Texture streaming trades video-memory pressure against disk/CPU work and texture pop-in. Compare both states on your hardware; neither is universally faster.",
+        "group": "Rendering"
+      },
+      {
+        "id": "TextureQuality",
+        "key": "TextureQuality",
+        "title": "Texture quality",
+        "values": ["0", "1", "2"],
+        "target": "1",
+        "detail": "Lower texture quality to reduce video-memory use. Distant and close-up surfaces lose detail; use this when VRAM is under pressure.",
+        "group": "Rendering"
+      }
+    ]
+  }
+]

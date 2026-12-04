@@ -1,0 +1,15 @@
+{
+  "name": "silent-qxck-entitlement-server",
+  "version": "1.4.2",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=24.0.0 <25"
+  },
+  "scripts": {
+    "start": "node --env-file=.env index.js",
+    "test": "node --test tests/*.test.js",
+    "admin:credentials": "node credentials.js"
+  },
+  "license": "MIT"
+}

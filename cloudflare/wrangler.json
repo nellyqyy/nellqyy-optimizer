@@ -1,0 +1,41 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "silent-qxck-licensing",
+  "main": "src/worker.js",
+  "compatibility_date": "2026-10-01",
+  "compatibility_flags": ["nodejs_compat"],
+  "workers_dev": true,
+  "preview_urls": false,
+  "assets": {
+    "directory": "./public",
+    "binding": "ASSETS",
+    "run_worker_first": true,
+    "html_handling": "none"
+  },
+  "triggers": {
+    "crons": ["17 * * * *"]
+  },
+  "d1_databases": [
+    {
+      "binding": "DB",
+      "database_name": "silent-qxck-licensing",
+      "database_id": "00000000-0000-0000-0000-000000000000",
+      "migrations_dir": "migrations"
+    }
+  ],
+  "vars": {
+    "PUBLIC_ORIGIN": "https://licensing.example.com",
+    "MINIMUM_VERSION": "2.0.0",
+    "AUDIT_RETENTION_DAYS": "90",
+    "ROLE_LIFETIME_MIGRATION": "false",
+    "DISCORD_CLIENT_ID": "",
+    "DISCORD_GUILD_ID": "",
+    "DISCORD_REQUIRED_ROLE_ID": "",
+    "DISCORD_LIFETIME_ROLE_ID": "",
+    "REQUIRE_LICENCE": "true",
+    "REQUIRE_DISCORD_ROLE": "true"
+  },
+  "observability": {
+    "enabled": false
+  }
+}

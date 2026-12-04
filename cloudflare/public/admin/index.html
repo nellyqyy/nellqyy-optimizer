@@ -1,0 +1,180 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Silent x Qxck · Access administration</title>
+    <link rel="stylesheet" href="/admin/style.css" />
+    <script defer src="/admin/app.js"></script>
+  </head>
+  <body>
+    <header>
+      <strong>S×Q / Operations</strong><span>Access administration</span
+      ><button id="logout" hidden>Sign out</button>
+    </header>
+    <main>
+      <p id="status" role="status"></p>
+      <form id="login">
+        <small>PRIVATE CONSOLE</small>
+        <h1>Administrator sign-in</h1>
+        <p>
+          Use your admin password and the current six-digit authenticator code.
+        </p>
+        <label
+          >Password<input
+            id="password"
+            type="password"
+            required
+            autocomplete="current-password"
+            maxlength="256" /></label
+        ><label
+          >Authenticator code<input
+            id="totp"
+            required
+            pattern="[0-9]{6}"
+            inputmode="numeric"
+            autocomplete="one-time-code"
+            maxlength="6" /></label
+        ><button>Sign in</button>
+      </form>
+      <section id="dashboard" hidden>
+        <div class="admin-intro">
+          <p>OPERATIONS DESK / 02</p>
+          <h1>Access overview</h1>
+          <p>Look up a member, manage licences or review community reports.</p>
+        </div>
+        <div id="metrics" class="metrics"></div>
+        <div class="toolbar">
+          <h1>Licences & access</h1>
+          <button id="reload">Refresh</button>
+        </div>
+        <details class="admin-tools">
+          <summary>
+            Issue keys &amp; change release policy <span>3 tools</span>
+          </summary>
+          <div class="forms">
+            <form id="batch">
+              <h2>Generate a key batch</h2>
+              <p>Up to 20 keys per batch. Durations begin on activation.</p>
+              <label
+                >Batch name<input
+                  id="batchName"
+                  required
+                  maxlength="80"
+                  placeholder="October release"
+              /></label>
+              <div class="field-pair">
+                <label
+                  >Quantity<input
+                    id="batchCount"
+                    type="number"
+                    min="1"
+                    max="20"
+                    value="10"
+                    required /></label
+                ><label
+                  >Type<select id="batchType">
+                    <option>weekly</option>
+                    <option>monthly</option>
+                    <option>lifetime</option>
+                  </select></label
+                >
+              </div>
+              <label
+                >Devices per key<input
+                  id="batchLimit"
+                  type="number"
+                  min="1"
+                  max="10"
+                  value="2"
+                  required /></label
+              ><button>Generate batch</button>
+            </form>
+            <form id="create">
+              <h2>Create licence</h2>
+              <label
+                >Type<select id="type">
+                  <option>weekly</option>
+                  <option>monthly</option>
+                  <option>lifetime</option>
+                </select></label
+              ><label
+                >Bind to known Discord ID (optional)<input
+                  id="owner"
+                  pattern="[0-9]{16,22}" /></label
+              ><label
+                >Device limit<input
+                  id="limit"
+                  type="number"
+                  value="2"
+                  min="1"
+                  max="10" /></label
+              ><button>Create key</button>
+              <p>Keys are shown once. Send the key privately to its buyer.</p>
+            </form>
+            <form id="minimum">
+              <h2>Minimum app version</h2>
+              <label
+                >Version<input
+                  id="version"
+                  required
+                  pattern="[0-9]+\.[0-9]+\.[0-9]+" /></label
+              ><button>Set minimum</button>
+              <p>Older versions will be denied at their next authorization.</p>
+            </form>
+          </div>
+        </details>
+        <section id="batchOutput" hidden>
+          <h2>New keys — save these now</h2>
+          <p>The server stores key hashes. These full keys are shown once.</p>
+          <textarea id="batchKeys" readonly rows="8"></textarea
+          ><button id="batchCopy">Copy keys</button
+          ><button id="batchExport">Download CSV</button
+          ><button id="batchClose">Clear keys</button>
+        </section>
+        <div id="keyBox" hidden>
+          <strong>New key — copy now, then close</strong
+          ><input id="newKey" readonly /><button id="copyKey">Copy</button
+          ><button id="closeKey">Close</button>
+        </div>
+        <div class="toolbar">
+          <label
+            >Filter by Discord ID<input
+              id="filter"
+              placeholder="All accounts"
+              pattern="[0-9]{16,22}" /></label
+          ><button id="applyFilter">Apply filter</button
+          ><button id="previous">Previous 100</button
+          ><button id="next">Next 100</button>
+        </div>
+        <nav aria-label="Record types" id="tabs"></nav>
+        <div class="toolbar">
+          <input
+            id="tableSearch"
+            placeholder="Search loaded rows: username, ID, status…"
+            aria-label="Search current records"
+          /><span id="selectedCount">0 selected</span
+          ><select id="bulkOperation" aria-label="Bulk action">
+            <option value="disable">Disable licences</option>
+            <option value="revoke">Revoke licences</option>
+            <option value="extend">Extend licences</option></select
+          ><input
+            id="bulkDays"
+            aria-label="Days to extend"
+            type="number"
+            min="1"
+            max="3650"
+            value="7"
+          /><button id="bulkApply">Apply to selected</button>
+        </div>
+        <small role="status" id="recordCount"></small>
+        <div id="records" class="records"></div>
+        <p>
+          Audit/IP history is retained for the configured period. Device
+          bindings and unresolved flags remain until reset or resolved. All
+          actions are checked by the server.
+        </p>
+      </section>
+    </main>
+  </body>
+</html>

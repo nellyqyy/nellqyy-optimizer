@@ -1,0 +1,329 @@
+[
+  {
+    "id": "minecraft-chunks",
+    "game": "minecraft",
+    "title": "Chunk workload profile",
+    "description": "Cap Java workload at 8 render chunks, 5 simulation chunks and 75% entity distance; disable biome blending. Lower existing distances stay lower.",
+    "tradeoff": "Shorter visible and simulated distances. Most useful when chunk or entity work is the bottleneck. These are grouped game settings, not new Windows registry tweaks.",
+    "changes": {
+      "render-distance": "8",
+      "simulation-distance": "5",
+      "entity-distance": "0.75",
+      "biome-blend": "0"
+    },
+    "caps": ["render-distance", "simulation-distance", "entity-distance"]
+  },
+  {
+    "id": "minecraft-effects",
+    "game": "minecraft",
+    "title": "Lightweight Java rendering",
+    "description": "Use Fast graphics, minimal particles, no clouds and no entity shadows.",
+    "tradeoff": "Simpler visuals and fewer effects. Existing resource packs and Sodium installation are untouched.",
+    "changes": {
+      "graphics": "0",
+      "particles": "2",
+      "clouds": "false",
+      "entity-shadows": "false"
+    },
+    "caps": []
+  },
+  {
+    "id": "warthunder-raster",
+    "game": "warthunder",
+    "title": "Native-resolution raster profile",
+    "description": "Enable Custom graphics, disable SSAA, screen-space ambient occlusion and screen-space reflections.",
+    "tradeoff": "Less supersampling and screen-space detail. Can reduce GPU rendering work when those effects were enabled. Restore before applying another profile that changes Custom mode.",
+    "changes": {
+      "custom-mode": "custom",
+      "ssaa": "1",
+      "ssao": "0",
+      "ssr": "0"
+    },
+    "caps": []
+  },
+  {
+    "id": "warthunder-ray",
+    "game": "warthunder",
+    "title": "Ray-tracing workload reduction",
+    "description": "Enable Custom graphics and disable ray-traced ambient occlusion, reflections, global illumination and water reflections.",
+    "tradeoff": "Requires all matching ray-tracing keys in config.blk. No benefit from features already off. Does not switch the graphics API.",
+    "changes": {
+      "custom-mode": "custom",
+      "rt-ao": "off",
+      "rt-reflections": "off",
+      "rt-global-light": "off",
+      "rt-water": "no"
+    },
+    "caps": []
+  },
+  {
+    "id": "rust-shadows",
+    "game": "rust",
+    "title": "Shadow & reflection budget",
+    "description": "Set low shadow quality, cap shadow distance at 100 m, use zero extra shadow lights, and disable grass shadows and planar reflections.",
+    "tradeoff": "Reduced shadow coverage and reflection detail. May help GPU-limited scenes; it cannot fix busy-server simulation delays.",
+    "changes": {
+      "shadow-quality": "0",
+      "shadow-distance": "100",
+      "shadow-lights": "0",
+      "grass-shadows": "False",
+      "planar-reflections": "False"
+    },
+    "caps": ["shadow-distance"]
+  },
+  {
+    "id": "rust-effects",
+    "game": "rust",
+    "title": "Lean post-processing profile",
+    "description": "Disable ambient occlusion, bloom, depth of field and sun shafts; cap particle quality at 20 without increasing lower values.",
+    "tradeoff": "Fewer visual effects and lower particle density. Compare the same location/server before and after.",
+    "changes": {
+      "ambient-occlusion": "False",
+      "bloom": "False",
+      "depth-of-field": "False",
+      "sun-shafts": "False",
+      "particle-quality": "20"
+    },
+    "caps": ["particle-quality"]
+  },
+  {
+    "game": "dbd",
+    "id": "dbd-resolution",
+    "title": "85% render resolution",
+    "description": "Cap the existing render-resolution scale at 85%; retain lower values.",
+    "tradeoff": "Reduces pixel workload at the cost of sharpness. Check DBD\u2019s resolution scale after launch.",
+    "changes": {
+      "resolution-scale": "85"
+    },
+    "caps": ["resolution-scale"]
+  },
+  {
+    "game": "dbd",
+    "id": "dbd-aa",
+    "title": "Low anti-aliasing",
+    "description": "Cap anti-aliasing scalability at Low without raising a lower setting.",
+    "tradeoff": "Edges can look rougher. Compare image stability as well as frame rate.",
+    "changes": {
+      "anti-aliasing": "1"
+    },
+    "caps": ["anti-aliasing"]
+  },
+  {
+    "game": "dbd",
+    "id": "dbd-shadow",
+    "title": "Shadow-only profile",
+    "description": "Lower shadow scalability without changing effects.",
+    "tradeoff": "An alternative to the overlapping grouped profile; restore that group first. Lower visual detail; benefit depends on the bottleneck.",
+    "changes": {
+      "shadows": "0"
+    },
+    "caps": ["shadows"]
+  },
+  {
+    "game": "dbd",
+    "id": "dbd-distance",
+    "title": "View-distance budget",
+    "description": "Cap view-distance scalability at Medium without changing textures.",
+    "tradeoff": "An alternative to the overlapping grouped profile; restore that group first. Lower visual detail; benefit depends on the bottleneck.",
+    "changes": {
+      "distance": "1"
+    },
+    "caps": ["distance"]
+  },
+  {
+    "game": "dbd",
+    "id": "dbd-texture",
+    "title": "Texture-memory budget",
+    "description": "Cap texture scalability at Medium without changing view distance.",
+    "tradeoff": "An alternative to the overlapping grouped profile; restore that group first. Lower visual detail; benefit depends on the bottleneck.",
+    "changes": {
+      "textures": "1"
+    },
+    "caps": ["textures"]
+  },
+  {
+    "game": "dbd",
+    "id": "dbd-trial",
+    "title": "Trial rendering script",
+    "description": "Lower shadow and effects scalability to Low.",
+    "tradeoff": "Less detailed shadows/effects. No fog removal, engine commands or game-file patches.",
+    "changes": {
+      "shadows": "0",
+      "effects": "0"
+    },
+    "caps": []
+  },
+  {
+    "game": "dbd",
+    "id": "dbd-memory",
+    "title": "Texture & scenery budget",
+    "description": "Cap texture and view-distance quality at Medium and foliage at Low.",
+    "tradeoff": "Shorter scenery detail and lower texture resolution. Lower existing settings remain lower.",
+    "changes": {
+      "textures": "1",
+      "distance": "1",
+      "foliage": "0"
+    },
+    "caps": ["textures", "distance", "foliage"]
+  },
+  {
+    "game": "dbd",
+    "id": "dbd-post",
+    "title": "Lean post-processing",
+    "description": "Set the existing post-processing quality group to Low.",
+    "tradeoff": "Reduced post-processing quality. Game-specific shader choices remain controlled by DBD.",
+    "changes": {
+      "post": "0"
+    },
+    "caps": []
+  },
+  {
+    "game": "apex",
+    "id": "apex-sun",
+    "title": "Sun shadow budget",
+    "description": "Cap sun coverage at Low and cascade resolution at 512.",
+    "tradeoff": "Lower shadow coverage and definition. Already-lower values stay lower.",
+    "changes": {
+      "sun-coverage": "1",
+      "sun-detail": "512"
+    },
+    "caps": ["sun-coverage", "sun-detail"]
+  },
+  {
+    "game": "apex",
+    "id": "apex-spot",
+    "title": "Spot shadow workload",
+    "description": "Disable spot shadows and dynamic spot-shadow rendering.",
+    "tradeoff": "Removes local-light shadow detail. Only existing supported keys are edited.",
+    "changes": {
+      "spot-shadows": "0",
+      "dynamic-shadows": "0"
+    },
+    "caps": []
+  },
+  {
+    "game": "apex",
+    "id": "apex-model",
+    "title": "Low model detail",
+    "description": "Cap the existing model detail scale at 0.3.",
+    "tradeoff": "Models simplify at shorter distances. This is a graphics trade-off, not an engine modification.",
+    "changes": {
+      "model-detail": "0.3"
+    },
+    "caps": ["model-detail"]
+  },
+  {
+    "game": "apex",
+    "id": "apex-texture",
+    "title": "Low texture-streaming budget",
+    "description": "Cap the texture budget at 160000 config units; keep lower budgets unchanged.",
+    "tradeoff": "Useful when texture memory is constrained. Lower textures can add pop-in and do not guarantee higher FPS.",
+    "changes": {
+      "texture-budget": "160000"
+    },
+    "caps": ["texture-budget"]
+  },
+  {
+    "game": "apex",
+    "id": "apex-lighting",
+    "title": "Outlands lighting script",
+    "description": "Turn off volumetric lighting and ambient occlusion.",
+    "tradeoff": "Reduces GPU shading work with a visible lighting trade-off.",
+    "changes": {
+      "volumetric": "0",
+      "ao": "0"
+    },
+    "caps": []
+  },
+  {
+    "game": "apex",
+    "id": "apex-combat",
+    "title": "Combat effects budget",
+    "description": "Use Low particle detail, cap ragdolls at 8 and disable impact decals.",
+    "tradeoff": "Less persistent scene detail. This does not alter aim, recoil, hitboxes or online play.",
+    "changes": {
+      "particles": "0",
+      "ragdolls": "8",
+      "decals": "0"
+    },
+    "caps": ["ragdolls"]
+  },
+  {
+    "game": "apex",
+    "id": "apex-vsync",
+    "title": "V-Sync latency comparison",
+    "description": "Disable the existing V-Sync option for a controlled comparison.",
+    "tradeoff": "Tearing can increase; restore if your experience is worse. Does not increase your hardware\u2019s frame-rate capability.",
+    "changes": {
+      "vsync": "0"
+    },
+    "caps": []
+  },
+  {
+    "game": "cod",
+    "id": "cod-shadows",
+    "title": "Low shadow workload",
+    "description": "Set shadow quality to Very Low.",
+    "tradeoff": "Matching CoD24/25 files only. Lower visual quality; restart the game and compare the same scene.",
+    "changes": {
+      "shadow-quality": "Very_Low"
+    },
+    "caps": []
+  },
+  {
+    "game": "cod",
+    "id": "cod-volumetrics",
+    "title": "Low volumetric workload",
+    "description": "Lower volumetric rendering quality.",
+    "tradeoff": "Matching CoD24/25 files only. Lower visual quality; restart the game and compare the same scene.",
+    "changes": {
+      "volumetric-quality": "QUALITY_LOW"
+    },
+    "caps": []
+  },
+  {
+    "game": "cod",
+    "id": "cod-shaders",
+    "title": "Low shader workload",
+    "description": "Lower shader quality without deleting shader caches.",
+    "tradeoff": "Matching CoD24/25 files only. Lower visual quality; restart the game and compare the same scene.",
+    "changes": {
+      "shader-quality": "Low"
+    },
+    "caps": []
+  },
+  {
+    "game": "cod",
+    "id": "cod-subdivision",
+    "title": "Low geometry workload",
+    "description": "Set surface subdivision to zero.",
+    "tradeoff": "Matching CoD24/25 files only. Lower visual quality; restart the game and compare the same scene.",
+    "changes": {
+      "subdivision": "0"
+    },
+    "caps": ["subdivision"]
+  },
+  {
+    "game": "cod",
+    "id": "cod-water",
+    "title": "Water rendering script",
+    "description": "Disable water caustics and persistent wetness from waves.",
+    "tradeoff": "Simplifies water rendering. Only fields already present in the selected CoD24/25 config are changed.",
+    "changes": {
+      "water-caustics": "Off",
+      "water-wetness": "false"
+    },
+    "caps": []
+  },
+  {
+    "game": "cod",
+    "id": "cod-weather",
+    "title": "Weather workload script",
+    "description": "Disable weather grid volumes.",
+    "tradeoff": "Less atmospheric detail. This is a graphics workload change, not a shader cache deletion or anti-cheat modification.",
+    "changes": {
+      "weather": "Off"
+    },
+    "caps": []
+  }
+]

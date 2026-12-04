@@ -1,0 +1,628 @@
+[
+  {
+    "game": "fortnite",
+    "id": "shadows",
+    "title": "Lower shadow workload",
+    "detail": "Use low shadows. Changes shadow appearance; compare visibility in the same scene.",
+    "group": "Rendering",
+    "edits": [
+      {
+        "key": "sg.ShadowQuality",
+        "value": "0",
+        "section": "ScalabilityGroups"
+      }
+    ],
+    "source": "https://dev.epicgames.com/documentation/en-us/unreal-engine/scalability-reference-for-unreal-engine",
+    "engine": "PowerShell"
+  },
+  {
+    "game": "fortnite",
+    "id": "effects",
+    "title": "Lighter combat effects",
+    "detail": "Lower effects and post-processing quality. Explosions look simpler.",
+    "group": "Rendering",
+    "edits": [
+      {
+        "key": "sg.EffectsQuality",
+        "value": "0",
+        "section": "ScalabilityGroups"
+      },
+      {
+        "key": "sg.PostProcessQuality",
+        "value": "0",
+        "section": "ScalabilityGroups"
+      }
+    ],
+    "source": "https://dev.epicgames.com/documentation/en-us/unreal-engine/scalability-reference-for-unreal-engine",
+    "engine": "PowerShell"
+  },
+  {
+    "game": "fortnite",
+    "id": "texture",
+    "title": "Reduce texture demand",
+    "detail": "Use lower texture quality on memory-constrained GPUs. Textures look softer.",
+    "group": "Rendering",
+    "edits": [
+      {
+        "key": "sg.TextureQuality",
+        "value": "0",
+        "section": "ScalabilityGroups"
+      }
+    ],
+    "source": "https://dev.epicgames.com/documentation/en-us/unreal-engine/scalability-reference-for-unreal-engine",
+    "engine": "PowerShell"
+  },
+  {
+    "game": "fortnite",
+    "id": "render",
+    "title": "85% render resolution",
+    "detail": "Reduce internal resolution. The image becomes softer. Review dynamic-resolution and upscaling overrides in-game first.",
+    "group": "Rendering",
+    "edits": [
+      {
+        "key": "sg.ResolutionQuality",
+        "value": "85",
+        "section": "ScalabilityGroups"
+      }
+    ],
+    "source": "https://dev.epicgames.com/documentation/en-us/unreal-engine/scalability-reference-for-unreal-engine",
+    "engine": "PowerShell"
+  },
+  {
+    "game": "fortnite",
+    "id": "replays",
+    "title": "Stop replay recording",
+    "detail": "Disable match replay recording if you do not use it. Future matches will not be recorded.",
+    "group": "Recording",
+    "edits": [
+      {
+        "key": "bRecordReplay",
+        "value": "False",
+        "section": "@user"
+      },
+      {
+        "key": "bRecordLiveReplay",
+        "value": "False",
+        "section": "@user"
+      },
+      {
+        "key": "bRecordLargeTeamGameReplay",
+        "value": "False",
+        "section": "@user"
+      }
+    ],
+    "source": "https://dev.epicgames.com/documentation/en-us/unreal-engine/scalability-reference-for-unreal-engine",
+    "engine": "PowerShell"
+  },
+  {
+    "game": "fortnite",
+    "id": "fps",
+    "title": "240 FPS ceiling",
+    "detail": "Set an explicit frame-rate ceiling. This does not guarantee 240 FPS.",
+    "group": "Display",
+    "edits": [
+      {
+        "key": "FrameRateLimit",
+        "value": "240.000000",
+        "section": "@user"
+      }
+    ],
+    "source": "https://dev.epicgames.com/documentation/en-us/unreal-engine/scalability-reference-for-unreal-engine",
+    "engine": "PowerShell"
+  },
+  {
+    "game": "fortnite",
+    "id": "blur",
+    "title": "Disable motion blur",
+    "detail": "Remove motion blur for a sharper moving image. Any performance effect is hardware-dependent.",
+    "group": "Rendering",
+    "edits": [
+      {
+        "key": "bMotionBlur",
+        "value": "False",
+        "section": "@user"
+      }
+    ],
+    "source": "https://dev.epicgames.com/documentation/en-us/unreal-engine/scalability-reference-for-unreal-engine",
+    "engine": "PowerShell"
+  },
+  {
+    "game": "cs2",
+    "id": "menu",
+    "title": "60 FPS menu ceiling",
+    "detail": "Reduce rendering work in the main menu. Choose the convars file containing fps_max_ui.",
+    "group": "Pacing",
+    "edits": [
+      {
+        "key": "fps_max_ui",
+        "value": "60",
+        "section": ""
+      }
+    ],
+    "source": "https://github.com/ValveSoftware/csgo-osx-linux/issues/4155",
+    "engine": "PowerShell"
+  },
+  {
+    "game": "cs2",
+    "id": "pacing",
+    "title": "240 FPS gameplay ceiling",
+    "detail": "Set a frame-rate ceiling for consistent comparisons. Choose the convars file containing fps_max.",
+    "group": "Pacing",
+    "edits": [
+      {
+        "key": "fps_max",
+        "value": "240",
+        "section": ""
+      }
+    ],
+    "source": "https://github.com/ValveSoftware/csgo-osx-linux/issues/4155",
+    "engine": "PowerShell"
+  },
+  {
+    "game": "cs2",
+    "id": "msaa",
+    "title": "Reduce multisample workload",
+    "detail": "Turn off MSAA in cs2_video.txt. Edges can look rougher; compare with the in-game anti-aliasing options.",
+    "group": "Rendering",
+    "edits": [
+      {
+        "key": "setting.msaa_samples",
+        "value": "0",
+        "section": ""
+      }
+    ],
+    "source": "https://github.com/ValveSoftware/csgo-osx-linux/issues/4155",
+    "engine": "PowerShell"
+  },
+  {
+    "game": "cs2",
+    "id": "texture",
+    "title": "Lower model / texture detail",
+    "detail": "Lower the current CS2 texture-detail field. Does not change personal controls.",
+    "group": "Rendering",
+    "edits": [
+      {
+        "key": "setting.videocfg_texture_detail",
+        "value": "0",
+        "section": ""
+      }
+    ],
+    "source": "https://github.com/ValveSoftware/csgo-osx-linux/issues/4155",
+    "engine": "PowerShell"
+  },
+  {
+    "game": "cs2",
+    "id": "shader",
+    "title": "Lower shader detail",
+    "detail": "Reduce shader detail when this field is present in cs2_video.txt.",
+    "group": "Rendering",
+    "edits": [
+      {
+        "key": "setting.shaderquality",
+        "value": "0",
+        "section": ""
+      }
+    ],
+    "source": "https://github.com/ValveSoftware/csgo-osx-linux/issues/4155",
+    "engine": "PowerShell"
+  },
+  {
+    "game": "breakpoint",
+    "id": "900p",
+    "title": "900p display preset",
+    "detail": "Explicit resolution choice. Lower resolution can reduce GPU work but soften the image. Restore this preset before choosing another.",
+    "group": "Display",
+    "edits": [
+      {
+        "key": "DisplayWidth",
+        "value": "1600",
+        "section": "Display Settings"
+      },
+      {
+        "key": "DisplayHeight",
+        "value": "900",
+        "section": "Display Settings"
+      }
+    ],
+    "source": "https://www.reddit.com/r/GhostRecon/comments/dif3sj/some_postpatch_grbini_suggestions_on_pc/",
+    "engine": "PowerShell"
+  },
+  {
+    "game": "breakpoint",
+    "id": "1080p",
+    "title": "1080p display preset",
+    "detail": "Explicit resolution choice. Lower resolution can reduce GPU work but soften the image. Restore this preset before choosing another.",
+    "group": "Display",
+    "edits": [
+      {
+        "key": "DisplayWidth",
+        "value": "1920",
+        "section": "Display Settings"
+      },
+      {
+        "key": "DisplayHeight",
+        "value": "1080",
+        "section": "Display Settings"
+      }
+    ],
+    "source": "https://www.reddit.com/r/GhostRecon/comments/dif3sj/some_postpatch_grbini_suggestions_on_pc/",
+    "engine": "PowerShell"
+  },
+  {
+    "game": "breakpoint",
+    "id": "temporal",
+    "title": "Temporal injection",
+    "detail": "Use Breakpoint\u2019s temporal reconstruction. Compare image stability and performance with its built-in benchmark.",
+    "group": "Field kit",
+    "edits": [
+      {
+        "key": "TemporalInjection",
+        "value": "1",
+        "section": "Display Settings"
+      }
+    ],
+    "source": "https://www.reddit.com/r/GhostRecon/comments/dif3sj/some_postpatch_grbini_suggestions_on_pc/",
+    "engine": "PowerShell"
+  },
+  {
+    "game": "breakpoint",
+    "id": "background",
+    "title": "30 FPS background ceiling",
+    "detail": "Reduce rendering work while unfocused. This does not increase active-game FPS.",
+    "group": "Pacing",
+    "edits": [
+      {
+        "key": "BackgroundFpsLimit",
+        "value": "30",
+        "section": "Display Settings"
+      }
+    ],
+    "source": "https://www.reddit.com/r/GhostRecon/comments/dif3sj/some_postpatch_grbini_suggestions_on_pc/",
+    "engine": "PowerShell"
+  },
+  {
+    "game": "breakpoint",
+    "id": "supersampling",
+    "title": "Return supersampling to 100%",
+    "detail": "Remove a supersampling multiplier above native resolution. Lower existing values are kept.",
+    "group": "Field kit",
+    "edits": [
+      {
+        "key": "Supersampling",
+        "value": "1.00000",
+        "section": "Quality And Performance"
+      }
+    ],
+    "source": "https://www.reddit.com/r/GhostRecon/comments/dif3sj/some_postpatch_grbini_suggestions_on_pc/",
+    "engine": "PowerShell"
+  },
+  {
+    "game": "breakpoint",
+    "id": "terrain",
+    "title": "Lower terrain detail",
+    "detail": "Reduce ground detail when this field exists. Compare in the same benchmark scene.",
+    "group": "Field kit",
+    "edits": [
+      {
+        "key": "TerrainQuality",
+        "value": "1",
+        "section": "Quality And Performance"
+      }
+    ],
+    "source": "https://www.reddit.com/r/GhostRecon/comments/dif3sj/some_postpatch_grbini_suggestions_on_pc/",
+    "engine": "PowerShell"
+  },
+  {
+    "game": "dayz",
+    "id": "scene",
+    "title": "Reduce scene complexity",
+    "detail": "Lower scene detail. Legacy profile control; current builds may override it.",
+    "group": "Environment",
+    "edits": [
+      {
+        "key": "sceneComplexity",
+        "value": "350000",
+        "section": ""
+      }
+    ],
+    "source": "https://feedback.bistudio.com/T86666",
+    "engine": "PowerShell"
+  },
+  {
+    "game": "dayz",
+    "id": "shadow",
+    "title": "Shorter shadow distance",
+    "detail": "Reduce distant shadow detail. Check the result in-game.",
+    "group": "Environment",
+    "edits": [
+      {
+        "key": "shadowZDistance",
+        "value": "150",
+        "section": ""
+      }
+    ],
+    "source": "https://feedback.bistudio.com/T86666",
+    "engine": "PowerShell"
+  },
+  {
+    "game": "dayz",
+    "id": "view",
+    "title": "2400 m view-distance ceiling",
+    "detail": "Lower terrain view distance. Servers can override it; visibility changes.",
+    "group": "Environment",
+    "edits": [
+      {
+        "key": "viewDistance",
+        "value": "2400",
+        "section": ""
+      }
+    ],
+    "source": "https://feedback.bistudio.com/T86666",
+    "engine": "PowerShell"
+  },
+  {
+    "game": "dayz",
+    "id": "objects",
+    "title": "1800 m object-distance ceiling",
+    "detail": "Reduce distant object detail. Servers may enforce different limits.",
+    "group": "Environment",
+    "edits": [
+      {
+        "key": "preferredObjectViewDistance",
+        "value": "1800",
+        "section": ""
+      }
+    ],
+    "source": "https://feedback.bistudio.com/T86666",
+    "engine": "PowerShell"
+  },
+  {
+    "game": "dayz",
+    "id": "blur",
+    "title": "Disable rotation blur",
+    "detail": "Remove rotation blur if the current profile still exposes this legacy field.",
+    "group": "Environment",
+    "edits": [
+      {
+        "key": "rotBlur",
+        "value": "0",
+        "section": ""
+      }
+    ],
+    "source": "https://feedback.bistudio.com/T86666",
+    "engine": "PowerShell"
+  },
+  {
+    "game": "wardogs",
+    "id": "shadows",
+    "title": "Lighter combat shadows",
+    "detail": "Use low shadow quality. Check visibility in the training area.",
+    "group": "Rendering",
+    "edits": [
+      {
+        "key": "sg.ShadowQuality",
+        "value": "1",
+        "section": "ScalabilityGroups"
+      }
+    ],
+    "source": "https://gist.github.com/dougwithseismic/23780a1f91219913650f3f2f2802e551",
+    "engine": "PowerShell"
+  },
+  {
+    "game": "wardogs",
+    "id": "effects",
+    "title": "Reduce particles and effects",
+    "detail": "Reduce particle spawning and effects workload during combat. Effects look simpler.",
+    "group": "Rendering",
+    "edits": [
+      {
+        "key": "sg.ParticleSpawnRateQuality",
+        "value": "0",
+        "section": "ScalabilityGroups"
+      },
+      {
+        "key": "sg.EffectsQuality",
+        "value": "1",
+        "section": "ScalabilityGroups"
+      }
+    ],
+    "source": "https://gist.github.com/dougwithseismic/23780a1f91219913650f3f2f2802e551",
+    "engine": "PowerShell"
+  },
+  {
+    "game": "wardogs",
+    "id": "mesh",
+    "title": "Lower mesh detail",
+    "detail": "Reduce geometry detail using the WARDOGS mesh quality field.",
+    "group": "Rendering",
+    "edits": [
+      {
+        "key": "sg.MeshQuality",
+        "value": "0",
+        "section": "ScalabilityGroups"
+      }
+    ],
+    "source": "https://gist.github.com/dougwithseismic/23780a1f91219913650f3f2f2802e551",
+    "engine": "PowerShell"
+  },
+  {
+    "game": "wardogs",
+    "id": "textures",
+    "title": "Lighter world and effect textures",
+    "detail": "Reduce texture demand. World and effect textures become less detailed.",
+    "group": "Rendering",
+    "edits": [
+      {
+        "key": "sg.WorldTextureQuality",
+        "value": "1",
+        "section": "ScalabilityGroups"
+      },
+      {
+        "key": "sg.EffectsTextureQuality",
+        "value": "1",
+        "section": "ScalabilityGroups"
+      }
+    ],
+    "source": "https://gist.github.com/dougwithseismic/23780a1f91219913650f3f2f2802e551",
+    "engine": "PowerShell"
+  },
+  {
+    "game": "wardogs",
+    "id": "scope",
+    "title": "Single-view scopes",
+    "detail": "Disable picture-in-picture scope rendering. Changes optic presentation and can reduce its extra render workload.",
+    "group": "Optics",
+    "edits": [
+      {
+        "key": "bIsPictureInPictureScopeEnabled",
+        "value": "False",
+        "section": "/Script/WDGame.WDUserSettings"
+      }
+    ],
+    "source": "https://gist.github.com/dougwithseismic/23780a1f91219913650f3f2f2802e551",
+    "engine": "PowerShell"
+  },
+  {
+    "game": "wardogs",
+    "id": "lens",
+    "title": "Simplify lens effects",
+    "detail": "Disable motion blur, depth of field and lens flare. Changes the presentation.",
+    "group": "Rendering",
+    "edits": [
+      {
+        "key": "bUseMotionBlur",
+        "value": "False",
+        "section": "/Script/WDGame.WDUserSettings"
+      },
+      {
+        "key": "bUseDepthOfField",
+        "value": "False",
+        "section": "/Script/WDGame.WDUserSettings"
+      },
+      {
+        "key": "bUseLensFlare",
+        "value": "False",
+        "section": "/Script/WDGame.WDUserSettings"
+      }
+    ],
+    "source": "https://gist.github.com/dougwithseismic/23780a1f91219913650f3f2f2802e551",
+    "engine": "PowerShell"
+  },
+  {
+    "game": "wardogs",
+    "id": "background",
+    "title": "Enable background frame limiting",
+    "detail": "Use the game\u2019s configured background cap while unfocused.",
+    "group": "Pacing",
+    "edits": [
+      {
+        "key": "bBackgroundFramesLimitEnabled",
+        "value": "True",
+        "section": "/Script/WDGame.WDUserSettings"
+      }
+    ],
+    "source": "https://gist.github.com/dougwithseismic/23780a1f91219913650f3f2f2802e551",
+    "engine": "PowerShell"
+  },
+  {
+    "game": "bodycam",
+    "id": "lighting",
+    "title": "Medium lighting workload",
+    "detail": "Lower global illumination quality. Check dark areas before keeping this change.",
+    "group": "Rendering",
+    "edits": [
+      {
+        "key": "sg.GlobalIlluminationQuality",
+        "value": "1",
+        "section": "ScalabilityGroups"
+      }
+    ],
+    "source": "https://dev.epicgames.com/documentation/en-us/unreal-engine/scalability-reference-for-unreal-engine",
+    "engine": "PowerShell"
+  },
+  {
+    "game": "bodycam",
+    "id": "reflections",
+    "title": "Medium reflections",
+    "detail": "Reduce reflection quality; reflective surfaces look simpler.",
+    "group": "Rendering",
+    "edits": [
+      {
+        "key": "sg.ReflectionQuality",
+        "value": "1",
+        "section": "ScalabilityGroups"
+      }
+    ],
+    "source": "https://dev.epicgames.com/documentation/en-us/unreal-engine/scalability-reference-for-unreal-engine",
+    "engine": "PowerShell"
+  },
+  {
+    "game": "bodycam",
+    "id": "shadows",
+    "title": "Medium shadow detail",
+    "detail": "Reduce shadow rendering work. Check visibility on your preferred maps.",
+    "group": "Rendering",
+    "edits": [
+      {
+        "key": "sg.ShadowQuality",
+        "value": "1",
+        "section": "ScalabilityGroups"
+      }
+    ],
+    "source": "https://dev.epicgames.com/documentation/en-us/unreal-engine/scalability-reference-for-unreal-engine",
+    "engine": "PowerShell"
+  },
+  {
+    "game": "bodycam",
+    "id": "effects",
+    "title": "Lighter post-processing",
+    "detail": "Lower post-processing and effects quality. This changes the bodycam presentation.",
+    "group": "Rendering",
+    "edits": [
+      {
+        "key": "sg.PostProcessQuality",
+        "value": "1",
+        "section": "ScalabilityGroups"
+      },
+      {
+        "key": "sg.EffectsQuality",
+        "value": "1",
+        "section": "ScalabilityGroups"
+      }
+    ],
+    "source": "https://dev.epicgames.com/documentation/en-us/unreal-engine/scalability-reference-for-unreal-engine",
+    "engine": "PowerShell"
+  },
+  {
+    "game": "bodycam",
+    "id": "texture",
+    "title": "Medium texture demand",
+    "detail": "Lower texture quality for memory-constrained GPUs. Surfaces look softer.",
+    "group": "Rendering",
+    "edits": [
+      {
+        "key": "sg.TextureQuality",
+        "value": "1",
+        "section": "ScalabilityGroups"
+      }
+    ],
+    "source": "https://dev.epicgames.com/documentation/en-us/unreal-engine/scalability-reference-for-unreal-engine",
+    "engine": "PowerShell"
+  },
+  {
+    "game": "bodycam",
+    "id": "fps",
+    "title": "120 FPS ceiling",
+    "detail": "Set an explicit frame-rate ceiling. This does not create extra frames.",
+    "group": "Pacing",
+    "edits": [
+      {
+        "key": "FrameRateLimit",
+        "value": "120.000000",
+        "section": "@user"
+      }
+    ],
+    "source": "https://dev.epicgames.com/documentation/en-us/unreal-engine/scalability-reference-for-unreal-engine",
+    "engine": "PowerShell"
+  }
+]

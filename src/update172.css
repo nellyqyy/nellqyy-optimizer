@@ -1,0 +1,915 @@
+/* v1.7.2: quiet surfaces, clear hierarchy, game-specific workspaces. */
+.release-workspaces {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 12px;
+  margin-bottom: 24px;
+}
+.release-workspaces button {
+  display: grid;
+  grid-template-columns: 32px 1fr;
+  text-align: left;
+  padding: 18px;
+  background: rgba(12, 17, 25, 0.85);
+  border: 1px solid #ffffff13;
+  border-radius: 12px;
+  transition:
+    border-color 0.2s,
+    transform 0.2s;
+}
+.release-workspaces button:hover {
+  border-color: var(--menu-accent);
+  transform: translateY(-2px);
+}
+.release-workspaces span {
+  grid-row: span 2;
+  font: 11px monospace;
+  color: var(--menu-accent);
+  padding-top: 3px;
+}
+.release-workspaces strong {
+  font-size: 14px;
+}
+.release-workspaces small {
+  color: #8e9aa9;
+  font-size: 11px;
+  margin-top: 5px;
+}
+.library-hero {
+  box-shadow: none !important;
+}
+.library-workspace .library-hero {
+  border-radius: 16px;
+}
+.app-dialog {
+  scrollbar-width: thin;
+  scrollbar-color: #65718366 transparent;
+}
+.workspace-dialog {
+  max-width: 1100px !important;
+  width: calc(100vw - 60px) !important;
+  max-height: 90vh;
+}
+.settings-dialog {
+  border-radius: 18px !important;
+  border: 1px solid #ffffff20 !important;
+  box-shadow: 0 30px 100px #0008 !important;
+}
+.settings-nav {
+  background: #090d14 !important;
+  border-right: 1px solid #ffffff12;
+}
+.settings-nav button {
+  border-radius: 7px !important;
+}
+.preference-group {
+  border-radius: 12px !important;
+}
+.preference-row {
+  padding: 19px 0 !important;
+  border-bottom: 1px solid #ffffff0d;
+}
+.settings-content {
+  scrollbar-gutter: stable;
+  scrollbar-width: thin;
+  scrollbar-color: #53617277 transparent;
+}
+.preference-toggle {
+  box-shadow: none !important;
+}
+.settings-footer {
+  border-top: 1px solid #ffffff16;
+  background: #10151e !important;
+}
+.theme-choice {
+  transition: transform 0.2s;
+}
+.theme-choice:hover {
+  transform: translateY(-2px);
+}
+.competitive,
+.community-browser,
+.community-publish,
+.season-page {
+  color: #e9edf2;
+  font-family: "Segoe UI", sans-serif;
+}
+.competitive button,
+.community-browser button,
+.community-publish button,
+.season-page button {
+  cursor: pointer;
+}
+.competitive button:disabled,
+.community-browser button:disabled,
+.season-page button:disabled {
+  opacity: 0.4;
+  cursor: not-allowed;
+}
+.competitive select,
+.community-filters input,
+.community-filters select,
+.community-open input,
+.community-publish input,
+.community-publish textarea,
+.community-report textarea,
+.season-page select {
+  border: 1px solid #ffffff22;
+  border-radius: 7px;
+  padding: 11px 12px;
+  background: #10161f;
+  color: #e9edf2;
+  min-width: 0;
+}
+.competitive option,
+.season-page option {
+  background: #10161f;
+}
+.competitive button,
+.community-browser button,
+.season-page button {
+  border: 1px solid #ffffff20;
+  background: #18212b;
+  color: inherit;
+  border-radius: 7px;
+  padding: 10px 14px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  font-size: 12px;
+}
+.competitive button:hover,
+.season-page button:hover,
+.community-browser button:hover {
+  border-color: var(--game-accent, #a5cccf);
+}
+.competitive-hero {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 20px;
+  padding: 26px 0;
+  border-bottom: 1px solid #ffffff18;
+}
+.competitive-hero small,
+.section-heading small {
+  font: 10px monospace;
+  letter-spacing: 0.16em;
+  color: #a2c3bb;
+}
+.competitive-hero h2,
+.section-heading h2 {
+  font-size: 32px;
+  font-weight: 600;
+  letter-spacing: -0.04em;
+  margin: 7px 0;
+}
+.competitive-hero p {
+  color: #97a3b2;
+  max-width: 480px;
+  font-size: 13px;
+  line-height: 1.7;
+}
+.competitive-hero > svg {
+  color: #b9d4cb;
+}
+.competitive-toolbar {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  padding: 20px 0;
+}
+.competitive-toolbar select {
+  flex: 1;
+}
+.competitive-toolbar span {
+  font: 11px monospace;
+  color: #a7b3c0;
+}
+.competitive-toolbar .live {
+  color: #b6d9bd;
+}
+.competitive-controls {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 12px;
+}
+.competitive-controls article {
+  border: 1px solid #ffffff14;
+  border-radius: 12px;
+  padding: 22px;
+  background: #111820;
+}
+.competitive-controls h3 {
+  font-size: 16px;
+  font-weight: 600;
+  margin: 18px 0 10px;
+}
+.competitive-controls p {
+  font-size: 12px;
+  color: #a1adbc;
+  line-height: 1.65;
+  min-height: 80px;
+}
+.competitive-controls select {
+  margin-top: 20px;
+  width: 100%;
+}
+.competitive-controls svg {
+  color: #b9d4cb;
+}
+.session-options {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 24px;
+  padding: 25px 0;
+}
+.session-options label {
+  display: flex;
+  gap: 12px;
+  align-items: flex-start;
+}
+.session-options input {
+  margin-top: 5px;
+  accent-color: #a3c8b9;
+}
+.session-options strong {
+  font-size: 13px;
+  display: block;
+}
+.session-options small {
+  display: block;
+  color: #939faf;
+  font-size: 12px;
+  line-height: 1.6;
+  margin-top: 6px;
+}
+.competitive-actions {
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+  padding-top: 16px;
+  border-top: 1px solid #ffffff18;
+}
+.competitive-actions > button:first-child {
+  background: #c3ddd1;
+  color: #14291f;
+}
+.session-note {
+  font-size: 11px;
+  line-height: 1.7;
+  color: #919eab;
+  margin: 18px 0;
+}
+.session-active {
+  display: flex;
+  gap: 20px;
+  align-items: center;
+  padding: 18px;
+  background: #badbc20b;
+  border: 1px solid #badbc240;
+  border-radius: 10px;
+  margin-bottom: 20px;
+}
+.session-active p {
+  font-size: 12px;
+  color: #9faeac;
+  max-width: 600px;
+  margin-top: 5px;
+}
+.session-active button {
+  margin-left: auto;
+  white-space: nowrap;
+}
+.section-heading {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+.section-heading > span {
+  border: 1px solid #ffffff25;
+  border-radius: 20px;
+  padding: 6px 12px;
+  color: #9dabbc;
+  font-size: 11px;
+}
+.community-filters,
+.community-open {
+  display: flex;
+  gap: 8px;
+  margin: 20px 0 10px;
+}
+.community-filters input,
+.community-open input {
+  flex: 1;
+}
+.community-filters select {
+  max-width: 200px;
+}
+.community-open {
+  margin: 8px 0 20px;
+}
+.community-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 12px;
+}
+.community-grid article {
+  border: 1px solid #ffffff17;
+  padding: 22px;
+  border-radius: 12px;
+  background: #101720;
+}
+.community-grid small {
+  font-size: 10px;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: #abbcc5;
+}
+.community-grid h3 {
+  font-size: 19px;
+  margin: 10px 0;
+  overflow-wrap: anywhere;
+}
+.community-grid p {
+  font-size: 13px;
+  line-height: 1.6;
+  color: #9eabb7;
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+}
+.community-grid article > span {
+  display: block;
+  color: #afbbc9;
+  font: 11px monospace;
+  margin: 16px 0;
+}
+.community-grid footer {
+  display: flex;
+  gap: 7px;
+  flex-wrap: wrap;
+}
+.community-grid footer button {
+  font-size: 11px;
+  padding: 7px 9px;
+}
+.community-pages {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin: 18px 0 30px;
+}
+.community-pages span {
+  font-size: 12px;
+  color: #8995a6;
+}
+.community-publish {
+  padding: 22px;
+  border: 1px solid #ffffff20;
+  border-radius: 12px;
+  background: #101720;
+}
+.community-publish h3 {
+  font-size: 18px;
+}
+.community-publish p {
+  font-size: 12px;
+  color: #97a3b3;
+  margin: 8px 0 18px;
+}
+.community-publish label,
+.community-report label {
+  display: block;
+  font-size: 12px;
+  margin-bottom: 12px;
+}
+.community-publish input,
+.community-publish textarea,
+.community-report textarea {
+  width: 100%;
+  display: block;
+  margin-top: 6px;
+}
+.community-publish button {
+  margin-right: 9px;
+}
+.shared-diff table,
+.season-review table {
+  width: 100%;
+  text-align: left;
+  margin: 15px 0;
+  font-size: 12px;
+}
+.shared-diff td,
+.shared-diff th,
+.season-review td,
+.season-review th {
+  padding: 9px;
+  border-bottom: 1px solid #ffffff15;
+}
+.shared-diff p {
+  font-size: 12px;
+  color: #a3adbc;
+  overflow-wrap: anywhere;
+}
+.season-page {
+  min-height: 100vh;
+  background: #101214;
+}
+.season-top {
+  height: 68px;
+  display: flex;
+  align-items: center;
+  padding: 0 5vw;
+  border-bottom: 1px solid #ffffff12;
+  gap: 28px;
+}
+.season-top > span {
+  font: 10px monospace;
+  letter-spacing: 0.12em;
+  color: #89929d;
+}
+.season-top > span:last-child {
+  margin-left: auto;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+.season-top .running {
+  color: #b4d5ad;
+}
+.season-masthead {
+  padding: 45px 6vw 32px;
+  max-width: 1500px;
+  margin: auto;
+}
+.season-masthead > p {
+  text-transform: uppercase;
+  letter-spacing: 0.24em;
+  font-size: 10px;
+  color: var(--game-accent);
+}
+.season-masthead h1 {
+  font-size: clamp(32px, 4vw, 58px);
+  line-height: 1.15;
+  font-weight: 650;
+  letter-spacing: -0.04em;
+  margin: 14px 0;
+}
+.season-masthead > span {
+  font: 10px monospace;
+  color: #89939e;
+  letter-spacing: 0.1em;
+}
+.season-tabs {
+  display: flex;
+  padding: 0 6vw;
+  gap: 6px;
+  border-bottom: 1px solid #ffffff18;
+}
+.season-tabs button {
+  background: none;
+  border: 0;
+  border-radius: 0;
+  padding: 18px 26px;
+  color: #98a0a9;
+  border-bottom: 2px solid transparent;
+  font-size: 13px;
+}
+.season-tabs button[aria-current] {
+  color: var(--game-accent);
+  border-color: var(--game-accent);
+}
+.season-body {
+  max-width: 1400px;
+  margin: 0 auto;
+  padding: 28px 6vw 60px;
+}
+.season-profile {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  padding: 18px;
+  border: 1px solid #ffffff15;
+  background: #ffffff03;
+  border-radius: 8px;
+  margin-bottom: 26px;
+}
+.season-profile div {
+  flex: 1;
+  min-width: 0;
+}
+.season-profile strong {
+  font-size: 12px;
+  font-weight: 600;
+}
+.season-profile p {
+  font: 11px monospace;
+  color: #b9bdc1;
+  overflow-wrap: anywhere;
+  margin: 5px 0;
+}
+.season-profile small {
+  font-size: 11px;
+  color: #8a949d;
+}
+.season-setting {
+  display: flex;
+  gap: 22px;
+  align-items: center;
+  padding: 22px 0;
+  border-bottom: 1px solid #ffffff12;
+}
+.season-setting > div:first-child {
+  flex: 1;
+}
+.season-setting small {
+  font: 9px monospace;
+  letter-spacing: 0.13em;
+  color: var(--game-accent);
+}
+.season-setting h3 {
+  font-size: 17px;
+  font-weight: 550;
+  margin: 5px 0;
+}
+.season-setting p {
+  font-size: 12px;
+  line-height: 1.65;
+  color: #939ca5;
+  max-width: 560px;
+}
+.setting-current {
+  font: 11px monospace;
+  color: #c0c7ca;
+  display: block;
+  margin-top: 9px;
+}
+.season-input {
+  width: 180px;
+  display: flex;
+  flex-direction: column;
+  gap: 9px;
+  flex-shrink: 0;
+}
+.season-input button {
+  font-size: 11px;
+}
+.season-setting.staged {
+  border-bottom-color: var(--game-accent);
+}
+.season-setting .compatibility {
+  color: #cfbfa3;
+  font-size: 11px;
+  margin-top: 6px;
+}
+.season-save {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  position: sticky;
+  bottom: 12px;
+  margin-top: 26px;
+  background: #1b2026f5;
+  backdrop-filter: blur(10px);
+  border: 1px solid #ffffff22;
+  padding: 14px 17px;
+  border-radius: 9px;
+  box-shadow: 0 6px 30px #0005;
+}
+.season-save > span {
+  margin-right: auto;
+  font-size: 12px;
+  color: #b3bec7;
+}
+.season-save > button:first-of-type {
+  background: var(--game-accent);
+  color: #15191a;
+}
+.season-review {
+  padding: 22px;
+  margin-top: 24px;
+  border: 1px solid var(--game-accent);
+  background: #ffffff05;
+}
+.season-review h2 {
+  font-size: 18px;
+}
+.season-review p {
+  font-size: 12px;
+  color: #9da5af;
+  margin-bottom: 18px;
+}
+/* Elden Ring: equipment list and inspection panel. */
+.season-eldenring {
+  background: #151511;
+}
+.season-eldenring .season-masthead h1 {
+  font-family: Georgia, serif;
+  font-weight: 400;
+  letter-spacing: 0.01em;
+}
+.season-eldenring .season-tabs {
+  justify-content: center;
+}
+.season-eldenring .season-tabs button {
+  font-family: Georgia, serif;
+  font-size: 16px;
+}
+.season-equipment {
+  display: grid;
+  grid-template-columns: 260px 1fr;
+  gap: 35px;
+}
+.season-equipment aside {
+  border: 1px solid #cbb68035;
+  padding: 8px;
+}
+.season-equipment aside button {
+  display: flex;
+  justify-content: space-between;
+  width: 100%;
+  background: transparent;
+  border: 0;
+  border-radius: 0;
+  text-align: left;
+  padding: 15px;
+}
+.season-equipment aside button[aria-current] {
+  background: #cbb68025;
+  color: #e5d6b0;
+  box-shadow: inset 2px 0 #cbb680;
+}
+.season-equipment .season-setting {
+  display: block;
+  border: 1px solid #cbb68030;
+  padding: 32px;
+}
+.season-equipment .season-input {
+  margin-top: 24px;
+  width: 100%;
+}
+.season-equipment blockquote {
+  font:
+    italic 21px/1.7 Georgia,
+    serif;
+  color: #8e8873;
+  padding: 40px 32px;
+}
+.season-eldenring button {
+  border-radius: 1px;
+}
+/* Tsushima: airy technique rows and brush-like selection. */
+.season-tsushima {
+  background: #141516;
+}
+.season-tsushima .season-masthead {
+  text-align: center;
+  padding-top: 60px;
+}
+.season-tsushima .season-masthead h1 {
+  font-family: Georgia, serif;
+  font-weight: 400;
+}
+.season-tsushima .season-tabs {
+  justify-content: center;
+}
+.season-tsushima .season-tabs button[aria-current] {
+  background: #9f3029;
+  color: #fff;
+  clip-path: polygon(2% 8%, 96% 0, 100% 88%, 4% 100%);
+  border: 0;
+}
+.season-tsushima .season-settings {
+  padding: 10px 28px;
+  border-top: 1px solid #d6d1c350;
+}
+.season-tsushima .season-setting {
+  padding: 35px 0;
+}
+.season-tsushima .season-setting h3 {
+  font-family: Georgia, serif;
+  font-size: 23px;
+}
+/* FC: match plan and a vertically stacked tuning roster. */
+.season-fc27 {
+  background: #0c1210;
+}
+.season-fc27 .season-masthead h1 {
+  font-style: italic;
+  font-size: 58px;
+  font-weight: 800;
+}
+.season-fc27 .season-tabs button[aria-current] {
+  background: #b5ed8b;
+  color: #13200c;
+  border-radius: 8px 8px 0 0;
+}
+.season-match {
+  display: grid;
+  grid-template-columns: 220px 1fr;
+  gap: 28px;
+}
+.season-match > aside {
+  border: 1px solid #b5ed8b35;
+  padding: 28px;
+  background: repeating-linear-gradient(
+    0deg,
+    #b5ed8b03 0px,
+    #b5ed8b03 50px,
+    #b5ed8b08 51px,
+    #b5ed8b08 52px
+  );
+  align-self: start;
+}
+.season-match aside strong {
+  font: 10px monospace;
+  letter-spacing: 0.15em;
+}
+.season-match aside b {
+  display: block;
+  font-size: 84px;
+  color: #b5ed8b;
+  line-height: 1.3;
+}
+.season-match aside span {
+  font-size: 13px;
+}
+.season-match aside p {
+  font-size: 12px;
+  line-height: 1.8;
+  margin-top: 28px;
+  color: #8f9e92;
+}
+/* MW4: dense deployment rows; Dota: beveled dashboard groups; Tarkov: inventory cells. */
+.season-mw4 .season-masthead h1 {
+  font-family: Impact, "Arial Narrow", sans-serif;
+  letter-spacing: 0.025em;
+  text-transform: uppercase;
+}
+.season-mw4 .season-settings {
+  border: 1px solid #ffffff18;
+}
+.season-mw4 .season-setting {
+  padding: 18px 20px;
+}
+.season-mw4 .season-setting:nth-child(even) {
+  background: #ffffff03;
+}
+.season-mw4 button {
+  border-radius: 2px;
+}
+.season-mw4 .season-tabs button {
+  font-family: monospace;
+  text-transform: uppercase;
+}
+.season-dota2 {
+  background: #15191e;
+}
+.season-dota2 .season-masthead h1 {
+  font-family: Georgia, serif;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  font-size: 44px;
+}
+.season-dota2 .season-tabs button[aria-current] {
+  background: linear-gradient(#ce806f30, #ce806f08);
+}
+.season-settings.inventory {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 12px;
+}
+.inventory .season-setting {
+  display: block;
+  border: 1px solid #ffffff16;
+  padding: 22px;
+  background: linear-gradient(135deg, #ffffff04, transparent);
+}
+.inventory .season-input {
+  margin-top: 22px;
+  width: auto;
+  flex-direction: row;
+}
+.inventory .season-input select {
+  flex: 1;
+}
+.season-tarkov {
+  background: #131411;
+}
+.season-tarkov .season-masthead h1 {
+  font-family: Impact, "Arial Narrow", sans-serif;
+  letter-spacing: 0.03em;
+  text-transform: uppercase;
+}
+.season-tarkov .season-settings {
+  background-image:
+    linear-gradient(#ffffff03 1px, transparent 1px),
+    linear-gradient(90deg, #ffffff03 1px, transparent 1px);
+  background-size: 35px 35px;
+}
+.season-tarkov .inventory .season-setting {
+  border-radius: 0;
+  box-shadow: inset 0 0 0 4px #1114;
+  background: #25251fcc;
+}
+.season-tarkov .season-setting h3 {
+  font-family: monospace;
+  font-size: 15px;
+}
+.season-tarkov button,
+.season-tarkov select {
+  border-radius: 0;
+}
+.season-tarkov .season-tabs button[aria-current] {
+  background: #b0aa8c;
+  color: #171813;
+}
+[data-menu-layout="controlroom"] .library-hero {
+  display: none;
+}
+[data-menu-layout="controlroom"] #games-grid {
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 12px;
+}
+[data-menu-layout="controlroom"] [id^="game-card-"] {
+  border-radius: 5px !important;
+}
+@media (max-width: 950px) {
+  .competitive-controls {
+    grid-template-columns: 1fr;
+  }
+  .competitive-controls p {
+    min-height: 0;
+  }
+  .competitive-controls article {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 8px 20px;
+  }
+  .competitive-controls article svg {
+    display: none;
+  }
+  .competitive-controls select {
+    grid-column: 2;
+    grid-row: 1/3;
+  }
+  .session-options {
+    grid-template-columns: 1fr;
+  }
+  .season-body {
+    padding: 24px;
+  }
+  .season-equipment {
+    grid-template-columns: 200px 1fr;
+    gap: 16px;
+  }
+  .community-filters {
+    flex-wrap: wrap;
+  }
+  .season-settings.inventory {
+    grid-template-columns: 1fr;
+  }
+  .season-match {
+    grid-template-columns: 160px 1fr;
+  }
+  .season-top {
+    padding: 0 24px;
+  }
+  .season-top > span:nth-child(2) {
+    display: none;
+  }
+}
+
+.season-brand-logo {
+  padding: 30px;
+}
+.season-top ~ .season-masthead {
+  max-width: 1400px;
+}
+.shared-diff {
+  overflow-x: auto;
+}
+@media (max-width: 700px) {
+  [data-menu-layout="controlroom"] #games-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+  .season-equipment,
+  .season-match {
+    grid-template-columns: 1fr;
+  }
+  .season-equipment aside {
+    display: flex;
+    overflow: auto;
+  }
+  .season-equipment aside button {
+    min-width: 145px;
+  }
+  .competitive-toolbar {
+    flex-wrap: wrap;
+  }
+  .community-grid {
+    grid-template-columns: 1fr;
+  }
+}

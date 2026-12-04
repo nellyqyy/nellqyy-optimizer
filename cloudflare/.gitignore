@@ -1,0 +1,9 @@
+node_modules/
+.wrangler/
+.check/
+.dev.vars*
+.env*
+!.env.example
+private-backups/
+*.private.json
+*.sqlite*

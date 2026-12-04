@@ -1,0 +1,570 @@
+[
+  {
+    "version": "2.0.0",
+    "title": "The expanded library",
+    "summary": "24 new game workspaces, 24 more desktop apps and a redesigned access desk.",
+    "sections": [
+      {
+        "label": "Games",
+        "items": [
+          "Added 24 games with publisher artwork, scene references and optional controls. Filter the library with New in 2.0.",
+          "14 game workspaces can edit detected graphics values, preview curated comparisons and restore the original file. The other 10 offer one-session launch modes.",
+          "Save before/after FPS readings locally. Share supported graphics settings through Community."
+        ]
+      },
+      {
+        "label": "Apps",
+        "items": [
+          "Added 24 editors, browsers, media tools and productivity apps. Choose a local executable, manage its Windows GPU preference and adjust CPU priority for a running session.",
+          "22 apps include an optional launcher shortcut with fixed arguments. Edge has a reversible sleeping-tabs policy."
+        ]
+      },
+      {
+        "label": "Personalisation",
+        "items": [
+          "Added ten workspace preferences, three accent colours and three full themes.",
+          "Updated Discord/key sign-in, the browser verification page and the library navigation."
+        ]
+      },
+      {
+        "label": "Administration",
+        "items": [
+          "New account overview and collapsible key tools; jump from a user to their licences and see the filtered row count."
+        ]
+      }
+    ]
+  },
+  {
+    "version": "1.7.4",
+    "title": "Windows sign-in fix",
+    "summary": "Fixed sign-in on PCs where Windows writes braces around its installation ID.",
+    "sections": [
+      {
+        "label": "Sign-in",
+        "items": [
+          "Recognises both Windows ID formats and preserves existing valid device bindings. No registry edits or device reset required for this issue."
+        ]
+      }
+    ]
+  },
+  {
+    "version": "1.7.3",
+    "title": "Community sharing fixes",
+    "summary": "Share enabled tweaks without requiring a full game configuration. Fewer repeated Discord checks.",
+    "sections": [
+      {
+        "label": "Fixed",
+        "items": [
+          "Game-file snapshots are optional. Export enabled tweaks and Competitive profiles without selecting a game file.",
+          "Include applied game settings from newer games and portable GPU preferences. Recipients choose their own executable.",
+          "Tweak-only Siege imports no longer demand a Siege profile.",
+          "Community requests no longer perform a duplicate access check. Successful Discord role checks are reused for up to 60 seconds; licence and device checks still run for every request.",
+          "Community rate limits now honor the retry timer without removing the saved login."
+        ]
+      }
+    ]
+  },
+  {
+    "version": "1.7.2",
+    "title": "Your session. Your setup.",
+    "summary": "Competitive sessions, six new game workspaces and public community profiles.",
+    "sections": [
+      {
+        "label": "Competitive Mode",
+        "items": [
+          "Added per-game CPU, experimental GPU and experimental disk I/O scheduling controls, with optional session power-plan switching.",
+          "Save a profile and opt in to applying it when the game starts while the optimizer is open.",
+          "Original priorities are captured before changes. End a session to restore them, or recover an interrupted session. All controls start off."
+        ]
+      },
+      {
+        "label": "Games",
+        "items": [
+          "Added Elden Ring, Ghost of Tsushima, EA Sports FC 27, Modern Warfare 4, Dota 2 and Escape from Tarkov.",
+          "Added distinct equipment, technique, match-plan, loadout, inventory and raid layouts.",
+          "Game settings use detected fields, an explicit review step, verified writes and backup-aware restoration. Missing settings remain unavailable.",
+          "Elden Ring manual graphics changes include Custom quality mode. MW4 editing preserves the game\u2019s indexed setting names and comments."
+        ]
+      },
+      {
+        "label": "Community",
+        "items": [
+          "Publish named configurations with a description and optional hardware notes, or keep them saved locally.",
+          "Browse by game, search, sort by newest or most saved, favourite profiles and open shared profile links.",
+          "Shared configurations can include saved Competitive Mode controls, with automatic application clearly shown during review.",
+          "Review supported values against your local configuration before applying. Personal controls and settings outside the shared profile are preserved.",
+          "Added profile reporting, removal and admin moderation."
+        ]
+      },
+      {
+        "label": "Personalisation",
+        "items": [
+          "Added Burgundy, OLED, Naval and Warm Graphite full-colour themes, plus Brass, Cinnabar and Sage accents.",
+          "Added the Control Room library layout, quicker access to Competitive Mode and Community, and refined Settings and changelog spacing."
+        ]
+      },
+      {
+        "label": "Administration",
+        "items": [
+          "Redesigned the Cloudflare dashboard with clearer records, search and summary cards.",
+          "Create up to 20 keys in a named batch, copy them or export a CSV. Key values are shown once.",
+          "Select up to 10 licences to extend, disable or revoke together, with confirmation and audit records.",
+          "Added batch history and community moderation tabs."
+        ]
+      }
+    ]
+  },
+  {
+    "version": "1.5.1",
+    "title": "Apps that take action.",
+    "summary": "Runnable app controls, real artwork and a clearer account page.",
+    "sections": [
+      {
+        "label": "Apps",
+        "items": [
+          "Replaced the setup walkthroughs with Apply, Run script and Restore controls.",
+          "Added per-app graphics preferences for After Effects, Premiere Pro and CapCut.",
+          "Added reversible Memory Saver and background-app controls for Chrome and Brave.",
+          "Added startup controls for supported Discord, Spotify and CapCut Windows installations.",
+          "Added Adobe media-cache repair and detected CapCut/Spotify interface-cache recovery, with shared-cache protection."
+        ]
+      },
+      {
+        "label": "Interface",
+        "items": [
+          "Added real brand artwork for the six new games, presented on black backgrounds, and icons for all seven apps.",
+          "Replaced new-game and app navigation with compact Back buttons.",
+          "Refined Settings scrollbars and kept navigation/content scrolling inside the dialog.",
+          "Account now prominently shows the full Discord username and avatar. Verification retains the current identity instead of replacing the avatar with a placeholder."
+        ]
+      }
+    ]
+  },
+  {
+    "version": "1.5.0",
+    "title": "A bigger library. A more personal workspace.",
+    "summary": "Six new game pages, an Apps workspace and redesigned Settings.",
+    "sections": [
+      {
+        "label": "Games",
+        "items": [
+          "Added Fortnite, Counter-Strike 2, Ghost Recon Breakpoint, DayZ, WARDOGS and Bodycam with distinct interfaces.",
+          "Added 36 optional configuration scripts with saved profile selection, verified writes and original-value restores.",
+          "Added current/target previews, overlap protection, per-game GPU preferences and game-specific setup guides."
+        ]
+      },
+      {
+        "label": "Apps",
+        "items": [
+          "Added After Effects, Premiere Pro, CapCut, Discord, Spotify, Brave and Google Chrome setup guides.",
+          "Added reversible disposable-cache maintenance for Discord, Brave and Chrome."
+        ]
+      },
+      {
+        "label": "Personalisation",
+        "items": [
+          "Redesigned Settings navigation, controls and previews.",
+          "Added local GIF, PNG, JPEG and WebP backgrounds with fit, position, dimming, blur and animation controls.",
+          "Added four full-colour themes, two library layouts and two font choices."
+        ]
+      },
+      {
+        "label": "Account & usability",
+        "items": [
+          "Added verified Discord identity, licence type, expiry, device allowance and access source in Account settings.",
+          "Added a Backups section with recovery instructions.",
+          "Simplified sign-in while retaining full privacy and terms notices.",
+          "Refreshed browser verification and changelog layouts."
+        ]
+      }
+    ]
+  },
+  {
+    "version": "1.4.3",
+    "title": "Access hosted online.",
+    "summary": "Cloudflare-hosted licensing and administration, with existing game workspaces preserved.",
+    "items": [
+      "Licensing and the admin panel can run on Cloudflare Workers and D1 without a local tunnel.",
+      "Existing licences, expiry dates and device bindings can be transferred from the previous server.",
+      "Concurrent activation and refresh checks protect licence and device limits.",
+      "Setup connects the desktop app to the deployed server; database backups are available from the publisher tools."
+    ]
+  },
+  {
+    "version": "1.4.2",
+    "title": "Secure access, familiar controls.",
+    "summary": "Server-managed licences and sessions, registered devices and verified update manifests.",
+    "items": [
+      "Lifetime access plus weekly and monthly keys, checked by the licensing service.",
+      "Two-device default limit with support-managed resets and remote session revocation.",
+      "Feedback is now delivered through the server; webhook credentials are no longer bundled.",
+      "Signed update manifests, ASAR integrity checks and a smaller production runtime.",
+      "Existing game workspaces, tweaks, backups and appearance settings are preserved."
+    ]
+  },
+  {
+    "version": "1.2.8",
+    "title": "More control before you launch.",
+    "summary": "Expanded Apex, CoD and DBD scripts, per-game GPU preferences and background app review.",
+    "items": [],
+    "sections": [
+      {
+        "label": "Game-specific scripts",
+        "items": [
+          "Apex: added sun shadows, spot shadows, model detail and texture-streaming budget. Seven optional profiles in total.",
+          "Call of Duty: added shadow, volumetric, shader and subdivision controls. Six profiles for matching CoD24/25 configs.",
+          "DBD: added render-resolution and anti-aliasing scripts, plus separate shadow, view-distance and texture alternatives. Eight profiles in total."
+        ]
+      },
+      {
+        "label": "Windows controls",
+        "items": [
+          "Choose each game executable and apply a reversible high-performance GPU preference.",
+          "Review browser, Discord and Spotify windows, then request closure of only the apps you select.",
+          "Guided Windows 11 windowed-game settings explain DX10/11 compatibility and when the option does not apply."
+        ]
+      },
+      {
+        "label": "Safer changes",
+        "items": [
+          "Overlapping grouped and individual profiles now show why they are unavailable before you enable them.",
+          "New controls start off, verify saved changes and retain originals for restore. Existing backups and desktop login hotfix remain included."
+        ]
+      }
+    ]
+  },
+  {
+    "version": "1.2.7",
+    "title": "Desktop login hotfix.",
+    "summary": "Fixes the desktop connection preventing Discord sign-in in the installed app.",
+    "items": [
+      "Fixed a preload syntax error that prevented desktop features from loading in version 1.2.6.",
+      "Discord sign-in and Windows tools can access the desktop connection again.",
+      "Installer builds now check desktop JavaScript and the real preload bridge before packaging."
+    ]
+  },
+  {
+    "version": "1.2.6",
+    "title": "Three new games. A sharper workspace.",
+    "summary": "Dedicated DBD, Apex and Call of Duty pages, reversible scripts and more ways to make the app yours.",
+    "items": [],
+    "sections": [
+      {
+        "label": "Game-specific performance",
+        "items": [
+          "Dead by Daylight: three PowerShell rendering profiles, six individual controls, graphics-file recovery and runtime diagnostics.",
+          "Apex Legends: three PowerShell profiles, six video controls, a read-only config repair and a frame-cap generator.",
+          "Call of Duty: two PowerShell profiles for supported water/weather fields, player-folder recovery and local storage/boot diagnostics. Matching CoD24/CoD25 files only.",
+          "Each new game has its own layout. Scripts start off, preview their changes and save originals for restore."
+        ]
+      },
+      {
+        "label": "Siege EXPERIMENTAL",
+        "items": [
+          "Choose rendering-workload, texture-memory or T-AA render-scale experiments. Preview exact values and restore originals.",
+          "Per-field preview, conflict checks and verified restore. This does not enable Vulkan or recreate engine-level features."
+        ]
+      },
+      {
+        "label": "Your workspace",
+        "items": [
+          "Twelve full-colour themes, eight accents, six font choices and seven layouts, including Gallery and Dashboard.",
+          "Choose flat or outlined surfaces, background textures, square corners and narrower content. Search settings directly.",
+          "Optional account-name hiding, local feedback drafts and manual update downloads."
+        ]
+      },
+      {
+        "label": "Cleaner everyday screens",
+        "items": [
+          "Rebuilt Discord login and verification pages with a simpler layout and clearer status.",
+          "Release notes use a single scrolling pane, version selector and search. Community links have direct copy buttons.",
+          "Feedback includes reproduction steps and an exact-text review before sending.",
+          "Expanded privacy and terms explain Discord access, local backups, updates and optional reports. Removed the external font request."
+        ]
+      }
+    ]
+  },
+  {
+    "version": "0.10.0",
+    "title": "A library that feels like yours.",
+    "summary": "Full colour themes, more layouts and faster access to your games.",
+    "items": [],
+    "sections": [
+      {
+        "label": "Make it yours",
+        "items": [
+          "Six full-menu colour presets tint the background, panels and game cards.",
+          "Build a custom solid colour or two-colour gradient, preview it, and choose its direction.",
+          "Choose from four library fonts and five layouts, including Wide shelf and Tiles.",
+          "Reorganised Settings with separate Session, Appearance, Layout and Updates pages. Reset appearance with one button."
+        ]
+      },
+      {
+        "label": "Get to your games faster",
+        "items": [
+          "Pin favourite games, filter to pinned games or sort the library by name and pinned first.",
+          "Quick access brings pinned games and your last-opened game together.",
+          "Hide the welcome panel or quick-access row to keep the menu compact."
+        ]
+      },
+      {
+        "label": "Session controls & clearer sign-in",
+        "items": [
+          "Start directly in the system tray when tray mode is enabled.",
+          "Choose whether to show the app session timer, remember the last game or confirm sign-out.",
+          "A redesigned Discord verification page shows progress, success and retry guidance.",
+          "Search release notes and browse previous versions in the new changelog view."
+        ]
+      }
+    ]
+  },
+  {
+    "version": "0.9.1",
+    "title": "Vulkan-inspired BETA: now an actionable preset.",
+    "summary": "A reversible Siege rendering-workload preset replaces the informational card.",
+    "items": [],
+    "sections": [
+      {
+        "label": "Siege BETA preset",
+        "items": [
+          "Nine graphics fields: low geometry, lighting, reflection and VFX; textures/shadows capped at Medium; AO, lens effects and zoom depth of field off.",
+          "Live current/target preview uses the selected Siege profile. Lower existing values stay lower; already matching profiles stay off.",
+          "PowerShell write verification, backups, restore and interrupted-action recovery. Personal display/input settings are preserved.",
+          "This is a game-settings preset. It does not activate Vulkan, change drivers or reproduce engine-level Vulkan features."
+        ]
+      }
+    ]
+  },
+  {
+    "version": "0.9.0",
+    "title": "Game profiles. Release-ready update settings.",
+    "summary": "Six game-specific PowerShell profiles, configured GitHub updates and clearer restart guidance.",
+    "items": [],
+    "sections": [
+      {
+        "label": "Six optional profiles",
+        "items": [
+          "Minecraft: chunk workload and lightweight rendering. War Thunder: native raster and ray-tracing workload. Rust: shadows/reflections and post-processing.",
+          "Profiles group existing game settings; exact values are shown before applying. All start off.",
+          "PowerShell verifies file writes; backups and per-setting ownership prevent overlapping edits."
+        ]
+      },
+      {
+        "label": "Updates and guidance",
+        "items": [
+          "Configurable GitHub update feed.",
+          "Windows installer builds verify latest.yml, installer hash and blockmap. Missing-release errors are clearer.",
+          "Successful persistent tweaks recommend restarting affected running games. Session priorities explain that restarting clears them.",
+          "Siege has a Vulkan BETA information card. Vulkan is not enabled or recreated by this optimizer."
+        ]
+      }
+    ]
+  },
+  {
+    "version": "0.8.0",
+    "title": "More tools. Less digging.",
+    "summary": "A Windows toolbox for Minecraft, War Thunder and Rust.",
+    "items": [],
+    "sections": [
+      {
+        "label": "Windows toolbox",
+        "items": [
+          "16 Windows shortcuts covering graphics, refresh rate, startup apps, storage, audio, networking and diagnostics.",
+          "Search and category filters, with buttons styled for each game workspace.",
+          "A local, read-only system snapshot with Windows build, hardware, drivers and disk space."
+        ]
+      },
+      {
+        "label": "Power plan with restore",
+        "items": [
+          "Optional High Performance switch saves the exact original plan before applying and verifies the result.",
+          "Unsupported PCs remain unchanged. Interrupted actions keep a recovery record.",
+          "Starts off; no changes run automatically. Existing game-specific tweaks and login are retained."
+        ]
+      }
+    ]
+  },
+  {
+    "version": "0.7.0",
+    "title": "Built for each game.",
+    "summary": "Three separate interfaces, game-native performance pages and 14 additional game-specific controls.",
+    "items": [],
+    "sections": [
+      {
+        "label": "Different games, different workspaces",
+        "items": [
+          "Minecraft: centered block-style options window, paired controls, dedicated Sodium renderer and resource/shader library.",
+          "War Thunder: horizontal command tabs, rendering-pass filters and a compact current/target/action table.",
+          "Rust: workshop sidebar, searchable setting strips, shadow/reflection section and frame/idle controls.",
+          "Game-native changes open first. Shared Windows and background-app controls are separate."
+        ]
+      },
+      {
+        "label": "14 additional controls",
+        "items": [
+          "Minecraft: four Sodium controls for block-face culling, fog occlusion, entity culling and visible texture animation.",
+          "War Thunder: four ray-tracing switches, advanced shoreline effects and water-effects quality.",
+          "Rust: shadow draw distance, additional shadow lights, parallax and planar reflections.",
+          "Existing-file checks, backups, write verification and individual restores. Already configured options do not create fake applied states."
+        ]
+      }
+    ]
+  },
+  {
+    "version": "0.6.0",
+    "title": "Tweaks up front. Make it yours.",
+    "summary": "Dedicated tweak tabs, game utility switches and saved main-menu themes.",
+    "items": [],
+    "sections": [
+      {
+        "label": "Tweaks & Fixes",
+        "items": [
+          "Minecraft, War Thunder and Rust now open directly to their own Tweaks & Fixes tab.",
+          "Each includes session CPU priority, Discord/browser/Spotify priority controls and a one-time DNS troubleshooting action. Windows controls stay in their own tab.",
+          "Minecraft adds raw mouse input and unfocused single-player behavior. Rust adds background and menu frame limiters. War Thunder adds launcher background-update and auto-start controls.",
+          "New file switches start off, back up and verify each write, and restore only their original setting. Minecraft priority excludes other Java programs and servers."
+        ]
+      },
+      {
+        "label": "Personalize your library",
+        "items": [
+          "Settings \u2192 Appearance adds Arctic, Violet, Ember and Graphite colour themes.",
+          "Showcase, Compact and Focus layouts change the welcome area, card artwork and spacing. Choices save immediately for this Windows account."
+        ]
+      },
+      {
+        "label": "Minecraft packs",
+        "items": [
+          "Resource & Shader Packs has a clearly named tab, resource/shader/loader filters, installation guidance and creator download links."
+        ]
+      }
+    ]
+  },
+  {
+    "version": "0.5.0",
+    "title": "Built around the game.",
+    "summary": "Three rebuilt dashboards with real configuration controls, and a main menu that fits together.",
+    "items": [],
+    "sections": [
+      {
+        "label": "Game settings",
+        "items": [
+          "Minecraft: 11 world, rendering, effects and display controls in options.txt.",
+          "Rust: 12 client.cfg controls for shadows, visual effects, water reflections and display.",
+          "War Thunder: Custom graphics profile plus 10 controls for rendering, shadows, textures and display.",
+          "Each applied setting has its own backup and restore. Unrelated file contents are preserved; unsupported or conflicting values are not overwritten."
+        ]
+      },
+      {
+        "label": "Interface",
+        "items": [
+          "Rebuilt Minecraft, War Thunder and Rust with neutral surfaces and distinctive buttons, tabs and controls.",
+          "File selection, actual saved values, search, category filters and applied status are integrated into each page.",
+          "Removed the main-menu sidebar. Tools and app controls now sit below the welcome panel.",
+          "DBD, CS2 and WARDOGS dashboards removed. Six games remain."
+        ]
+      },
+      {
+        "label": "Refinements",
+        "items": [
+          "Share codes now support the new game-specific settings, with local-file review before import.",
+          "War Thunder custom-profile dependencies prevent restoring a quality preset over active tweaks.",
+          "Game navigation opens at the top of the page. Login and existing Siege, Valorant and Roblox flows stay in place."
+        ]
+      }
+    ]
+  },
+  {
+    "version": "0.4.0",
+    "title": "More games. One workspace.",
+    "summary": "Nine game dashboards, real Siege saves, portable configurations and a quieter main menu.",
+    "items": [],
+    "sections": [
+      {
+        "label": "Fixed",
+        "items": [
+          "Siege display and graphics controls load the real selected profile. Review changes and save them directly, with backup and read-back verification.",
+          "Refresh-rate edits can coexist with the 240 FPS tweak; overlapping settings still require restoring that tweak first.",
+          "Valorant crosshair preview starts at 1\u00d7. The library includes 149 sourced VCRDB team presets, search and favorites."
+        ]
+      },
+      {
+        "label": "Added",
+        "items": [
+          "Themed Minecraft, War Thunder, Dead by Daylight, Rust, CS2 and WARDOGS dashboards, with shared Windows tweaks.",
+          "Minecraft Java options editor with restore, creator links for shaders and resource packs, and 24 original CS2 crosshair presets.",
+          "Share codes, exported files and QR previews with explicit import review. Supported launch and console settings, feedback and a step-by-step tutorial.",
+          "GitHub Releases update support. Publisher configuration is required before downloads can work."
+        ]
+      },
+      {
+        "label": "Refined",
+        "items": [
+          "Workspace sidebar replaces the crowded top bar. Settings now groups session, appearance and updates.",
+          "Optional compact cards, reduced animation, remembered layout, skip game introduction and confirmation before changes.",
+          "Fresh installations still start with every optimization off. Discord login and role verification keep their existing flow."
+        ]
+      }
+    ]
+  },
+  {
+    "version": "0.3.1",
+    "title": "One profile. Every Siege tab.",
+    "summary": "A focused update for profile selection, the Windows system tray and a clearer sign-in experience.",
+    "items": [],
+    "sections": [
+      {
+        "label": "Fixed",
+        "items": [
+          "Siege profile selection is shared between Tweaks & Fixes and GameSettings.ini, and remembered when you reopen the app.",
+          "The INI editor reloads the selected profile when you return. File tweaks wait for a valid selection.",
+          "Progress popups no longer repeat consecutive script and error messages."
+        ]
+      },
+      {
+        "label": "Changed",
+        "items": [
+          "Minimize to system tray replaces taskbar mode. Open the app from its logo or use the tray menu to exit.",
+          "Changelogs have a release picker, a latest-release overview and grouped changes.",
+          "Discord verification has clear waiting, success and error states with guidance for returning to the app."
+        ]
+      }
+    ]
+  },
+  {
+    "version": "0.3.0",
+    "title": "Smoother sessions & app preferences",
+    "items": [
+      "Updated name: Silent x Qxck's Optimizer. Displayed purchase price is $15.99 USD.",
+      "New main-menu Settings: auto login, Windows startup, minimize to taskbar and Discord activity.",
+      "Discord checks share a 60-second access result and respect retry delays. Temporary outages pause changes without signing you out; confirmed role removal still locks access.",
+      "Rich Presence now reports actual Discord acknowledgments, reconnects and provides useful setup errors.",
+      "Siege file tweaks show specific failure reasons, retry safely when unchanged, and recover interrupted writes without overwriting newer settings.",
+      "Refreshed loading and login screens, a verification countdown, and a Refresh profiles button."
+    ],
+    "sections": []
+  },
+  {
+    "version": "0.2.0",
+    "title": "Access checks & game tools",
+    "items": [
+      "Discord access is checked while the app is open and before applying changes. Removed roles can no longer keep an open session active.",
+      "Crosshair previews are drawn from their codes. Paste your own code, preview it and copy it into Valorant.",
+      "Valorant troubleshooting now includes error-code guidance and Windows diagnostics.",
+      "Roblox gains a graphics-quality editor with backup and undo, plus settings and log shortcuts.",
+      "Changelogs now live on the main menu. Removed Valorant\u2019s System Info and What\u2019s New buttons."
+    ],
+    "sections": []
+  },
+  {
+    "version": "0.1.0",
+    "title": "The universal optimizer",
+    "items": [
+      "Roblox, Valorant and Rainbow Six Siege dashboards with optional tweaks that start off.",
+      "Script progress, verified changes, backups and live game-process detection.",
+      "Discord sign-in, remembered access and Rich Presence.",
+      "Updated game artwork, community links and a shortcut to your last game."
+    ],
+    "sections": []
+  }
+]

@@ -1,0 +1,74 @@
+[
+  {
+    "key": "Geometry",
+    "title": "Geometry / LOD",
+    "target": 0,
+    "max": 4,
+    "label": "Low",
+    "note": "Less distant geometry detail; intended to reduce rendering workload."
+  },
+  {
+    "key": "Lighting",
+    "title": "Shading quality",
+    "target": 0,
+    "max": 2,
+    "label": "Low",
+    "note": "Simpler shading and lighting detail."
+  },
+  {
+    "key": "Texture",
+    "title": "Texture quality",
+    "target": 1,
+    "max": 4,
+    "label": "At most Medium",
+    "note": "Lower texture memory demand when currently above Medium; does not guarantee more FPS."
+  },
+  {
+    "key": "Shadow",
+    "title": "Shadow quality",
+    "target": 1,
+    "max": 3,
+    "label": "At most Medium",
+    "note": "Reduced shadow quality if above Medium; lower existing settings are retained."
+  },
+  {
+    "key": "Reflection",
+    "title": "Reflection quality",
+    "target": 0,
+    "max": 2,
+    "label": "Low",
+    "note": "Reduce reflection rendering detail."
+  },
+  {
+    "key": "VFX",
+    "title": "Effects quality",
+    "target": 0,
+    "max": 2,
+    "label": "Low",
+    "note": "Simpler visual effects."
+  },
+  {
+    "key": "AO",
+    "title": "Ambient occlusion",
+    "target": 0,
+    "max": 2,
+    "label": "Off",
+    "note": "Remove the ambient-occlusion shading pass."
+  },
+  {
+    "key": "LensEffects",
+    "title": "Lens effects",
+    "target": 0,
+    "max": 2,
+    "label": "Off",
+    "note": "Remove bloom/lens flare; performance impact can be small."
+  },
+  {
+    "key": "DOF",
+    "title": "Zoom depth of field",
+    "target": 0,
+    "max": 1,
+    "label": "Off",
+    "note": "Remove the zoom depth-of-field effect."
+  }
+]
