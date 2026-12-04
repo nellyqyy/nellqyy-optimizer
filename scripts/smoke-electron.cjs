@@ -4,7 +4,7 @@ const path = require("node:path");
 const { spawnSync } = require("node:child_process");
 function smokeElectron(packagedExecutable) {
   const root = path.resolve(__dirname, "..");
-  const temp = fs.mkdtempSync(path.join(os.tmpdir(), "silent-qxck-startup-"));
+  const temp = fs.mkdtempSync(path.join(os.tmpdir(), "nellqyy-startup-"));
   const env = { ...process.env, NODE_ENV: "production" };
   delete env.ELECTRON_RUN_AS_NODE;
   let success = false;

@@ -218,7 +218,7 @@ export function createServer(config, options = {}) {
           fail("INVALID_REQUEST", 400);
         bounded(body.game, 40);
         await (options.webhook || deliverWebhook)(config.feedbackWebhook, {
-          username: "Silent x Qxck Feedback",
+          username: "Nellqyy Feedback",
           allowed_mentions: { parse: [] },
           embeds: [
             {

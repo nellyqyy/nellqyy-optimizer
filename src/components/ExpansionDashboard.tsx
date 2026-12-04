@@ -84,7 +84,7 @@ export function ExpansionDashboard({
     }
     load();
     const state = () => load();
-    window.addEventListener("qxck-state-changed", state);
+    window.addEventListener("nellqyy-state-changed", state);
     const detect = () =>
       desktop("process-status")
         .then((s) => {
@@ -95,7 +95,7 @@ export function ExpansionDashboard({
     const timer = setInterval(detect, 5000);
     return () => {
       live = false;
-      window.removeEventListener("qxck-state-changed", state);
+      window.removeEventListener("nellqyy-state-changed", state);
       clearInterval(timer);
     };
   }, [game.id]);
@@ -106,7 +106,7 @@ export function ExpansionDashboard({
       const r = await desktop("game-config-select", { game: game.id });
       if (!r.canceled) {
         setData(r);
-        window.dispatchEvent(new Event("qxck-state-changed"));
+        window.dispatchEvent(new Event("nellqyy-state-changed"));
       }
     } catch (e) {
       setError(String(e));
@@ -299,7 +299,7 @@ export function ExpansionDashboard({
           <ArrowLeft size={15} />
           Game library
         </button>
-        <span>SILENT × QXCK / {titles[game.id][0]}</span>
+        <span>NELLQYY / {titles[game.id][0]}</span>
         <div className={status?.running ? "is-running" : ""}>
           <i />
           {status?.running
@@ -441,7 +441,7 @@ export function ExpansionDashboard({
         <button
           aria-label="Reload game profile"
           disabled={busy}
-          onClick={() => window.dispatchEvent(new Event("qxck-state-changed"))}
+          onClick={() => window.dispatchEvent(new Event("nellqyy-state-changed"))}
         >
           <RefreshCw size={15} />
         </button>
@@ -521,8 +521,8 @@ function ExpansionRepair({
       setConfirmed(false);
       load();
     };
-    window.addEventListener("qxck-state-changed", refresh);
-    return () => window.removeEventListener("qxck-state-changed", refresh);
+    window.addEventListener("nellqyy-state-changed", refresh);
+    return () => window.removeEventListener("nellqyy-state-changed", refresh);
   }, [game]);
   async function run(channel: string, payload: any, title: string) {
     setBusy(true);

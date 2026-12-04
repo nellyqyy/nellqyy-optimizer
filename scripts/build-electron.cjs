@@ -62,7 +62,7 @@ async function main() {
     path.resolve("release/win-unpacked"),
   );
   require("./smoke-electron.cjs").smokeElectron(
-    path.resolve("release/win-unpacked/QxckOptimizer.exe"),
+    path.resolve("release/win-unpacked/NellqyyOptimizer.exe"),
   );
   if (updatesEnabled) {
     require("./verify-release.cjs").verifyRelease(

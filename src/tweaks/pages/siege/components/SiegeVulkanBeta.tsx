@@ -34,10 +34,10 @@ export function SiegeVulkanBeta() {
       }
     };
     void refresh();
-    window.addEventListener("qxck-state-changed", refresh);
+    window.addEventListener("nellqyy-state-changed", refresh);
     return () => {
       live = false;
-      window.removeEventListener("qxck-state-changed", refresh);
+      window.removeEventListener("nellqyy-state-changed", refresh);
     };
   }, [profile, mode]);
   const owned = data?.owned,
@@ -212,7 +212,7 @@ export function SiegeVulkanBeta() {
         </button>
         <button
           disabled={busy || reading || !profile}
-          onClick={() => window.dispatchEvent(new Event("qxck-state-changed"))}
+          onClick={() => window.dispatchEvent(new Event("nellqyy-state-changed"))}
           className="rounded-lg border border-white/10 px-3 py-2 text-xs text-slate-300 disabled:opacity-40"
         >
           Reload preset

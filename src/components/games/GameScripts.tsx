@@ -17,8 +17,8 @@ export function GameScripts({ game }: { game: string }) {
   useEffect(() => {
     void reload();
     const refresh = () => void reload();
-    window.addEventListener("qxck-state-changed", refresh);
-    return () => window.removeEventListener("qxck-state-changed", refresh);
+    window.addEventListener("nellqyy-state-changed", refresh);
+    return () => window.removeEventListener("nellqyy-state-changed", refresh);
   }, [game]);
   return (
     <section className="game-scripts">
@@ -53,7 +53,7 @@ export function GameScripts({ game }: { game: string }) {
             try {
               await desktop("game-config-select", { game });
               await reload();
-              window.dispatchEvent(new Event("qxck-state-changed"));
+              window.dispatchEvent(new Event("nellqyy-state-changed"));
             } catch (e) {
               setError(String(e));
             }

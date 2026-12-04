@@ -9,21 +9,21 @@ export interface DesktopAPI {
 }
 declare global {
   interface Window {
-    qxck?: DesktopAPI;
+    nellqyy?: DesktopAPI;
   }
 }
 export function desktop<T = any>(
   channel: string,
   payload?: unknown,
 ): Promise<T> {
-  if (!window.qxck)
+  if (!window.nellqyy)
     return Promise.reject(
       new Error("Open the Windows desktop app to use this feature."),
     );
-  return window.qxck.invoke(channel, payload);
+  return window.nellqyy.invoke(channel, payload);
 }
 export function subscribe(channel: string, cb: (data: any) => void) {
-  return window.qxck?.on(channel, cb) || (() => {});
+  return window.nellqyy?.on(channel, cb) || (() => {});
 }
 let running = false;
 export async function runOperation(
@@ -40,7 +40,7 @@ export async function runOperation(
     return { success: false, error: "Another operation is still running." };
   running = true;
   window.dispatchEvent(
-    new CustomEvent("qxck-operation", {
+    new CustomEvent("nellqyy-operation", {
       detail: { title, running: true, logs: ["Running script…"] },
     }),
   );
@@ -57,7 +57,7 @@ export async function runOperation(
     if (guidance)
       result.output = [result.output, guidance].filter(Boolean).join("\n\n");
     window.dispatchEvent(
-      new CustomEvent("qxck-operation", {
+      new CustomEvent("nellqyy-operation", {
         detail: {
           title,
           running: false,
@@ -67,12 +67,12 @@ export async function runOperation(
         },
       }),
     );
-    window.dispatchEvent(new Event("qxck-state-changed"));
+    window.dispatchEvent(new Event("nellqyy-state-changed"));
     return result;
   } catch (e) {
     const error = String(e);
     window.dispatchEvent(
-      new CustomEvent("qxck-operation", {
+      new CustomEvent("nellqyy-operation", {
         detail: { title, running: false, success: false, logs: [error] },
       }),
     );

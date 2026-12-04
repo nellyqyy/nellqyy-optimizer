@@ -200,10 +200,10 @@ export default function App() {
       </header>
       <main className="auth-main">
         <section className="auth-product">
-          <p className="auth-kicker">SILENT × QXCK / VERSION {brand.version}</p>
+          <p className="auth-kicker">NELLQYY / VERSION {brand.version}</p>
           <div className="auth-product-copy">
             <h1>
-              Silent × Qxck’s
+              Nellqyy’s
               <br />
               <span>Optimizer.</span>
             </h1>

@@ -5,7 +5,7 @@ import path from "node:path";
 import os from "node:os";
 import crypto from "node:crypto";
 import { registerHooks } from "node:module";
-const temp = fs.mkdtempSync(path.join(os.tmpdir(), "qxck-server-auth-"));
+const temp = fs.mkdtempSync(path.join(os.tmpdir(), "nellqyy-server-auth-"));
 const mock = { opened: [], events: [] };
 globalThis.serverAuthTest = mock;
 const hook = registerHooks({
@@ -45,7 +45,7 @@ const win = {
   show() {},
   focus() {},
 };
-const file = path.join(temp, ".qxck-optimizer", "session.bin");
+const file = path.join(temp, ".nellqyy-optimizer", "session.bin");
 let requests = [],
   mode = "allowed",
   hold;

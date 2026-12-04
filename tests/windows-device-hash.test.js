@@ -10,7 +10,7 @@ const row = (value) =>
 test("brace-wrapped registry GUIDs resolve to the existing v1 identity", () => {
   for (const original of [id, id.replaceAll("-", "")]) {
     const expected = createHash("sha256")
-      .update("silent-qxck:device:v1:" + original)
+      .update("nellqyy:device:v1:" + original)
       .digest("hex");
     for (const value of [
       original,

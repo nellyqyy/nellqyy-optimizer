@@ -130,7 +130,7 @@ export function createAuth(config, getWindow, dependencies = {}) {
     }
   }
   const sessionFile = () =>
-    path.join(app.getPath("documents"), ".qxck-optimizer", "session.bin");
+    path.join(app.getPath("documents"), ".nellqyy-optimizer", "session.bin");
   const notify = (channel, data) => {
     const win = getWindow();
     if (win && !win.isDestroyed()) win.webContents.send(channel, data);

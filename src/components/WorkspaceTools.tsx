@@ -619,7 +619,7 @@ function Sharing() {
           className="ui-button"
           onClick={() =>
             desktop("export-text", {
-              name: "Silent-Qxck-config.txt",
+              name: "Nellqyy-config.txt",
               text: code,
             })
               .then((r) =>

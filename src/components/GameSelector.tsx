@@ -106,13 +106,13 @@ export const GameSelector: React.FC<GameSelectorProps> = ({
   }
   const rememberGame = (id: string) => {
     if (prefs.rememberLastGame) {
-      writeLocal("qxck-last-game", id);
+      writeLocal("nellqyy-last-game", id);
       setLastGameId(id);
     }
   };
   useEffect(() => {
     if (!prefs.rememberLastGame) {
-      writeLocal("qxck-last-game", "");
+      writeLocal("nellqyy-last-game", "");
       setLastGameId("");
     }
   }, [prefs.rememberLastGame]);
@@ -138,7 +138,7 @@ export const GameSelector: React.FC<GameSelectorProps> = ({
   const [backupError, setBackupError] = useState("");
   const [lastGameId, setLastGameId] = useState(() => {
     try {
-      return localStorage.getItem("qxck-last-game") || "";
+      return localStorage.getItem("nellqyy-last-game") || "";
     } catch {
       return "";
     }
@@ -277,7 +277,7 @@ export const GameSelector: React.FC<GameSelectorProps> = ({
   if (appsOpen) return <AppsWorkspace onBack={() => setAppsOpen(false)} />;
   return (
     <div
-      id="qxck-dashboard-container"
+      id="nellqyy-dashboard-container"
       className="min-h-screen w-full bg-[#06080e] text-slate-100 flex flex-col font-sans select-none pb-20 relative overflow-x-hidden"
     >
       <LibraryBackground />
@@ -407,7 +407,7 @@ export const GameSelector: React.FC<GameSelectorProps> = ({
             <div className="relative grid gap-7 md:grid-cols-[1.5fr_1fr] md:items-center">
               <div>
                 <p className="text-[10px] font-bold uppercase tracking-[0.24em] text-cyan-300 mb-3">
-                  SILENT × QXCK / LIBRARY 02
+                  NELLQYY / LIBRARY 02
                 </p>
                 <h1
                   id="dashboard-main-title"

@@ -5,7 +5,7 @@ async function verifyPackage(directory) {
   const { getCurrentFuseWire, FuseV1Options } = require("@electron/fuses");
   const { FuseState } = require("@electron/fuses/dist/constants.js");
   const asar = require("@electron/asar");
-  const executable = path.join(directory, "QxckOptimizer.exe"),
+  const executable = path.join(directory, "NellqyyOptimizer.exe"),
     archive = path.join(directory, "resources", "app.asar");
   if (!fs.existsSync(executable) || !fs.existsSync(archive))
     throw Error("Expected Windows EXE and app.asar are missing.");

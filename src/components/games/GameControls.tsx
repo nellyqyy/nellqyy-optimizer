@@ -38,10 +38,10 @@ export function useGameFile(game: string) {
   useEffect(() => {
     void reload();
     const refresh = () => void reload();
-    window.addEventListener("qxck-state-changed", refresh);
+    window.addEventListener("nellqyy-state-changed", refresh);
     return () => {
       request.current++;
-      window.removeEventListener("qxck-state-changed", refresh);
+      window.removeEventListener("nellqyy-state-changed", refresh);
     };
   }, [game]);
   async function apply(item: any) {

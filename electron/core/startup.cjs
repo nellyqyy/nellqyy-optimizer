@@ -2,7 +2,7 @@ const fs = require("node:fs");
 const path = require("node:path");
 const os = require("node:os");
 function configureUserData(app, override) {
-  const candidates = ["qxck-optimizer", "QxckOptimizer"].map((name) =>
+  const candidates = ["nellqyy-optimizer", "NellqyyOptimizer"].map((name) =>
     path.join(app.getPath("appData"), name),
   );
   const folder =
@@ -42,7 +42,7 @@ function createStartupReporter({
     try {
       folders.push(path.join(app.getPath("userData"), "logs"));
     } catch {}
-    folders.push(path.join(os.tmpdir(), "silent-qxck-optimizer"));
+    folders.push(path.join(os.tmpdir(), "nellqyy-optimizer"));
     for (const folder of folders)
       try {
         fs.mkdirSync(folder, { recursive: true });
@@ -63,7 +63,7 @@ function createStartupReporter({
     const file = append(stage + ": " + message);
     try {
       dialog.showErrorBox(
-        "Silent x Qxck's Optimizer could not start",
+        "Nellqyy's Optimizer could not start",
         "The app could not finish " +
           stage +
           ".\n\n" +

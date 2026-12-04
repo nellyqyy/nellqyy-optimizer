@@ -5,8 +5,8 @@ import path from "node:path";
 import os from "node:os";
 import { registerHooks } from "node:module";
 import { hash } from "../electron/core/files.js";
-const temp = fs.mkdtempSync(path.join(os.tmpdir(), "qxck-test-"));
-globalThis.qxckTest = {
+const temp = fs.mkdtempSync(path.join(os.tmpdir(), "nellqyy-test-"));
+globalThis.nellqyyTest = {
   paths: {
     documents: path.join(temp, "Documents"),
     userData: path.join(temp, "UserData"),
@@ -20,7 +20,7 @@ const hook = registerHooks({
       return {
         shortCircuit: true,
         url: url(
-          "export const app={on(){},getPath:n=>globalThis.qxckTest.paths[n]};export const dialog={showOpenDialog:async()=>({canceled:true})};export const ipcMain={};export const shell={openPath:async()=>''};",
+          "export const app={on(){},getPath:n=>globalThis.nellqyyTest.paths[n]};export const dialog={showOpenDialog:async()=>({canceled:true})};export const ipcMain={};export const shell={openPath:async()=>''};",
         ),
       };
     if (
@@ -32,7 +32,7 @@ const hook = registerHooks({
       return {
         shortCircuit: true,
         url: url(
-          "export const processStatus=async()=>({success:true});export async function requireClosed(){if(!globalThis.qxckTest.closed)throw new Error('Close siege before changing its files.');}",
+          "export const processStatus=async()=>({success:true});export async function requireClosed(){if(!globalThis.nellqyyTest.closed)throw new Error('Close siege before changing its files.');}",
         ),
       };
     return next(specifier, context);
@@ -61,7 +61,7 @@ const originalPlatform = process.platform;
 const originalLocal = process.env.LOCALAPPDATA;
 process.env.LOCALAPPDATA = path.join(temp, "Local");
 const profile = path.join(
-  globalThis.qxckTest.paths.documents,
+  globalThis.nellqyyTest.paths.documents,
   "My Games",
   "Rainbow Six - Siege",
   "profile-1",
@@ -98,7 +98,7 @@ test("file-backed execution, undo, conflict and failure behavior", async () => {
     });
     assert.equal(undo.success, true, undo.error);
     assert.equal(fs.readFileSync(profile, "utf8"), source);
-    globalThis.qxckTest.closed = false;
+    globalThis.nellqyyTest.closed = false;
     const blocked = await call("optimization-toggle", {
       id: "siege-vsync",
       enabled: true,
@@ -110,7 +110,7 @@ test("file-backed execution, undo, conflict and failure behavior", async () => {
       false,
     );
     assert.equal(fs.readFileSync(profile, "utf8"), source);
-    globalThis.qxckTest.closed = true;
+    globalThis.nellqyyTest.closed = true;
     // A running-game preflight failure must not poison the next attempt.
     assert.equal(
       (await call("optimization-state")).state["siege-vsync"].status,
@@ -183,7 +183,7 @@ test("file-backed execution, undo, conflict and failure behavior", async () => {
     fs.writeFileSync(profile, capped);
     // Simulate interruption after writing: recovery restores the original and preserves unrelated keys.
     const stateFile = path.join(
-      globalThis.qxckTest.paths.userData,
+      globalThis.nellqyyTest.paths.userData,
       "optimization-backups",
       "state.json",
     );
@@ -270,7 +270,7 @@ test("file-backed execution, undo, conflict and failure behavior", async () => {
       '<roblox><token name="SavedQualityLevel">8</token></roblox>',
     );
     let settings = await call("roblox-settings-read");
-    globalThis.qxckTest.closed = false;
+    globalThis.nellqyyTest.closed = false;
     assert.equal(
       (
         await call("roblox-settings-save", {
@@ -281,7 +281,7 @@ test("file-backed execution, undo, conflict and failure behavior", async () => {
       false,
     );
     assert.equal((await call("roblox-settings-read")).quality, 8);
-    globalThis.qxckTest.closed = true;
+    globalThis.nellqyyTest.closed = true;
     assert.equal(
       (
         await call("roblox-settings-save", {
@@ -304,7 +304,7 @@ test("file-backed execution, undo, conflict and failure behavior", async () => {
     assert.equal((await call("roblox-settings-restore", {})).success, true);
     assert.equal((await call("roblox-settings-read")).quality, 8);
     const minecraft = path.join(
-      globalThis.qxckTest.paths.userData,
+      globalThis.nellqyyTest.paths.userData,
       ".minecraft",
       "options.txt",
     );

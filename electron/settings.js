@@ -13,14 +13,14 @@ export { DEFAULT_SETTINGS, normalizeSettings } from "../shared/preferences.js";
 // so use an interactive task restricted to the current Windows account.
 export function startupScript(enabled, exe) {
   return `$identity=[Security.Principal.WindowsIdentity]::GetCurrent()
-$name='SilentQxckOptimizer-'+$identity.User.Value
+$name='NellqyyOptimizer-'+$identity.User.Value
 ${
   enabled
     ? `$action=New-ScheduledTaskAction -Execute ${psQuote(exe)} -Argument '--autostart'
 $trigger=New-ScheduledTaskTrigger -AtLogOn -User $identity.Name
 $principal=New-ScheduledTaskPrincipal -UserId $identity.Name -LogonType Interactive -RunLevel Highest
 $options=New-ScheduledTaskSettingsSet -AllowStartIfOnBatteries -DontStopIfGoingOnBatteries -ExecutionTimeLimit ([TimeSpan]::Zero) -MultipleInstances IgnoreNew
-Register-ScheduledTask -TaskName $name -Action $action -Trigger $trigger -Principal $principal -Settings $options -Description "Start Silent x Qxck's Optimizer when this user signs in" -Force | Out-Null
+Register-ScheduledTask -TaskName $name -Action $action -Trigger $trigger -Principal $principal -Settings $options -Description "Start Nellqyy's Optimizer when this user signs in" -Force | Out-Null
 $task=Get-ScheduledTask -TaskName $name -ErrorAction Stop
 if($task.Actions.Execute -ne ${psQuote(exe)}){throw 'Startup verification failed.'}`
     : `$task=Get-ScheduledTask -TaskName $name -ErrorAction SilentlyContinue

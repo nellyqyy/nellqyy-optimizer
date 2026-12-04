@@ -1,7 +1,7 @@
 {
   "clientId": "",
   "redirectUri": "http://127.0.0.1:52425/callback",
-  "presenceAsset": "qxck_logo",
+  "presenceAsset": "nellqyy_logo",
   "guildId": "",
   "requiredRoleId": "",
   "updates": {
@@ -11,7 +11,7 @@
   },
   "entitlement": {
     "url": "",
-    "buildId": "silent-qxck-2.0.0"
+    "buildId": "nellqyy-2.0.0"
   },
   "access": {
     "requireLicence": false,

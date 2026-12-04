@@ -14,6 +14,10 @@ Please keep this credits file with redistributed source and application builds. 
 
 Add your own contributor credits below the original attribution if appropriate. Do not imply that the original authors endorse your version.
 
+## This version
+
+**Nellqyy's Optimizer** is a modified version by **Nellqyy**, based on Silent x Qxck's Optimizer. Changes include new branding, a new logo and replacement placeholder artwork. The original authors do not endorse this version.
+
 ## Third-party components and assets
 
 Third-party dependencies, artwork, game images, logos and trademarks retain their own applicable rights and licence terms. The project's MIT License does not grant rights in those third-party materials. See [artwork provenance](public/studio/SOURCES.md) in the source distribution. Review third-party permissions before redistributing or selling builds; replace artwork you cannot lawfully distribute.

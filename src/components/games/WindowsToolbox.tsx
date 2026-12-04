@@ -38,8 +38,8 @@ export function WindowsToolbox() {
   useEffect(() => {
     void reload();
     const update = () => void reload();
-    window.addEventListener("qxck-state-changed", update);
-    return () => window.removeEventListener("qxck-state-changed", update);
+    window.addEventListener("nellqyy-state-changed", update);
+    return () => window.removeEventListener("nellqyy-state-changed", update);
   }, []);
   async function changePower() {
     if (busy || !power) return;

@@ -14,7 +14,7 @@ export function PolicyContent({
       ? [
           [
             "Who this covers",
-            "This notice describes the Silent x Qxck optimizer app. Contact the Silent x Qxck team through the community support link for questions about data or to request deletion of a submitted report.",
+            "This notice describes the Nellqyy optimizer app. Contact the Nellqyy team through the community support link for questions about data or to request deletion of a submitted report.",
           ],
           [
             "Discord sign-in and licensing",

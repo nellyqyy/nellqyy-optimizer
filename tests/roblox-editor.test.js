@@ -5,7 +5,7 @@ import os from "node:os";
 import path from "node:path";
 import { createRobloxEditor } from "../electron/core/roblox.js";
 test("Roblox editor preserves original bytes and undoes a sequence of edits", () => {
-  const root = fs.mkdtempSync(path.join(os.tmpdir(), "qxck-roblox-"));
+  const root = fs.mkdtempSync(path.join(os.tmpdir(), "nellqyy-roblox-"));
   let state = {};
   const file = path.join(root, "settings.xml");
   const original = Buffer.concat([

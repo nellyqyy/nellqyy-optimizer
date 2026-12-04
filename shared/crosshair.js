@@ -152,8 +152,8 @@ export function parseCrosshair(input) {
 }
 export const CROSSHAIR_PRESETS = [
   {
-    id: "qxck",
-    name: "Qxck compact",
+    id: "nellqyy",
+    name: "Nellqyy compact",
     style: "cross",
     code: "0;P;d;1;f;0;0t;4;0l;1;0o;0;0a;1;0f;0;1b;0",
   },

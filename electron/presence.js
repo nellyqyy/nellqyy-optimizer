@@ -1,7 +1,7 @@
 import net from "node:net";
 import crypto from "node:crypto";
 import path from "node:path";
-export const PRODUCT_NAME = "Silent x Qxck's Optimizer";
+export const PRODUCT_NAME = "Nellqyy's Optimizer";
 export function ipcPath(index, platform = process.platform, env = process.env) {
   return platform === "win32"
     ? `\\\\?\\pipe\\discord-ipc-${index}`
@@ -22,7 +22,7 @@ export function rpcFrame(op, value) {
 export class Presence {
   constructor(
     clientId,
-    asset = "qxck_logo",
+    asset = "nellqyy_logo",
     {
       connect = (endpoint) => net.createConnection(endpoint),
       endpoint = ipcPath,

@@ -1,6 +1,6 @@
-# Silent x Qxck's Optimizer 2.0.0
+# Nellqyy's Optimizer 2.0.0
 
-Windows desktop game and application optimizer built with Electron, React and TypeScript. This is a source distribution, not a prebuilt installer.
+Windows desktop game and application optimizer by Nellqyy, built with Electron, React and TypeScript. Based on Silent x Qxck's Optimizer (MIT). This is a source distribution, not a prebuilt installer.
 
 ## Quick start
 
@@ -18,7 +18,7 @@ The included configuration starts in standalone mode, with no Discord login or k
 | [BUILD.md](BUILD.md)                                 | Development, testing, Windows installer and optional updates |
 | [LICENSING.md](LICENSING.md)                         | Access modes, Discord and Cloudflare or self-hosted backend  |
 | [KEYS.md](KEYS.md)                                   | Licence keys, admin credentials and signed updates           |
-| [public/studio/SOURCES.md](public/studio/SOURCES.md) | Artwork provenance; check redistribution rights              |
+| [public/studio/SOURCES.md](public/studio/SOURCES.md) | Artwork notes (all placeholder artwork is generated)         |
 
 The optimizer can change Windows and game settings. Review actions and back up settings before applying them. Use only on PCs you administer.
 

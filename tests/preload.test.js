@@ -28,7 +28,7 @@ function load(text = source) {
         return {
           contextBridge: {
             exposeInMainWorld: (name, value) => {
-              assert.equal(name, "qxck");
+              assert.equal(name, "nellqyy");
               api = value;
             },
           },

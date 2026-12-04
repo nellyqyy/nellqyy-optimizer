@@ -42,12 +42,12 @@ export function OptimizationPanel({
           if (live) setError(String(e));
         });
     refresh();
-    window.addEventListener("qxck-state-changed", refresh);
+    window.addEventListener("nellqyy-state-changed", refresh);
     const timer = setInterval(refresh, 5000);
     return () => {
       live = false;
       clearInterval(timer);
-      window.removeEventListener("qxck-state-changed", refresh);
+      window.removeEventListener("nellqyy-state-changed", refresh);
     };
   }, [game]);
   async function toggle(id: string, enabled: boolean) {

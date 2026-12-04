@@ -106,7 +106,7 @@ const events = new Set([
   "discord-auth-required",
   "operation-progress",
 ]);
-contextBridge.exposeInMainWorld("qxck", {
+contextBridge.exposeInMainWorld("nellqyy", {
   invoke(channel, payload) {
     if (!calls.has(channel))
       return Promise.reject(new Error("Unsupported desktop operation."));

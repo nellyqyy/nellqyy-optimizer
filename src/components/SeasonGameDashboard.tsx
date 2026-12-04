@@ -187,7 +187,7 @@ export function SeasonGameDashboard({
     >
       <header className="season-top">
         <WorkspaceBack onBack={onBack} />
-        <span>SILENT × QXCK / GAME WORKSPACE</span>
+        <span>NELLQYY / GAME WORKSPACE</span>
         <span className={running ? "running" : ""}>
           <Activity size={14} />
           {running ? "Running" : "Closed"}

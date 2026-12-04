@@ -68,7 +68,7 @@ test("startup registration is rolled back if saving preferences fails", async ()
 test("startup scripts use an interactive per-user task and quote executable paths", () => {
   const enabled = startupScript(
     true,
-    "C:\\Apps\\User's App\\QxckOptimizer.exe",
+    "C:\\Apps\\User's App\\NellqyyOptimizer.exe",
   );
   assert.match(enabled, /User''s App/);
   assert.match(enabled, /-LogonType Interactive -RunLevel Highest/);

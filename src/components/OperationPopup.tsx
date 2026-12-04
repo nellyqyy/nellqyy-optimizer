@@ -27,12 +27,12 @@ export function OperationPopup() {
         logs: d.running ? d.logs : appendLogs(p?.logs || [], d.logs),
       }));
     };
-    window.addEventListener("qxck-operation", on);
+    window.addEventListener("nellqyy-operation", on);
     const off = subscribe("operation-progress", (d) =>
       setOp((p: any) => (p ? { ...p, logs: appendLogs(p.logs, [d.line]) } : p)),
     );
     return () => {
-      window.removeEventListener("qxck-operation", on);
+      window.removeEventListener("nellqyy-operation", on);
       off();
     };
   }, []);

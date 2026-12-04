@@ -5,7 +5,7 @@ export function callbackPage(nonce) {
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width">
-  <title>Discord sign-in · Silent x Qxck’s Optimizer</title>
+  <title>Discord sign-in · Nellqyy’s Optimizer</title>
   <style>
     * { box-sizing: border-box }
 
@@ -183,7 +183,7 @@ body{background:#111419;color:#e6eaf0}.wrap{width:min(620px,100%);border:1px sol
   <div class="wrap">
     <header class="brand">
       <span class="mark" aria-hidden="true">S×Q</span>
-      <strong>Silent x Qxck’s Optimizer</strong>
+      <strong>Nellqyy’s Optimizer</strong>
       <span>DISCORD SIGN-IN</span>
     </header>
 
@@ -216,7 +216,7 @@ body{background:#111419;color:#e6eaf0}.wrap{width:min(620px,100%);border:1px sol
 
     <footer>
       <span>Your Discord password stays with Discord.</span>
-      <span>SILENT × QXCK</span>
+      <span>NELLQYY</span>
     </footer>
   </div>
 

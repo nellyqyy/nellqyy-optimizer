@@ -90,7 +90,7 @@ export function CrosshairsTab() {
     setError("");
     try {
       const normalized = parseCrosshair(code).code;
-      if (window.qxck) await desktop("copy-crosshair", { code: normalized });
+      if (window.nellqyy) await desktop("copy-crosshair", { code: normalized });
       else await navigator.clipboard.writeText(normalized);
       setCopied(id);
     } catch {

@@ -247,7 +247,7 @@ export async function startDesktop({
       log("Interface loaded.");
       if (smokeDir) {
         const result = await window.webContents.executeJavaScript(
-          `(async()=>{if(!window.qxck)throw Error('Desktop preload bridge is missing');const settings=await window.qxck.invoke('settings-get');for(let i=0;i<50;i++){if(document.getElementById('root')?.childElementCount)return {version:settings.version,bridge:true,rendered:true};await new Promise(r=>setTimeout(r,100));}throw Error('The interface did not render');})()`,
+          `(async()=>{if(!window.nellqyy)throw Error('Desktop preload bridge is missing');const settings=await window.nellqyy.invoke('settings-get');for(let i=0;i<50;i++){if(document.getElementById('root')?.childElementCount)return {version:settings.version,bridge:true,rendered:true};await new Promise(r=>setTimeout(r,100));}throw Error('The interface did not render');})()`,
         );
         fs.writeFileSync(
           path.join(smokeDir, "smoke-result.json"),

@@ -535,7 +535,7 @@
     "version": "0.3.0",
     "title": "Smoother sessions & app preferences",
     "items": [
-      "Updated name: Silent x Qxck's Optimizer. Displayed purchase price is $15.99 USD.",
+      "Updated name: Nellqyy's Optimizer. Displayed purchase price is $15.99 USD.",
       "New main-menu Settings: auto login, Windows startup, minimize to taskbar and Discord activity.",
       "Discord checks share a 60-second access result and respect retry delays. Temporary outages pause changes without signing you out; confirmed role removal still locks access.",
       "Rich Presence now reports actual Discord acknowledgments, reconnects and provides useful setup errors.",

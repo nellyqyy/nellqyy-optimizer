@@ -49,7 +49,7 @@ function canonical(info) {
     invalid();
   return Buffer.from(
     JSON.stringify({
-      schema: "silent-qxck-update-v1",
+      schema: "nellqyy-update-v1",
       version: info.version,
       files,
       minimumSystemVersion: info.minimumSystemVersion ?? null,

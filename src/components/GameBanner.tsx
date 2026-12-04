@@ -153,64 +153,11 @@ export const GameBanner: React.FC<GameBannerProps> = ({
         >
           <div className="absolute inset-0 bg-radial from-neutral-800/20 via-transparent to-black" />
 
-          {/* 3D Roblox Tilted Metallic Cube */}
-          <div className="relative z-10 flex flex-col items-center mb-2">
-            <div
-              className={`${compact ? "w-8 h-8" : "w-24 h-24"} relative rotate-[-12deg] transition-transform duration-300 group-hover:scale-105`}
-            >
-              <svg
-                viewBox="0 0 100 100"
-                className="w-full h-full drop-shadow-[0_12px_24px_rgba(0,0,0,0.8)]"
-              >
-                <defs>
-                  <linearGradient
-                    id="roblox-grad"
-                    x1="0%"
-                    y1="0%"
-                    x2="100%"
-                    y2="100%"
-                  >
-                    <stop offset="0%" stopColor="#ffffff" />
-                    <stop offset="45%" stopColor="#d1d5db" />
-                    <stop offset="85%" stopColor="#9ca3af" />
-                    <stop offset="100%" stopColor="#6b7280" />
-                  </linearGradient>
-                  <linearGradient
-                    id="roblox-inner"
-                    x1="0%"
-                    y1="0%"
-                    x2="100%"
-                    y2="100%"
-                  >
-                    <stop offset="0%" stopColor="#111827" />
-                    <stop offset="100%" stopColor="#030712" />
-                  </linearGradient>
-                </defs>
-                <rect
-                  x="12"
-                  y="12"
-                  width="76"
-                  height="76"
-                  rx="6"
-                  fill="url(#roblox-grad)"
-                />
-                <rect
-                  x="38"
-                  y="38"
-                  width="24"
-                  height="24"
-                  rx="2"
-                  fill="url(#roblox-inner)"
-                />
-              </svg>
-            </div>
-
-            {!compact && (
-              <span className="text-white font-black text-[28px] tracking-[0.16em] uppercase mt-4 drop-shadow-md">
-                ROBLOX
-              </span>
-            )}
-          </div>
+          <span
+            className={`relative z-10 text-white font-black uppercase drop-shadow-md ${compact ? "text-[10px] tracking-[0.08em]" : "text-[34px] tracking-[0.16em]"}`}
+          >
+            ROBLOX
+          </span>
         </div>
       );
 

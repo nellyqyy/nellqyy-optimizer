@@ -22,18 +22,18 @@ function appAt(folder) {
 }
 test("fresh installs create the data directory before registering it with Electron", () => {
   const folder = path.join(root, "fresh");
-  assert.equal(fs.existsSync(path.join(folder, "qxck-optimizer")), false);
+  assert.equal(fs.existsSync(path.join(folder, "nellqyy-optimizer")), false);
   assert.equal(
     startup.configureUserData(appAt(folder)),
-    path.join(folder, "qxck-optimizer"),
+    path.join(folder, "nellqyy-optimizer"),
   );
 });
 test("existing backups take precedence and settings are preserved byte-for-byte", () => {
   const folder = path.join(root, "existing");
-  fs.mkdirSync(path.join(folder, "qxck-optimizer"), { recursive: true });
+  fs.mkdirSync(path.join(folder, "nellqyy-optimizer"), { recursive: true });
   const saved = path.join(
     folder,
-    "QxckOptimizer",
+    "NellqyyOptimizer",
     "optimization-backups",
     "state.json",
   );
@@ -41,7 +41,7 @@ test("existing backups take precedence and settings are preserved byte-for-byte"
   fs.writeFileSync(saved, '{"preserve":true}');
   assert.equal(
     startup.configureUserData(appAt(folder)),
-    path.join(folder, "QxckOptimizer"),
+    path.join(folder, "NellqyyOptimizer"),
   );
   assert.equal(fs.readFileSync(saved, "utf8"), '{"preserve":true}');
 });

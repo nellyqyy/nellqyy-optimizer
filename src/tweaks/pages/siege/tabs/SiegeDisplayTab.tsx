@@ -76,7 +76,7 @@ export const SiegeDisplayTab: React.FC = () => {
     const url = URL.createObjectURL(blob);
     const a = document.createElement("a");
     a.href = url;
-    a.download = "Qxck-settings-draft.ini";
+    a.download = "Nellqyy-settings-draft.ini";
     a.click();
     URL.revokeObjectURL(url);
     showToast({

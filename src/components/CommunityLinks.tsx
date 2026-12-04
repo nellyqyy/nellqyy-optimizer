@@ -30,7 +30,7 @@ export function CommunityLinks({
     >
       <header className="dialog-header">
         <div>
-          <p className="eyebrow">SILENT × QXCK</p>
+          <p className="eyebrow">NELLQYY</p>
           <h2 id="community-title">Find us here.</h2>
         </div>
         <button autoFocus aria-label="Close links" onClick={onClose}>

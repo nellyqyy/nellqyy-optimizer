@@ -92,8 +92,8 @@ export function SiegeConfigProvider({ children }: { children: ReactNode }) {
     const refresh = () => {
       if (!busy && !Object.keys(changes).length) void reload();
     };
-    window.addEventListener("qxck-state-changed", refresh);
-    return () => window.removeEventListener("qxck-state-changed", refresh);
+    window.addEventListener("nellqyy-state-changed", refresh);
+    return () => window.removeEventListener("nellqyy-state-changed", refresh);
   }, [profile, busy, changes]);
   function update(group: "graphics" | "display", field: string, value: any) {
     if (busy || !profile || !hash || loaded !== profile) return;

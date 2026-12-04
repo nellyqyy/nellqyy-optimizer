@@ -27,7 +27,7 @@ class Socket extends EventEmitter {
 }
 function setup() {
   const sockets = [];
-  const p = new Presence("100000000000000001", "qxck_logo", {
+  const p = new Presence("100000000000000001", "nellqyy_logo", {
     connect: () => {
       const s = new Socket();
       sockets.push(s);
@@ -78,7 +78,7 @@ test("bad logo retries without assets; a rejected activity can publish again and
     assert.equal(sent.args.activity.assets, undefined);
     s.frame(1, { cmd: "SET_ACTIVITY", nonce: sent.nonce });
     assert.equal(p.status, "Activity sent without logo");
-    assert.match(p.detail, /qxck_logo/);
+    assert.match(p.detail, /nellqyy_logo/);
     p.update(true);
     sent = s.last();
     s.frame(1, {

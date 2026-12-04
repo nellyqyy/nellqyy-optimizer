@@ -70,7 +70,7 @@ const assert = require("node:assert/strict"),
         skipGameIntro: true,
         ...JSON.parse(localStorage.getItem("qa-settings") || "{}"),
       };
-      window.qxck = {
+      window.nellqyy = {
         on: () => () => {},
         invoke: async (c, p) => {
           window.calls.push({ c, p });

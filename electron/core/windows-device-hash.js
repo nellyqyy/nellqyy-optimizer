@@ -14,6 +14,6 @@ export function windowsDeviceHash(output) {
     throw Error("Windows device identity could not be read. Contact support.");
   // Keep the v1 input for previously accepted IDs, including compact IDs.
   return createHash("sha256")
-    .update("silent-qxck:device:v1:" + guid.toLowerCase())
+    .update("nellqyy:device:v1:" + guid.toLowerCase())
     .digest("hex");
 }
