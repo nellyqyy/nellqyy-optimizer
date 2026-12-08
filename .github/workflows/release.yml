@@ -37,38 +37,36 @@ jobs:
         run: |
           node -e '
             const fs = require("fs"), crypto = require("crypto");
-            let raw = process.env.UPDATE_KEY || "";
-            // --- safe diagnostics (never prints key material) ---
-            const label = (raw.match(/-----BEGIN ([A-Z0-9 ]+?)-----/) || [,"<none>"])[1].trim();
-            const m = raw.match(/-----BEGIN ([A-Z0-9 ]+?)-----([\s\S]*?)-----END \1-----/);
-            const body = m ? m[2].replace(/[^A-Za-z0-9+/=]/g, "") : "";
-            let decodedBytes = -1;
-            try { decodedBytes = m ? Buffer.from(body, "base64").length : -1; } catch {}
-            console.log("DIAG rawLen=" + raw.length + " marker=\"" + label + "\" markersMatched=" + !!m + " bodyChars=" + body.length + " decodedBytes=" + decodedBytes + " lines=" + raw.split(/\r?\n/).length);
-            // (A valid Ed25519 PKCS8 key: marker=PRIVATE KEY, bodyChars~64, decodedBytes=48)
-            if (!raw.trim()) {
+            let raw = (process.env.UPDATE_KEY || "").replace(/`/g, "").trim();
+            if (!raw) {
               console.error("::error::The SQ_UPDATE_PRIVATE_KEY secret is empty.");
               process.exit(1);
             }
-            // Rebuild a well-formed PEM even if the stored secret lost its line breaks.
-            let pem;
+            // Pull out the payload: between PEM markers if present, else the whole value.
+            const m = raw.match(/-----BEGIN ([A-Z0-9 ]+?)-----([\s\S]*?)-----END \1-----/);
+            const payload = (m ? m[2] : raw).trim();
+            const b64 = payload.replace(/[^A-Za-z0-9+/=]/g, "");
+            const hex = payload.replace(/[^0-9a-fA-F]/g, "");
+            // --- safe diagnostics (never prints key material) ---
+            console.log("DIAG rawLen=" + raw.length + " marker=\"" + (m ? m[1].trim() : "<none>") + "\" b64Chars=" + b64.length + " hexChars=" + hex.length + " lines=" + raw.split(/\r?\n/).length);
+            const ed = (k) => (k && k.asymmetricKeyType === "ed25519" ? k : null);
+            const attempts = [];
+            // 1) raw as a PEM
             if (m) {
-              const lines = body.match(/.{1,64}/g) || [];
-              pem = "-----BEGIN " + label + "-----\n" + lines.join("\n") + "\n-----END " + label + "-----\n";
-            } else {
-              pem = raw.endsWith("\n") ? raw : raw + "\n";
+              const lines = b64.match(/.{1,64}/g) || [];
+              attempts.push(() => crypto.createPrivateKey("-----BEGIN " + m[1].trim() + "-----\n" + lines.join("\n") + "\n-----END " + m[1].trim() + "-----\n"));
             }
-            let key;
-            try { key = crypto.createPrivateKey(pem); }
-            catch (e) {
-              console.error("::error::The signing key could not be parsed (" + e.message + "). See DIAG line above.");
+            // 2) payload as base64 DER (pkcs8)
+            if (b64.length >= 60) attempts.push(() => crypto.createPrivateKey({ key: Buffer.from(b64, "base64"), format: "der", type: "pkcs8" }));
+            // 3) payload as hex DER (pkcs8)
+            if (hex.length >= 90 && hex.length % 2 === 0) attempts.push(() => crypto.createPrivateKey({ key: Buffer.from(hex, "hex"), format: "der", type: "pkcs8" }));
+            let key = null;
+            for (const a of attempts) { try { key = ed(a()); } catch {} if (key) break; }
+            if (!key) {
+              console.error("::error::The signing key could not be parsed from the secret (tried PEM, base64, hex). The payload held no valid key characters (see DIAG). Copy the key text itself — not a masked/dotted view — into SQ_UPDATE_PRIVATE_KEY.");
               process.exit(1);
             }
-            if (key.asymmetricKeyType !== "ed25519") {
-              console.error("::error::The signing key is not an Ed25519 key (got " + key.asymmetricKeyType + ").");
-              process.exit(1);
-            }
-            fs.writeFileSync(process.env.RUNNER_TEMP + "/update-key.pem", pem, { mode: 0o600 });
+            fs.writeFileSync(process.env.RUNNER_TEMP + "/update-key.pem", key.export({ type: "pkcs8", format: "pem" }), { mode: 0o600 });
             console.log("Signing key loaded and validated (Ed25519).");
           '
           echo "SQ_UPDATE_PRIVATE_KEY_FILE=$RUNNER_TEMP/update-key.pem" >> "$GITHUB_ENV"
