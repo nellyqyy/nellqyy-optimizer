@@ -1,11 +1,10 @@
 name: Release (auto-updating installer)
 
-# Two ways to cut a release:
-#   1. Actions tab -> "Release (auto-updating installer)" -> Run workflow.
-#   2. Push a tag like v2.0.1  (git tag v2.0.1 && git push origin v2.0.1).
-# GitHub builds the obfuscated Windows installer on a Windows machine and
-# publishes it. The update manifest (latest.yml) is signed separately with the
-# private key, which never lives in CI.
+# To cut a release:
+#   Actions tab -> "Release (auto-updating installer)" -> Run workflow.
+#   (Or, from a machine that can push tags, push a tag like v2.0.1.)
+# GitHub builds the signed, obfuscated Windows installer on a Windows machine
+# and publishes it as a release, so buyers auto-update.
 
 on:
   workflow_dispatch: {}
@@ -31,7 +30,19 @@ jobs:
       - name: Install dependencies
         run: npm ci
 
-      - name: Build the obfuscated installer
+      - name: Write the update-signing key from the secret
+        shell: bash
+        env:
+          UPDATE_KEY: ${{ secrets.SQ_UPDATE_PRIVATE_KEY }}
+        run: |
+          if [ -z "$UPDATE_KEY" ]; then
+            echo "::error::The SQ_UPDATE_PRIVATE_KEY secret is not set. Add it in Settings -> Secrets and variables -> Actions."
+            exit 1
+          fi
+          printf '%s' "$UPDATE_KEY" > "$RUNNER_TEMP/update-key.pem"
+          echo "SQ_UPDATE_PRIVATE_KEY_FILE=$RUNNER_TEMP/update-key.pem" >> "$GITHUB_ENV"
+
+      - name: Build the signed, obfuscated installer
         run: npm run build:electron:release
 
       - name: Read the app version

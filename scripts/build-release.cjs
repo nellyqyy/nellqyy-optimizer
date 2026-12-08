@@ -1,9 +1,9 @@
-// Windows CI release build: obfuscated NSIS installer + update manifest.
+// Windows CI release build: obfuscated NSIS installer + signed latest.yml.
 // Combines the protected build (renderer + backend obfuscation) with
-// electron-builder's update metadata (latest.yml), so one build produces a
-// code-protected, auto-updatable release. The signature is applied after the
-// build by scripts/sign-update.cjs, which holds the private key off-CI.
+// electron-builder's update metadata (latest.yml) and the Ed25519 signature,
+// so one build produces a code-protected, auto-updating, signed release.
 // Run on Windows:  npm run build:electron:release
+// Requires SQ_UPDATE_PRIVATE_KEY_FILE (a CI secret written to a file).
 const fs = require("node:fs");
 const path = require("node:path");
 const P = path.resolve(__dirname, "..");
@@ -24,6 +24,8 @@ async function main() {
       "updates.owner, updates.repo and manifestPublicKey must be set in desktop-config.json.",
     );
   require("../shared/update-manifest.cjs").publicKey(manifestPublicKey);
+  if (!process.env.SQ_UPDATE_PRIVATE_KEY_FILE)
+    throw Error("Set SQ_UPDATE_PRIVATE_KEY_FILE to the signing key (a CI secret).");
 
   obfuscateRenderer(P); // dist/ produced by the preceding `vite build`
   require("./prepare-runtime.cjs").prepareRuntime(P);
@@ -50,9 +52,9 @@ async function main() {
     "release",
     require("../package.json").version,
   );
+  require("./sign-update.cjs").signRelease("release", config);
   console.log(
-    "Obfuscated release built in release/. The latest.yml is unsigned here; " +
-      "sign it with scripts/sign-update.cjs before it reaches users.",
+    "Signed, obfuscated release ready in release/. Upload the .exe, .exe.blockmap and latest.yml to one GitHub Release.",
   );
 }
 main().catch((e) => {
