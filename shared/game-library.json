@@ -544,5 +544,18 @@
     "accent": "#9ad69d",
     "theme": "field",
     "note": "Nothing runs when you open this workspace."
+  },
+  {
+    "id": "robrun",
+    "name": "Rob Run",
+    "tagline": "Crime sandbox performance tweaks",
+    "genre": "Multiplayer Crime Sandbox",
+    "defaultPath": "C:\\Program Files (x86)\\Steam\\steamapps\\common\\Rob Run\\RobRun.exe",
+    "processName": "RobRun.exe",
+    "bannerType": "robrun",
+    "accent": "#e0ba60",
+    "theme": "heist",
+    "steamId": null,
+    "note": "Optional Windows and display settings with reversible per-setting backups. Point it at your Rob Run game file if the default path differs."
   }
 ]

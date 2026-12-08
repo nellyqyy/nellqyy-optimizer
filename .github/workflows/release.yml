@@ -1,0 +1,71 @@
+name: Release (auto-updating installer)
+
+# Two ways to cut a release:
+#   1. Actions tab -> "Release (auto-updating installer)" -> Run workflow.
+#   2. Push a tag like v2.0.1  (git tag v2.0.1 && git push origin v2.0.1).
+# Either way GitHub builds the signed, obfuscated Windows installer on a
+# Windows machine and publishes it, so buyers auto-update.
+
+on:
+  workflow_dispatch: {}
+  push:
+    tags:
+      - "v*"
+
+permissions:
+  contents: write
+
+jobs:
+  build:
+    runs-on: windows-latest
+    steps:
+      - name: Check out the code
+        uses: actions/checkout@v4
+
+      - name: Set up Node
+        uses: actions/setup-node@v4
+        with:
+          node-version: "20"
+
+      - name: Install dependencies
+        run: npm ci
+
+      - name: Write the update-signing key from the secret
+        shell: bash
+        env:
+          UPDATE_KEY: ${{ secrets.SQ_UPDATE_PRIVATE_KEY }}
+        run: |
+          if [ -z "$UPDATE_KEY" ]; then
+            echo "::error::The SQ_UPDATE_PRIVATE_KEY secret is not set."
+            exit 1
+          fi
+          printf '%s' "$UPDATE_KEY" > "$RUNNER_TEMP/update-key.pem"
+          echo "SQ_UPDATE_PRIVATE_KEY_FILE=$RUNNER_TEMP/update-key.pem" >> "$GITHUB_ENV"
+
+      - name: Build the signed, obfuscated installer
+        run: npm run build:electron:release
+
+      - name: Read the app version
+        id: ver
+        shell: bash
+        run: echo "version=$(node -p "require('./package.json').version")" >> "$GITHUB_OUTPUT"
+
+      - name: Publish the GitHub Release
+        shell: bash
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          VERSION="${{ steps.ver.outputs.version }}"
+          TAG="v$VERSION"
+          # Create the release if it does not exist yet (tag pushes may pre-create it).
+          if ! gh release view "$TAG" >/dev/null 2>&1; then
+            gh release create "$TAG" \
+              --title "Nellqyy's Optimizer $VERSION" \
+              --notes "Automatic update for Nellqyy's Optimizer $VERSION." \
+              --latest
+          fi
+          gh release upload "$TAG" \
+            release/Nellqyy-Optimizer-Setup-$VERSION.exe \
+            release/Nellqyy-Optimizer-Setup-$VERSION.exe.blockmap \
+            release/latest.yml \
+            --clobber

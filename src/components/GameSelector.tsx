@@ -725,13 +725,23 @@ export const GameSelector: React.FC<GameSelectorProps> = ({
                     </button>
                     <div className="game-card-banner w-full relative overflow-hidden">
                       <GameBanner bannerType={game.bannerType} />
+                      {game.genre && (
+                        <span className="absolute top-2.5 left-2.5 z-30 max-w-[70%] truncate text-[10px] font-semibold uppercase tracking-[0.04em] text-slate-200 bg-black/50 backdrop-blur-md border border-white/10 px-2 py-1 rounded-full">
+                          {game.genre}
+                        </span>
+                      )}
                       <div className="pointer-events-none absolute inset-0 ring-1 ring-inset ring-white/[0.04]" />
                     </div>
 
                     <div className="game-card-details p-4 sm:p-5 flex flex-col flex-1 justify-between bg-[#080c16]/95 border-t border-white/[0.05] relative z-10">
                       <div>
-                        <h2 className="text-[16px] font-bold text-[#F1F5F9] tracking-tight group-hover:text-white transition-colors">
+                        <h2 className="text-[16px] font-bold text-[#F1F5F9] tracking-tight group-hover:text-white transition-colors flex items-center gap-2">
                           {game.name}
+                          {game.id === "robrun" && (
+                            <span className="text-[9px] font-extrabold uppercase tracking-wide text-[#06202a] bg-gradient-to-r from-cyan-300 to-violet-400 px-1.5 py-0.5 rounded-full">
+                              New
+                            </span>
+                          )}
                         </h2>
                         <p className="text-[12px] text-[#94A3B8] mt-1 leading-snug">
                           {game.tagline}

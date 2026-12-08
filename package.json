@@ -23,6 +23,7 @@
     "test:cloudflare": "npm --prefix cloudflare test",
     "setup:cloudflare": "npm --prefix cloudflare run setup",
     "build:electron:protected": "vite build && node scripts/build-protected.cjs",
+    "build:electron:release": "vite build && node scripts/build-release.cjs",
     "obfuscate": "node scripts/obfuscate.cjs"
   },
   "dependencies": {

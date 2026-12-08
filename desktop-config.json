@@ -5,9 +5,9 @@
   "guildId": "",
   "requiredRoleId": "",
   "updates": {
-    "owner": "",
-    "repo": "",
-    "manifestPublicKey": ""
+    "owner": "nellyqyy",
+    "repo": "nellqyy-optimizer",
+    "manifestPublicKey": "-----BEGIN PUBLIC KEY-----\nMCowBQYDK2VwAyEAvSv3dfpkpq+vns4qfXjnyjP2AjAt1RuxEacger0KMUY=\n-----END PUBLIC KEY-----\n"
   },
   "entitlement": {
     "url": "",
