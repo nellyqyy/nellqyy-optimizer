@@ -38,17 +38,21 @@ jobs:
           node -e '
             const fs = require("fs"), crypto = require("crypto");
             let raw = process.env.UPDATE_KEY || "";
+            // --- safe diagnostics (never prints key material) ---
+            const label = (raw.match(/-----BEGIN ([A-Z0-9 ]+?)-----/) || [,"<none>"])[1].trim();
+            const m = raw.match(/-----BEGIN ([A-Z0-9 ]+?)-----([\s\S]*?)-----END \1-----/);
+            const body = m ? m[2].replace(/[^A-Za-z0-9+/=]/g, "") : "";
+            let decodedBytes = -1;
+            try { decodedBytes = m ? Buffer.from(body, "base64").length : -1; } catch {}
+            console.log("DIAG rawLen=" + raw.length + " marker=\"" + label + "\" markersMatched=" + !!m + " bodyChars=" + body.length + " decodedBytes=" + decodedBytes + " lines=" + raw.split(/\r?\n/).length);
+            // (A valid Ed25519 PKCS8 key: marker=PRIVATE KEY, bodyChars~64, decodedBytes=48)
             if (!raw.trim()) {
-              console.error("::error::The SQ_UPDATE_PRIVATE_KEY secret is empty. Add it in Settings -> Secrets and variables -> Actions.");
+              console.error("::error::The SQ_UPDATE_PRIVATE_KEY secret is empty.");
               process.exit(1);
             }
-            // Rebuild a well-formed PEM even if the stored secret lost its line
-            // breaks (common when a key is pasted on mobile).
-            const m = raw.match(/-----BEGIN ([A-Z0-9 ]+?)-----([\s\S]*?)-----END \1-----/);
+            // Rebuild a well-formed PEM even if the stored secret lost its line breaks.
             let pem;
             if (m) {
-              const label = m[1].trim();
-              const body = m[2].replace(/[^A-Za-z0-9+/=]/g, "");
               const lines = body.match(/.{1,64}/g) || [];
               pem = "-----BEGIN " + label + "-----\n" + lines.join("\n") + "\n-----END " + label + "-----\n";
             } else {
@@ -57,11 +61,11 @@ jobs:
             let key;
             try { key = crypto.createPrivateKey(pem); }
             catch (e) {
-              console.error("::error::The signing key could not be parsed (" + e.message + "). Re-paste the full .pem, all lines, into the SQ_UPDATE_PRIVATE_KEY secret.");
+              console.error("::error::The signing key could not be parsed (" + e.message + "). See DIAG line above.");
               process.exit(1);
             }
             if (key.asymmetricKeyType !== "ed25519") {
-              console.error("::error::The signing key is not an Ed25519 key.");
+              console.error("::error::The signing key is not an Ed25519 key (got " + key.asymmetricKeyType + ").");
               process.exit(1);
             }
             fs.writeFileSync(process.env.RUNNER_TEMP + "/update-key.pem", pem, { mode: 0o600 });
