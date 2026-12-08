@@ -65,6 +65,8 @@ async function main() {
   );
 }
 main().catch((e) => {
-  console.error(e.message || e);
-  process.exitCode = 1;
+  console.error("RELEASE BUILD FAILED: " + (e.message || e));
+  // Force a non-zero exit immediately so a later step never treats a failed
+  // (e.g. unsigned) build as success.
+  process.exit(1);
 });
