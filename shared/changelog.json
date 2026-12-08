@@ -1,5 +1,19 @@
 [
   {
+    "version": "2.0.1",
+    "title": "Rob Run gets its own workshop",
+    "summary": "Rob Run now opens a dedicated Rob Run page instead of another game’s settings.",
+    "sections": [
+      {
+        "label": "Games",
+        "items": [
+          "Rob Run now has its own branded workshop with Windows & display tuning and launch options — it no longer shows another game’s configuration.",
+          "Every change keeps its own reversible per-setting backup."
+        ]
+      }
+    ]
+  },
+  {
     "version": "2.0.0",
     "title": "The expanded library",
     "summary": "24 new game workspaces, 24 more desktop apps and a redesigned access desk.",
@@ -83,7 +97,7 @@
           "Added Elden Ring, Ghost of Tsushima, EA Sports FC 27, Modern Warfare 4, Dota 2 and Escape from Tarkov.",
           "Added distinct equipment, technique, match-plan, loadout, inventory and raid layouts.",
           "Game settings use detected fields, an explicit review step, verified writes and backup-aware restoration. Missing settings remain unavailable.",
-          "Elden Ring manual graphics changes include Custom quality mode. MW4 editing preserves the game\u2019s indexed setting names and comments."
+          "Elden Ring manual graphics changes include Custom quality mode. MW4 editing preserves the game’s indexed setting names and comments."
         ]
       },
       {
@@ -428,7 +442,7 @@
       {
         "label": "Personalize your library",
         "items": [
-          "Settings \u2192 Appearance adds Arctic, Violet, Ember and Graphite colour themes.",
+          "Settings → Appearance adds Arctic, Violet, Ember and Graphite colour themes.",
           "Showcase, Compact and Focus layouts change the welcome area, card artwork and spacing. Choices save immediately for this Windows account."
         ]
       },
@@ -485,7 +499,7 @@
         "items": [
           "Siege display and graphics controls load the real selected profile. Review changes and save them directly, with backup and read-back verification.",
           "Refresh-rate edits can coexist with the 240 FPS tweak; overlapping settings still require restoring that tweak first.",
-          "Valorant crosshair preview starts at 1\u00d7. The library includes 149 sourced VCRDB team presets, search and favorites."
+          "Valorant crosshair preview starts at 1×. The library includes 149 sourced VCRDB team presets, search and favorites."
         ]
       },
       {
@@ -552,7 +566,7 @@
       "Crosshair previews are drawn from their codes. Paste your own code, preview it and copy it into Valorant.",
       "Valorant troubleshooting now includes error-code guidance and Windows diagnostics.",
       "Roblox gains a graphics-quality editor with backup and undo, plus settings and log shortcuts.",
-      "Changelogs now live on the main menu. Removed Valorant\u2019s System Info and What\u2019s New buttons."
+      "Changelogs now live on the main menu. Removed Valorant’s System Info and What’s New buttons."
     ],
     "sections": []
   },
