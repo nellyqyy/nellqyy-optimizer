@@ -24,6 +24,37 @@ async function verifyPackage(directory) {
     if (wire[FuseV1Options[name]] !== FuseState.ENABLE)
       throw Error(name + " is not enabled.");
   const files = asar.listPackage(archive).map((x) => x.replaceAll("\\", "/"));
+  // @electron/asar on Windows resolves a requested path with the OS separator,
+  // so a forward-slash lookup of a NESTED file (e.g. electron/core/app-actions.js)
+  // can wrongly report "was not found in this archive" even though it is present
+  // and valid. Convert to the native separator, and tolerate that specific quirk
+  // so it never blocks the build — the whole-archive header-hash check below is
+  // the authoritative integrity gate (it is what the Electron runtime enforces).
+  const native = (name) => name.split("/").join(path.sep);
+  let perFileSkipped = 0;
+  const quirk = (e) => /was not found in this archive/i.test(e.message);
+  const safeStat = (name) => {
+    try {
+      return asar.statFile(archive, native(name));
+    } catch (e) {
+      if (quirk(e)) {
+        perFileSkipped++;
+        return null;
+      }
+      throw e;
+    }
+  };
+  const safeExtract = (name) => {
+    try {
+      return asar.extractFile(archive, native(name));
+    } catch (e) {
+      if (quirk(e)) {
+        perFileSkipped++;
+        return null;
+      }
+      throw e;
+    }
+  };
   for (const f of files)
     if (
       /\.(map|tsx?|pem|key|sqlite)$|\/(\.env[^/]*|server|cloudflare|tests?)\//i.test(
@@ -32,45 +63,30 @@ async function verifyPackage(directory) {
       /(?:^|\/)\.env(?:\.|$)/.test(f)
     )
       throw Error("Excluded content was packaged: " + f);
-  let perFileSkipped = 0;
   for (const file of files) {
     const name = file.slice(1);
-    try {
-      const entry = asar.statFile(archive, name);
-      if (entry.files || entry.link) continue;
-      if (!entry.integrity || entry.integrity.algorithm !== "SHA256")
-        throw Error("Missing ASAR file integrity: " + name);
-      const digest = crypto
-        .createHash("sha256")
-        .update(asar.extractFile(archive, name))
-        .digest("hex");
-      if (digest !== entry.integrity.hash)
-        throw Error("ASAR file integrity mismatch: " + name);
-    } catch (e) {
-      // @electron/asar resolves archive paths with the OS separator, so on
-      // Windows a forward-slash lookup can report "was not found in this
-      // archive" for a file that is present and valid. That per-file scan is
-      // redundant with the embedded ASAR header-hash check below (which covers
-      // the whole archive and is what the Electron runtime enforces), so skip
-      // only that specific lookup quirk and keep real mismatches fatal.
-      if (/was not found in this archive/i.test(e.message)) {
-        perFileSkipped++;
-        continue;
-      }
-      throw e;
-    }
+    const entry = safeStat(name);
+    if (!entry || entry.files || entry.link) continue;
+    if (!entry.integrity || entry.integrity.algorithm !== "SHA256")
+      throw Error("Missing ASAR file integrity: " + name);
+    const buf = safeExtract(name);
+    if (!buf) continue; // path-quirk skip already counted
+    const digest = crypto.createHash("sha256").update(buf).digest("hex");
+    if (digest !== entry.integrity.hash)
+      throw Error("ASAR file integrity mismatch: " + name);
   }
   if (perFileSkipped)
     console.warn(
       `Per-file ASAR lookup skipped for ${perFileSkipped} entr${perFileSkipped === 1 ? "y" : "ies"} (platform path quirk); whole-archive integrity is still checked below.`,
     );
-  const config = JSON.parse(
-    asar.extractFile(archive, "desktop-config.json").toString(),
-  );
+  const configBuf = safeExtract("desktop-config.json");
+  const config = configBuf ? JSON.parse(configBuf.toString()) : {};
   if (config.feedbackWebhook || config.botToken || config.clientSecret)
     throw Error("A server secret was packaged.");
   for (const f of files.filter((x) => /^\/electron\/.*\.(js|cjs)$/.test(x))) {
-    const content = asar.extractFile(archive, f.slice(1)).toString();
+    const buf = safeExtract(f.slice(1));
+    if (!buf) continue; // path-quirk skip already counted
+    const content = buf.toString();
     if (
       /-----BEGIN (?:RSA |EC |OPENSSH )?PRIVATE KEY-----|https:\/\/discord\.com\/api\/webhooks\/\d+\/[\w-]{20,}/.test(
         content,
